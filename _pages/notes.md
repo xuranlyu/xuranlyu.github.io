@@ -53,7 +53,7 @@ chapters:
   </ul>
 </section>
 
-<section class="aside-row ruled">
+<section id="teaching" class="aside-row ruled">
   <h2>Teaching materials</h2>
   <div>
     <p>For Duke’s MATH 585, I build Python and QuantConnect examples that let students change an assumption and rerun the calculation. One notebook explores how a choice of benchmark and information set affects alpha.</p>
