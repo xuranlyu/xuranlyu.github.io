@@ -1,0 +1,62 @@
+---
+layout: academic
+title: Mathematics notes
+nav_label: Notes
+permalink: /notes/
+nav: true
+nav_order: 3
+description: Open-access mathematics notes by Xuran Lyu, with chapter links to topology, measure theory, functional analysis, and stochastic calculus.
+chapters:
+  - [9, Topology and Hausdorff spaces]
+  - [29, Measure theory and measurable functions]
+  - [43, Functional analysis and operator spaces]
+  - [82, Integral operators and Green’s functions]
+  - [84, Hilbert spaces and Riesz representation]
+  - [86, Probability spaces and random variables]
+  - [98, Stochastic processes and filtrations]
+  - [110, Brownian motion]
+  - [115, Itô integration]
+  - [120, Itô’s formula and stochastic differential equations]
+  - [137, Kolmogorov equations and Feynman–Kac]
+  - [139, Heston and rough Heston]
+  - [169, Measure theory lecture notes]
+---
+
+{% assign book = '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url %}
+
+<header class="page-head">
+  <h1>Mathematics notes</h1>
+  <p>I keep these notes to work through definitions, test them against examples, and record the steps I tend to forget in a proof.</p>
+</header>
+
+<section class="feature ruled" id="notes">
+  <div>
+    <p class="eyebrow">Summer 2026 · 176 pages · PDF</p>
+    <h2>Summer Mathematics Learning Notes</h2>
+    <p>Some sections contain detailed derivations. Others are short reading outlines. The longest chapters cover functional analysis and probability.</p>
+    <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a>
+    <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
+    <p class="meta">Open access under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></p>
+  </div>
+  <div class="art green"><img src="{{ '/assets/profile/figures/kernel.svg' | relative_url }}" alt=""></div>
+</section>
+
+<section class="aside-row ruled">
+  <div>
+    <h2>Selected sections</h2>
+    <p class="meta">Each link opens the PDF at the indicated page in a compatible viewer.</p>
+  </div>
+  <ul class="contents">
+    {% for entry in page.chapters %}
+      <li><a href="{{ book }}#page={{ entry[0] }}"><span>{{ entry[1] }}</span><span>p. {{ entry[0] }} ↗</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="aside-row ruled">
+  <h2>Teaching materials</h2>
+  <div>
+    <p>For Duke’s MATH 585, I build Python and QuantConnect examples that let students change an assumption and rerun the calculation. One notebook explores how a choice of benchmark and information set affects alpha.</p>
+    <a class="text-link" href="https://github.com/xuranlyu/math585-qc-companion">MATH 585 companion on GitHub <span>↗</span></a>
+  </div>
+</section>

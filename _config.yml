@@ -2,21 +2,14 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank # the website title (if blank, full name will be used instead)
+title: Xuran Lyu
 first_name: Xuran
 middle_name:
 last_name: Lyu
-contact_note: >
-  Feel free to reach out for research discussions or collaborations.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  M.A. Economics student at Duke University.
-  Research interests: rough volatility, stochastic analysis,
-  time series, functional analysis, and mathematical finance.
-footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>
-  with <a href="https://github.com/alshedivat/al-folio" target="_blank">al-folio</a>.
-  Hosted by <a href="https://pages.cloudflare.com/" target="_blank">Cloudflare Pages</a>.
-keywords: economics, mathematical finance, rough volatility, stochastic analysis, quantitative finance # add your own keywords or leave empty
+description: >-
+  Xuran Lyu studies economics at Duke University and works on probability,
+  numerical methods for option pricing, and financial time series.
+keywords: Xuran Lyu, Duke University, probability, numerical analysis, mathematical finance, time series
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: X # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -55,8 +48,8 @@ external_services:
 # Layout
 # -----------------------------------------------------------------------------
 
-navbar_fixed: true
-footer_fixed: true
+navbar_fixed: false
+footer_fixed: false
 search_enabled: false
 socials_in_search: true
 posts_in_search: false
@@ -70,7 +63,7 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
 og_image: # The site-wide (default for all links) Open Graph preview image
 
@@ -93,14 +86,14 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: al-folio # blog_name will be displayed in your blog page
-blog_description: a simple whitespace theme for academics
+blog_name: Xuran Lyu # blog_name will be displayed in your blog page
+blog_description: Research and notes on mathematics and economics.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
   enabled: true
@@ -130,17 +123,7 @@ disqus_shortname: # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -156,16 +139,9 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
+  demos:
     output: true
-  news:
-    defaults:
-      layout: post
-    output: true
-  projects:
-    output: true
-  teachings:
-    output: true
+    permalink: /demos/:name/
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -185,8 +161,47 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts"]
+include: ["_pages", "_redirects"]
+# Keep al-folio examples and development files in the repository, off the public site.
 exclude:
+  - AGENTS.md
+  - ANALYTICS.md
+  - CLAUDE.md
+  - QUICKSTART.md
+  - SEO.md
+  - TROUBLESHOOTING.md
+  - requirements.txt
+  - node_modules/
+  - _posts/
+  - _books/
+  - _news/
+  - _projects/
+  - _teachings/
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/news.md
+  - _pages/profiles.md
+  - _pages/projects.md
+  - _pages/repositories.md
+  - _pages/teaching.md
+  - assets/audio/
+  - assets/bibliography/
+  - assets/css/
+  - assets/fonts/
+  - assets/html/
+  - assets/img/*.jpg
+  - assets/img/*.png
+  - assets/img/book_covers/
+  - assets/img/publication_preview/
+  - assets/js/
+  - assets/json/
+  - assets/jupyter/
+  - assets/pdf/example_pdf.pdf
+  - assets/plotly/
+  - assets/rendercv/
+  - assets/video/
+  - assets/webfonts/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -213,7 +228,6 @@ keep_files:
 # Plug-ins
 plugins:
   - jekyll-3rd-party-libraries
-  - jekyll-archives-v2
   - jekyll-cache-bust
   - jekyll-email-protect
   - jekyll-feed
@@ -222,7 +236,6 @@ plugins:
   - jekyll-jupyter-notebook
   - jekyll-link-attributes
   - jekyll-minifier
-  - jekyll-paginate-v2
   - jekyll-regex-replace
   - jekyll/scholar
   - jekyll-sitemap
@@ -263,15 +276,7 @@ terser:
 # Jekyll Archives
 # -----------------------------------------------------------------------------
 
-jekyll-archives:
-  posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
-    permalinks:
-      year: "/blog/:year/"
-      tags: "/blog/:type/:name/"
-      categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+jekyll-archives: {}
 
 display_tags: false # these tags will be displayed on the front page of your blog
 display_categories: false # these categories will be displayed on the front page of your blog
@@ -369,7 +374,7 @@ external_links:
 # MAKE SURE imagemagick is installed and on your PATH before enabling imagemagick. In a terminal, run:
 #   convert -version
 imagemagick:
-  enabled: true # enables responsive images for your site (recommended, see https://github.com/alshedivat/al-folio/issues/537)
+  enabled: false # enables responsive images for your site (recommended, see https://github.com/alshedivat/al-folio/issues/537)
   widths:
     - 480
     - 800
@@ -655,9 +660,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: []
 
 jsonresume:
   - basics

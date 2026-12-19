@@ -1,62 +1,57 @@
 ---
-layout: page
+layout: academic
 permalink: /research/
-title: research
-description: Quantitative finance, time series, mathematical foundations, and cross-domain themes.
+title: Research
+description: Double-barrier option pricing, numerical stability, rough volatility, and empirical work on financial and economic time series.
 nav: true
 nav_order: 2
 ---
 
-## Quantitative Finance
+<header class="page-head">
+  <h1>Research</h1>
+  <p>I use probability and numerical analysis to study option pricing. On the empirical side, I test what financial and economic time series can tell us about the future.</p>
+</header>
 
-My current research centers on rough volatility, especially the rough Heston model. I am interested in numerical methods for the **fractional Riccati equation**, calibration, and the **asymptotic regimes** that govern long- and short-maturity option pricing.
+<section id="double-barrier" class="feature ruled">
+  <div>
+    <p class="eyebrow">Independent research · In progress</p>
+    <h2>Double-barrier option pricing</h2>
+    <p>For a double knock-out option, touching either barrier ends the contract. When the barriers are close together, a simulation can produce thousands of zero payoffs. How reliable is the estimate that comes out of that sample?</p>
+    <p>I compare Brownian-bridge Monte Carlo estimates with a spectral solution and a finite-difference solution of the pricing equation. I track pricing error, variance, and runtime as survival becomes rare.</p>
+    <a class="text-link" href="{{ '/probability-process-lab/' | relative_url }}">Explore stochastic processes <span>→</span></a>
+  </div>
+  <figure>
+    <div class="art blue"><img src="{{ '/assets/profile/figures/barriers.svg' | relative_url }}" alt="Illustrative sample paths between dashed barriers, with dots where paths first touch a barrier."></div>
+    <figcaption>The dark path stays inside both barriers. Dots on the dashed lines mark where the lighter paths first touch a barrier.</figcaption>
+  </figure>
+</section>
 
-The immediate technical questions are numerical and probabilistic, but the surrounding research program is broader:
+<section class="aside-row ruled" id="rough-volatility">
+  <h2>Rough volatility</h2>
+  <div>
+    <p>In the rough Heston model, a fractional Riccati equation determines the characteristic function used in Fourier pricing. I’m interested in how the numerical error in that equation carries through to the option price, especially at short maturities.</p>
+    <p>I’m also interested in estimating volatility roughness from high-frequency option data and in how sampling affects those estimates.</p>
+    <a class="text-link" href="{{ '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url }}#page=139">Read my notes on stochastic volatility <span>↗</span></a>
+  </div>
+</section>
 
-- **Rough volatility**: rough Heston, fractional Riccati equations, high-order schemes, convergence, stability, and asymptotics.
-- **Fourier methods for option pricing**: Carr-Madan FFT, Lewis contour integrals, characteristic functions, and the role of transform methods in derivative pricing.
-- **High-frequency finance**: statistical inference for rough volatility using high-frequency option data, with attention to implementation constraints.
-- **Computational systems**: C++ and low-level implementation as part of the practical language of quantitative finance, not just an engineering afterthought.
-
-## Time Series
-
-Time series analysis is the second major branch of the research map. I am especially interested in reading time series through an operator-theoretic lens rather than only as a collection of econometric procedures.
-
-The objects I find most compelling here include autocovariance operators, spectral methods, filtering, state-space representations, and the interface between stochastic processes and functional analysis. This perspective also connects naturally back to high-frequency finance, where data structure, sampling, and microstructure noise matter as much as the model.
-
-## Mathematical Foundations
-
-The mathematical core of my work is:
-
-- **Measure theory and probability**: the language for stochastic processes and financial models.
-- **Functional analysis**: Hilbert spaces, Banach spaces, operators, duality, and spectral thinking.
-- **Fourier and complex analysis**: transform methods, contour integrals, characteristic functions, and analytic structure.
-- **PDEs and integral equations**: Green's functions, kernels, and the bridge between local dynamics and global representation.
-
-Functional analysis is the unifying lens. It gives a common grammar for objects that first appear unrelated: option pricing operators, quantum observables, time-series covariance operators, PDE solution kernels, and integral transforms.
-
-## Cross-Domain Themes
-
-Several recurring themes connect the technical and philosophical sides of the project.
-
-**Functional analysis as a common language.**  
-Hilbert space methods make it possible to compare mathematical finance, quantum mechanics, time series, and PDEs without reducing one field to another. The analogy is not merely decorative: many questions in these areas can be phrased as questions about operators, expectation values, spectra, kernels, and approximation.
-
-**Green's functions and kernels.**  
-Green's functions appear in PDE, physics, and pricing theory as a way of turning local equations into global representations. I am interested in how this idea travels across domains, and in when the same formal object carries different conceptual meanings.
-
-**Quantum mechanics and quantitative finance.**  
-Both fields can be read, at a certain level of abstraction, as theories of expectation values of operators. I am interested in the technical analogy and also in the limits of the analogy: where it illuminates, where it misleads, and what it says about mathematical modeling.
-
-**Philosophy of mathematics.**  
-The technical work raises philosophical questions about why certain abstractions work so well. I am especially interested in Platonism, structuralism or relationism, and more deflationary views of mathematical truth. These are not separate from the mathematics for me; they shape how I think about the choice of language.
-
-## Humanistic Orbit
-
-Outside the formal research program, I keep notes on Chinese intellectual history, world history, political philosophy, metaphysics, film, and the beauty of mathematics. I see these as part of the same intellectual project: understanding how abstract structures, historical forces, and forms of representation shape the way we reason.
-
-I plan to open a writing section once a small set of essays is polished enough to stand on its own.
-
-## Ongoing Projects
-
-A list of papers I am preparing for submission can be found on the [publications](/publications/) page.
+<section class="aside-row ruled" id="empirical">
+  <h2>Empirical projects</h2>
+  <div class="entries">
+    <article>
+      <h3>Implied volatility before earnings</h3>
+      <p>Can changes in implied volatility before an earnings announcement predict subsequent stock returns? I examined 2,868 announcements across 32 stocks from 1996 to 2025. I found no statistically significant predictive relationship in either of the two periods I tested.</p>
+      <a class="text-link" href="https://github.com/xuranlyu/earnings-iv-signal">Project on GitHub <span>↗</span></a>
+    </article>
+    <article>
+      <h3>Retail attention and momentum</h3>
+      <p class="meta">MATH 585 · Team project</p>
+      <p>We tested whether Wikipedia and Reddit activity improved forecasts of returns or their absolute values for 38 U.S. stocks. I wrote the validation notebook and report, helped implement the strategy, and checked when each signal became available.</p>
+    </article>
+    <article>
+      <h3>Forecasting U.S. housing starts</h3>
+      <p class="meta">ECON 612 · With Yuxiao Wu</p>
+      <p>We used monthly FRED data to compare ARIMA, VAR, and VECM forecasts against a random walk. After rolling validation, we evaluated 108 four-month-ahead forecasts and studied how accuracy changed across economic periods.</p>
+    </article>
+  </div>
+</section>

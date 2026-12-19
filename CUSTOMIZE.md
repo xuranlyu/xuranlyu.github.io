@@ -1,5 +1,9 @@
 # Customize
 
+**Editing xuranlyu.com**
+
+This site uses the shared layout in `_layouts/academic.liquid`. Edit the public sections in `_pages/`, contact details in `_data/socials.yml`, and interactive examples in `_demos/`. Their styles, fonts, figures, and scripts live under `assets/profile/`. The public notes PDF retains its original address under `assets/pdf/`. Publishing from `main` triggers Cloudflare Pages. The general al-folio guide below also describes sample collections that this site excludes from the build.
+
 Here we will give you some tips on how to customize the website. One important thing to note is that **ALL** the changes you make should be done on the **main** branch of your repository. The `gh-pages` branch is automatically overwritten every time you make a change to the main branch.
 
 > **Note for users without coding experience:** You do **not** need to understand the technology stack or have any coding background to create and customize your own website with al-folio. This template was specifically designed to be accessible to academics and researchers from all backgrounds. You can create a fully functional website by simply editing configuration files and adding content in Markdown, no coding required.
@@ -62,7 +66,7 @@ Here we will give you some tips on how to customize the website. One important t
     - [How it works](#how-it-works)
     - [Configuration](#configuration-1)
     - [Disable related posts for a specific post](#disable-related-posts-for-a-specific-post)
-    - [Additional configuration in _config.yml](#additional-configuration-in-_configyml)
+    - [Additional configuration in \_config.yml](#additional-configuration-in-_configyml)
   - [Managing publication display](#managing-publication-display)
   - [Adding a Google Calendar](#adding-a-google-calendar)
     - [Basic usage](#basic-usage)

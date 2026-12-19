@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.liquid %}
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/profile/mark.svg' | relative_url }}">
+    <link rel="preload" href="{{ '/assets/profile/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ '/assets/profile/fonts/inter.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/profile/site.css' | relative_url }}">
+    {% if page.demo %}
+      <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url }}">
+    {% endif %}
+    <script src="{{ '/assets/profile/theme.js' | relative_url }}"></script>
+    {% if page.math %}
+      <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+        integrity="{{ site.third_party_libraries.mathjax.integrity.js }}"
+        crossorigin="anonymous"
+      ></script>
+    {% endif %}
+    {% if page.demo %}
+      <script defer src="{{ '/assets/profile/demos/' | append: page.demo | append: '.js' | relative_url }}"></script>
+    {% endif %}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/profile/mark.svg' | relative_url }}" alt="" width="40" height="37">
+        {{ site.first_name }}
+        {{ site.last_name }}
+      </a>
+      <nav aria-label="Main">
+        {% assign links = site.pages | where: 'nav', true | sort: 'nav_order' %}
+        {% for link in links %}
+          <a
+            href="{{ link.url | relative_url }}"
+            {% if page.url == link.url %}
+              aria-current="page"
+            {% elsif page.demo and link.url == '/demos/' %}
+              aria-current="location"
+            {% endif %}
+          >
+            {{- link.nav_label | default: link.title -}}
+          </a>
+        {% endfor %}
+      </nav>
+      <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg
+          viewBox="0 0 24 24"
+          width="21"
+          height="21"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.65"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
+    </header>
+    <main id="main" class="wrap{% if page.demo %} demo-page{% endif %}">
+      {% if page.demo %}
+        <a class="back" href="{{ '/demos/' | relative_url }}">← All demos</a>
+        <h1>{{ page.title }}</h1>
+        <p class="intro">{{ page.lead | default: page.description }}</p>
+        <noscript>Enable JavaScript to use the interactive plots.</noscript>
+      {% endif %}
+      {{ content }}
+    </main>
+    <footer class="colophon wrap">
+      <span
+        >© {{ site.time | date: '%Y' }}
+        {{ site.first_name }}
+        {{ site.last_name -}}
+      </span>
+      <div class="contacts">{% include contact-links.liquid %}</div>
+    </footer>
+  </body>
+</html>

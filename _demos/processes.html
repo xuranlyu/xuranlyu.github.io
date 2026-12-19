@@ -1,0 +1,80 @@
+---
+layout: academic
+title: Stochastic process lab
+permalink: /probability-process-lab/
+description: Simulate Brownian motion, mean reversion, jumps, and memory. Compare the terminal distribution with theoretical predictions.
+lead: Choose a process and change one parameter. The random seed stays fixed so you can compare the same shocks under different assumptions.
+topic: Probability
+demo: processes
+order: 1
+figure: paths
+color: blue
+---
+
+<section class="simulation demo-widget" aria-label="Process simulator">
+  <div class="sim-controls">
+    <label for="model" class="eyebrow">Process</label>
+    <select id="model"></select>
+    <div id="paramControls"></div>
+    <div id="commonControls"></div>
+    <div class="seed">
+      <label for="seed">Seed</label>
+      <input id="seed" type="number" value="1337" min="0" max="999999" step="1" />
+    </div>
+    <div class="sim-actions">
+      <button id="resample" type="button" class="primary">New paths</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+  </div>
+  <div class="sim-graph">
+    <h2 id="procTitle">Brownian motion</h2>
+    <div id="procFormula" class="formula"></div>
+    <p id="procOneLine" class="meta"></p>
+    <canvas id="pathsCanvas" aria-label="Simulated sample paths over time"></canvas>
+    <div class="switches">
+      <label><input id="showMean" type="checkbox" checked /> Sample mean (solid) and theoretical mean (dashed)</label>
+      <label><input id="showBand" type="checkbox" /> Terminal 5th and 95th percentiles</label>
+      <label><input id="sameScale" type="checkbox" /> Symmetric axis around zero</label>
+    </div>
+    <p id="chartCaption" class="demo-caption"></p>
+  </div>
+</section>
+<div class="sim-results">
+  <section>
+    <h2>At the final time</h2>
+    <div id="statsGrid" class="stats-grid" aria-live="polite"></div>
+  </section>
+  <section>
+    <h2>Terminal distribution</h2>
+    <div class="histogram"><canvas id="histogram" aria-label="Histogram of the simulated final values"></canvas></div>
+    <p class="demo-caption">Each path contributes one observation to this histogram. The bars count how many paths ended in each interval.</p>
+  </section>
+</div>
+<div class="sim-results ruled">
+  <section>
+    <h2>Model assumptions</h2>
+    <div id="theoryBody"></div>
+    <p id="tagRow" class="meta"></p>
+  </section>
+  <section>
+    <h2>Try it</h2>
+    <ol id="exerciseList"></ol>
+  </section>
+</div>
+<details class="compare">
+  <summary>Compare all processes</summary>
+  <div class="table-scroll" role="region" tabindex="0" aria-label="Process comparison">
+    <table id="comparisonTable">
+      <thead>
+        <tr>
+          <th>Process</th>
+          <th>Mechanism</th>
+          <th>Path shape</th>
+          <th>Assumptions</th>
+          <th>Applications</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</details>
