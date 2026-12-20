@@ -1,0 +1,24 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7in,paperheight=9in,margin=.72in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,tikz,fancyhdr,mathpazo,microtype}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{172B42}
+\definecolor{gold}{HTML}{FFB961}
+\definecolor{mint}{HTML}{7EE3CB}
+\definecolor{teal}{HTML}{006A67}
+\definecolor{rust}{HTML}{A54223}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small GEOMETRY OF DATA}\fancyhead[R]{\sffamily\small\topic}
+\fancyfoot[L]{\sffamily\small xuranlyu.com/gallery}\fancyfoot[R]{\sffamily\thepage}
+\newcommand{\cover}[3]{\thispagestyle{empty}\pagecolor{#1}\color{white}
+{\sffamily\bfseries\color{gold} GEOMETRY OF DATA\quad /\quad #2}\par\vspace{.6in}
+{\fontsize{36}{39}\selectfont\raggedright #3\par}\vfill}
+\newcommand{\lessonpage}[2]{\clearpage\pagecolor{white}\color{ink}
+{\small\sffamily\bfseries\color{teal}#1}\par
+{\LARGE #2\par}\medskip}
+\newcommand{\key}[1]{\par\textcolor{teal}{\sffamily\bfseries #1}\par\nopagebreak}
+\newcommand{\capline}[1]{\par{\small\itshape #1\par}}
+\newcommand{\finishcover}[1]{\vfill{\large #1\par}\vspace{.35in}{\sffamily xuranlyu.com\hfill STUDY NOTES}}

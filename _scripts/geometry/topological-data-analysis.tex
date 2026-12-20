@@ -1,0 +1,96 @@
+\input{style}
+\newcommand{\topic}{Topological data analysis}
+\begin{document}
+\definecolor{pine}{HTML}{103E41}
+\cover{pine}{02}{Topological\\Data Analysis}
+\begin{center}
+\begin{tikzpicture}[scale=1.25]
+\foreach \a in {0,15,...,345}{
+\foreach \d in {15,30,45,60,75}{
+\draw[mint,opacity=.47](\a:2.7)--({\a+\d}:2.7);}
+\fill[gold](\a:2.7)circle(2.4pt);}
+\draw[gold,thick](-3.9,-3.35)--(3.9,-3.35);
+\fill[gold](-3.9,-3.35)circle(3pt);
+\draw[gold,fill=pine](3.9,-3.35)circle(3pt);
+\end{tikzpicture}
+\end{center}
+\finishcover{How long does a hole survive as we change the scale at which we connect the data?}
+\lessonpage{01 / FILTRATIONS}{Four dots and a hole}
+Place four points at the corners of a unit square. Begin with a distance threshold $r=0$ and increase it. Each time two points are at distance at most $r$, join them. Fill every triangle whose three edges are present. More generally, a group of $k+1$ mutually connected vertices spans a $k$-simplex. This is the Vietoris--Rips complex $K_r$.
+\begin{center}
+\begin{tikzpicture}[scale=.9]
+\foreach \i/\s in {0/{r<1},1/{1\le r<\sqrt2},2/{r\ge\sqrt2}}{
+\begin{scope}[shift={({4*\i},0)}]
+\ifnum\i=2\fill[teal!16](0,0)rectangle(2.2,2.2);
+\draw[teal](0,0)--(2.2,2.2)(0,2.2)--(2.2,0);\fi
+\ifnum\i>0\draw[teal,very thick](0,0)rectangle(2.2,2.2);\fi
+\foreach \x/\y/\a/\p in {0/0/A/below left,2.2/0/B/below right,2.2/2.2/C/above right,0/2.2/D/above left}
+\fill[ink](\x,\y)circle(2.5pt)node[\p]{\small $\a$};
+\node at (1.1,-1){$\s$};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+\capline{At the last scale the four vertices form a filled tetrahedron in the abstract complex. The crossing of the diagonals adds no vertex.}
+\key{What changes?}
+The zeroth Betti number $\beta_0$ counts connected components. The first, $\beta_1$, counts independent loops modulo boundaries of filled surfaces. We use coefficients in $\mathbb F_2$ throughout.
+\begin{center}
+\begin{tabular}{lcc}
+Scale & $\beta_0$ & $\beta_1$\\\hline
+Four isolated points &4&0\\
+Four sides, no diagonals &1&1\\
+All pairwise distances admitted &1&0
+\end{tabular}
+\end{center}
+The complexes are nested: $r\le s$ implies $K_r\subseteq K_s$. This sequence is a \emph{filtration}. Persistence tracks a feature through the inclusions, so we can tell whether a later loop is the same one.
+\lessonpage{02 / PERSISTENCE}{Why the square dies}
+A chain is a selection of edges or faces. Addition modulo two cancels anything selected twice. The boundary of an edge is its two endpoints. The boundary of a filled triangle is its three edges.
+\key{Birth at $r=1$}
+Take $z=AB+BC+CD+DA$. Its boundary is
+\[
+ \partial_1z=(A+B)+(B+C)+(C+D)+(D+A)=0.
+\]
+Every vertex appears twice. Thus $z$ is a cycle. No triangles exist yet, so $z$ cannot bound a collection of faces. It represents a nonzero class in $H_1=\ker\partial_1/\operatorname{im}\partial_2$.
+\key{Death at $r=\sqrt2$}
+Each diagonal has length $\sqrt{1^2+1^2}=\sqrt2$. Now
+\[
+\begin{aligned}
+\partial_2(ABC+ACD)
+ &=(AB+BC+AC)+(AC+CD+DA)\\
+ &=AB+BC+CD+DA=z.
+\end{aligned}
+\]
+The shared diagonal cancels. The cycle remains in the drawing, but it is now a boundary and hence zero in homology.
+\begin{center}
+\begin{tikzpicture}[x=5.3cm,y=.43cm]
+\draw[->](0,0)--(1.83,0)node[right]{$r$};
+\foreach \x/\l in {0/0,1/1,1.4142/{\sqrt2}}{\draw[gray,dashed](\x,0)--(\x,6);\node[below] at (\x,0){$\l$};}
+\foreach \y in {3,4,5}{\draw[teal,thick](0,\y)--(1,\y);\fill[teal](0,\y)circle(2pt);\draw[teal,fill=white](1,\y)circle(2pt);}
+\draw[teal,thick,->](0,6)--(1.78,6);\fill[teal](0,6)circle(2pt);
+\draw[rust,very thick](1,1.3)--(1.4142,1.3);\fill[rust](1,1.3)circle(2pt);\draw[rust,fill=white](1.4142,1.3)circle(2pt);
+\node[left] at (0,4.5){$H_0$};\node[left] at (0,1.3){$H_1$};
+\end{tikzpicture}
+\end{center}
+\capline{Barcode. Three components merge at 1. One survives forever. The loop has interval $[1,\sqrt2)$ and lifetime $\sqrt2-1\approx0.414$.}
+\lessonpage{03 / DELAY COORDINATES}{A loop in a synthetic spread}
+Suppose a hypothetical ES--NQ log spread follows $s_t=\cos(2\pi t/40)$. Use a lag of ten observations and write $\theta=2\pi t/40$. Then
+\[
+ x_t=(s_t,s_{t-10})=(\cos\theta,\sin\theta).
+\]
+Sample at $t=0,10,20,30$ with the cosine defined for negative times too. The four points form a rotated square.
+\begin{center}
+\begin{tikzpicture}[scale=1.06]
+\draw[gray,dashed](0,0)circle(1.23);
+\draw[teal,very thick](1.23,0)--(0,1.23)--(-1.23,0)--(0,-1.23)--cycle;
+\foreach \a/\l/\p in {0/0/right,90/10/above,180/20/left,270/30/below}
+\fill[teal](\a:1.23)circle(2.4pt)node[\p]{$t=\l$};
+\draw[rust,dashed](-1.23,0)--(1.23,0);
+\node[align=left,anchor=west] at (3,0){Side $=\sqrt{1^2+1^2}=\sqrt2$\\[6pt]Diagonal $=2$\\[6pt]Loop $[\sqrt2,2)$};
+\end{tikzpicture}
+\end{center}
+\key{What could fool us?}
+Lag 20 collapses these data onto a line because $s_{t-20}=-s_t$. Multiplying the spread by three triples every barcode endpoint. A longer interval could simply reflect higher volatility. Even reversing the order of the point cloud leaves pairwise distances unchanged.
+\key{A test before using a trading signal}
+Within each past window, estimate the hedge and standardize the spread using that window alone. Fix the lag before testing. Record the longest finite $H_1$ lifetime, taking zero if none exists. Compare it with the same statistic on shuffled blocks of spread data, rebuilding delay vectors after shuffling. Vary block size to check sensitivity. This is a diagnostic for temporal structure. Test any forecast separately on later windows after costs.
+\key{Exercise}
+Replace the unit square by a $1\times 2$ rectangle. The last sides appear at 2 and both diagonals at $\sqrt5$. The bar is $[2,\sqrt5)$.
+\end{document}

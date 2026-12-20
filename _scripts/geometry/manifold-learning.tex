@@ -1,0 +1,89 @@
+\input{style}
+\newcommand{\topic}{Manifold learning}
+\begin{document}
+\cover{ink}{01}{Manifold Learning}
+\begin{center}
+\begin{tikzpicture}[scale=1.35]
+\foreach \i in {0,...,18}{
+\draw[mint!70!ink,thin] plot[domain=0:780,samples=180] ({(.27+.003*\x)*cos(\x)+.104*\i-1},{(.27+.003*\x)*sin(\x)*.79+.066*\i-.6});}
+\foreach \i in {0,10,...,780}{
+\draw[mint!45!ink] ({(.27+.003*\i)*cos(\i)-1},{(.27+.003*\i)*sin(\i)*.79-.6}) -- ++(1.872,1.188);}
+\draw[gold,very thick] plot[domain=180:748,samples=180] ({(.27+.003*\x)*cos(\x)-.064},{(.27+.003*\x)*sin(\x)*.79-.006});
+\end{tikzpicture}
+\end{center}
+\finishcover{When two points look close, how far apart are they along the curve?}
+\lessonpage{01 / DISTANCE}{A shortcut through empty space}
+A thin wire bends into a U. A bead on the wire has one degree of freedom, even though we record two coordinates. A single number, distance along the wire, tells us where the bead is.
+\begin{center}
+\begin{tikzpicture}[scale=.82]
+\draw[teal,very thick] (-1,3)--(-1,0) arc(180:360:1)--(1,3);
+\foreach \i in {0,...,6}{\foreach \a in {-1,1}{\fill[teal] (\a,.5*\i) circle(2pt);}}
+\foreach \i in {210,240,...,330}{\fill[teal](\i:1) circle(2pt);}
+\draw[rust,dashed,thick] (-1,3)--node[below]{2}(1,3);
+\node[above] at (-1,3){$A$};\node[above] at (1,3){$B$};
+\draw[->] (1.7,1)--(2.9,1);
+\draw[teal,very thick] (3.6,1)--(9,1);
+\foreach \i in {0,...,6}{\fill[teal] (3.6+.295*\i,1) circle(2pt);\fill[teal] (9-.295*\i,1) circle(2pt);}
+\foreach \i in {1,...,5}{\fill[teal] (5.37+.31*\i,1) circle(2pt);}
+\node[above] at (3.6,1){$A$};\node[above] at (9,1){$B$};
+\node[below] at (6.3,.84){$6+\pi$};
+\end{tikzpicture}
+\end{center}
+\capline{The dashed line crosses the gap. Straightening the wire preserves the travel distance between every pair of beads.}
+\key{Ambient distance}
+For $A=(-1,3)$ and $B=(1,3)$, the Euclidean distance is
+\[
+ \|A-B\|_2=\sqrt{(-1-1)^2+(3-3)^2}=2.
+\]
+\key{Intrinsic distance}
+The shortest path constrained to the wire goes down three units, around a semicircle of radius one, then up three units. Thus
+\[
+ d_M(A,B)=3+\int_0^\pi 1\,d\theta+3=6+\pi\approx9.14.
+\]
+A one-dimensional manifold looks like an interval locally. Here the tips are boundary points. Manifold learning asks whether samples alone let us recover coordinates like this arc length.
+\lessonpage{02 / ISOMAP}{From neighbors to a coordinate}
+\key{1. Estimate distances along the wire}
+Join points at Euclidean distance at most $0.6$. Give each edge its Euclidean length. In the drawing the straight steps have length $0.5$ and the six circular steps have length $2\sin(\pi/12)\approx0.518$. Only consecutive points connect. The graph distance is
+\[
+ D_{AB}=12(0.5)+6\cdot 2\sin(\pi/12)\approx9.106.
+\]
+The small underestimate comes from replacing arcs by chords. At radius $2$ a direct edge crosses the gap. Below $0.5$ the graph disconnects.
+\key{2. Recover coordinates from distances}
+Suppose centered coordinates $y_i$ exist, so $\sum_i y_i=0$. Set $G_{ij}=y_i^\top y_j$ and $S_{ij}=D_{ij}^2$. Expanding a square gives
+\[
+ S_{ij}=\|y_i-y_j\|^2=G_{ii}+G_{jj}-2G_{ij}.
+\]
+Write $g_i=G_{ii}$, $\mathbf1=(1,\ldots,1)^\top$ and $J=I-\mathbf1\mathbf1^\top/n$. Since $J\mathbf1=0$ and centering gives $JGJ=G$,
+\[
+ JSJ=J(g\mathbf1^\top+\mathbf1g^\top-2G)J=-2G.
+\]
+Hence diagonalize $-JSJ/2$. For each retained positive eigenvalue $\lambda_k$ with unit eigenvector $v_k$, use $\sqrt{\lambda_k}v_k$ as a coordinate column. This is classical multidimensional scaling.
+\key{3. Check the result}
+On a chain, cumulative edge lengths already realize all graph distances on a line. Centering those lengths gives a rank-one Gram matrix. In general, large negative eigenvalues warn that no exact Euclidean realization exists. Check the neighbor graph before interpreting the picture.
+\lessonpage{03 / TIME SERIES}{One spread, two directions}
+Consider a synthetic ES--NQ log spread $s_t=\log E_t-\alpha-\beta\log N_t$ with fixed coefficients. To isolate the geometry, set $s_t=\cos(2\pi t/40)$. Compare two observations with the same spread.
+\begin{center}
+\begin{tikzpicture}[x=.14cm,y=1.08cm]
+\draw[gray,->](0,0)--(43,0) node[right]{$t$};
+\draw[teal,very thick] plot[domain=0:40,samples=101](\x,{cos(9*\x)});
+\foreach \i in {10,30}{\fill[rust](\i,0) circle(2.5pt);\node[above right] at (\i,0){\small\i};}
+\begin{scope}[shift={(61,0)},x=1.08cm]
+\draw[gray,->](-1.35,0)--(1.4,0)node[right]{$s_t$};
+\draw[gray,->](0,-1.3)--(0,1.35)node[above]{$s_{t-10}$};
+\draw[teal,very thick](0,0)circle[radius=1];
+\fill[rust](0,1)circle(2.5pt)node[right]{10};
+\fill[rust](0,-1)circle(2.5pt)node[right]{30};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+At $t=10$ the spread falls through zero. At $t=30$ it rises through zero. Add a lag of ten observations. With $\theta_t=2\pi t/40$,
+\[
+ x_t=(s_t,s_{t-10})=(\cos\theta_t,\cos(\theta_t-\pi/2))
+ =(\cos\theta_t,\sin\theta_t).
+\]
+Now $x_{10}=(0,1)$ and $x_{30}=(0,-1)$. The points are separated by a diameter. A single global line coordinate would have to cut the circle somewhere. The companion TDA note explains how to detect this loop.
+\key{A check on real data}
+Fit the hedge and scaling on a past window only. For each new delay vector, find similar historical vectors whose forward outcomes are already known. Compare their subsequent spread changes with those from matching on $s_t$ alone. Exclude overlapping windows and evaluate on later dates. A loop alone establishes no forecast advantage.
+\key{Exercise}
+What if the lag is 20? Since $\cos(\theta-\pi)=-\cos\theta$, all points lie on $y=-x$. The representation loses direction again.
+\end{document}

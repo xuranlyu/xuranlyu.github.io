@@ -1,5 +1,23 @@
 [
   {
+    "slug": "manifold-learning",
+    "title": "Manifold Learning",
+    "kind": "Notes",
+    "pages": 4,
+    "summary": "Follow a bead around a bent wire, then reconstruct its position with Isomap. A simulated ES–NQ spread shows how a time lag can distinguish rising and falling movements at the same spread level.",
+    "sample": 2,
+    "label": "A shortcut through empty space"
+  },
+  {
+    "slug": "topological-data-analysis",
+    "title": "Topological Data Analysis (TDA)",
+    "kind": "Notes",
+    "pages": 4,
+    "summary": "When do four points form a loop? Build a Vietoris–Rips complex, calculate its persistence barcode, and see how the choice of lag changes a synthetic ES–NQ example.",
+    "sample": 2,
+    "label": "Four dots and a hole"
+  },
+  {
     "slug": "trading-under-uncertainty",
     "title": "Trading Under Uncertainty",
     "kind": "Textbook",
