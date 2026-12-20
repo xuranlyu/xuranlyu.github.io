@@ -28,13 +28,13 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 
 <h2>One sentence, twice</h2>
 
-<p>Two gazetteers from eastern Guizhou, for Yuqing county (printed 1718) and Sizhou prefecture (printed 1722), say the same thing:</p>
+<p>Two gazetteers from eastern Guizhou, for Yuqing county (an edition dated 1718) and Sizhou prefecture (a 1722 edition), say the same thing:</p>
 
-<blockquote>海椒，俗名辣火，土苗用以代盐。<br>“Haijiao, commonly called ‘fire-hot’; the Tu and Miao people use it in place of salt.”</blockquote>
+<blockquote>海椒，俗名辣火。土苗用以代鹽。<br>“Haijiao, commonly called ‘fire-hot’; the Tu and Miao people use it in place of salt.”</blockquote>
 
 <p>In place of salt. Guizhou had no salt of its own. Everything it ate had to be brought in, over mountains, by merchants licensed by the state.</p>
 
-<p>These are not the first records of chili as food. A Zhejiang gazetteer from half a century earlier already says chili can stand in for pepper. And because the two Guizhou entries share their wording word for word, they may be one observation copied twice rather than two independent ones. Still, they are the first texts I know of that tie chili to salt.</p>
+<p>These are not the first records of chili as food. A Zhejiang gazetteer from half a century earlier already says chili can stand in for pepper. And because the two Guizhou entries share their wording word for word, they may be one observation copied twice rather than two independent ones. Still, they are the first texts I know of that tie chili to salt. I have since looked at the Yuqing page itself, in a facsimile of the woodblock edition: the sentence is there, at the end of a list of medicinal plants. It tells us that people did this. It does not tell us why, and the date belongs to the book, not to the habit.</p>
 
 <h2>Salt was a monopoly</h2>
 

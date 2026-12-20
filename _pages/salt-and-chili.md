@@ -32,7 +32,7 @@ math: true
 <section class="aside-row ruled" id="idea">
   <h2>The idea</h2>
   <div>
-    <p>Two Guizhou gazetteers, for Yuqing county (printed 1718) and Sizhou prefecture (printed 1722), carry the same sentence: the local Tu and Miao people use chili “in place of salt” (土苗用以代盐). Guizhou had no salt source of its own. Chili had been recorded earlier, in the east and north, as a garden plant and as a stand-in for pepper; these are the first texts I know of that say it replaced salt.</p>
+    <p>Two Guizhou gazetteers, for Yuqing county (an edition dated 1718) and Sizhou prefecture (a 1722 edition), carry the same sentence: the local Tu and Miao people use chili “in place of salt” (海椒，俗名辣火。土苗用以代鹽。). I have checked the Yuqing entry against a facsimile of the original page, where it closes a list of medicinal plants. The sentence shows that people did this, not why, and the year dates the edition, not the practice. Guizhou had no salt source of its own. Chili had been recorded earlier, in the east and north, as a garden plant and as a stand-in for pepper; these are the first texts I know of that say it replaced salt.</p>
     <p>Under the Qing salt monopoly every county was legally assigned to one salt district, and only that district’s licensed merchants could sell salt there. Assigned supply routes therefore changed abruptly at district borders. If chili and salt substitute in taste, places where salt was harder or dearer to get should have turned to chili earlier. Liang Pinghan has made a version of this argument for Sichuan and Hunan; what is missing is evidence where access to salt varies for reasons other than climate, migration and war.</p>
   </div>
 </section>
