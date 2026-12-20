@@ -44,6 +44,15 @@ nav_order: 2
   </div>
 </section>
 
+<section class="aside-row ruled" id="mackinnon">
+  <h2>Critical values by simulation</h2>
+  <div>
+    <p class="meta">Replication note · December 2026</p>
+    <p>The Engle–Granger test, a standard first check in pairs trading, has no closed-form null distribution, so its critical values come from MacKinnon’s (2010) simulated tables. I re-derived his values for a pair of series from 13 million simulated pairs. The asymptotic 5% value comes out at −3.3348 against his −3.3361, and the whole critical-value curve for samples of 20 to 1,000 agrees with his to within 0.0024.</p>
+    <a class="text-link" href="{{ '/research/mackinnon-replication/' | relative_url }}">Note and notebook <span>→</span></a>
+  </div>
+</section>
+
 <section class="aside-row ruled" id="empirical">
   <h2>Empirical projects</h2>
   <div class="entries">
