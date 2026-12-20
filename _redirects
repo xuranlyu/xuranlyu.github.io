@@ -1,0 +1,28 @@
+/publications /notes/ 301
+/publications/ /notes/ 301
+
+# These paths belonged to the sample site. Remove the corresponding temporary
+# rules if a real blog, project archive or course directory is added.
+/blog /notes/ 302
+/blog/ /notes/ 302
+/blog/* /notes/ 302
+/books /notes/ 302
+/books/ /notes/ 302
+/books/* /notes/ 302
+/projects /research/ 302
+/projects/ /research/ 302
+/projects/* /research/ 302
+/repositories /research/ 302
+/repositories/ /research/ 302
+/teaching /notes/#teaching 302
+/teaching/ /notes/#teaching 302
+/teachings /notes/#teaching 302
+/teachings/ /notes/#teaching 302
+/teachings/* /notes/#teaching 302
+/news / 302
+/news/ / 302
+/news/* / 302
+/people / 302
+/people/ / 302
+/_pages/dropdown / 302
+/_pages/dropdown/ / 302

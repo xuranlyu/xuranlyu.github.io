@@ -1,0 +1,1 @@
+(()=>{const e=document.querySelector(".shelf-tools"),t=e.querySelectorAll("button"),o=document.querySelectorAll(".shelf article");for(const e of t)e.addEventListener("click",()=>{for(const o of t)o.setAttribute("aria-pressed",String(o===e));for(const t of o)t.hidden=!!e.dataset.kind&&t.dataset.kind!==e.dataset.kind});e.hidden=!1})();

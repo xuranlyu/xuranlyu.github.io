@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#22695b" stroke-width=".6" opacity=".14">
+<path d="M27,16 27,168" />
+<path d="M61,16 61,168" />
+<path d="M95,16 95,168" />
+<path d="M129,16 129,168" />
+<path d="M163,16 163,168" />
+<path d="M197,16 197,168" />
+<path d="M231,16 231,168" />
+<path d="M265,16 265,168" />
+<path d="M299,16 299,168" />
+<path d="M333,16 333,168" />
+<path d="M15,24 345,24" />
+<path d="M15,58 345,58" />
+<path d="M15,92 345,92" />
+<path d="M15,126 345,126" />
+<path d="M15,160 345,160" />
+</g>
+<path d="M177,158 177,136 324,136 324,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M103.5,158 103.5,114 177,114 177,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M79,158 79,92 128,92 128,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M66.8,158 66.8,70 103.5,70 103.5,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M59.4,158 59.4,48 88.8,48 88.8,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M54.5,158 54.5,26 79,26 79,158" stroke="#22695b" stroke-width="1.5" fill="#22695b" fill-opacity=".09"/>
+<path d="M26,158 340,158" stroke="#22695b" stroke-width="1.1"/>
+</svg>
