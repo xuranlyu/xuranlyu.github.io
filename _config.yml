@@ -197,6 +197,7 @@ exclude:
   - assets/js/
   - assets/json/
   - assets/jupyter/
+  - assets/salt-chili/*.ipynb
   - assets/pdf/example_pdf.pdf
   - assets/plotly/
   - assets/rendercv/

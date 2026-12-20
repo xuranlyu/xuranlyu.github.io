@@ -1,0 +1,6 @@
+subset,n,spearman
+All twelve,12,0.637
+Without Sichuan,11,0.675
+Without Hunan and Hubei,10,0.513
+Positive distance only,8,0.19
+"Positive distance, without Sichuan",7,0.321

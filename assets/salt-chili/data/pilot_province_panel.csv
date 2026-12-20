@@ -1,0 +1,13 @@
+province,chili_index,sichuan_pepper_index,black_pepper_index,total_index,source_x,note,capital,lat,lon,salt_district,supply_type,district_centre,source_y,km_to_district_centre
+Sichuan,129.0,16.0,6.0,151.0,Lan (2001) Table 14,,Chengdu,30.66,104.07,Sichuan (well salt),"inland, own wells",Zigong,Liu (1990); Zelin (2005),162
+Hunan,52.0,2.0,5.0,59.0,Lan (2001) Table 14,,Changsha,28.23,112.94,Lianghuai,"inland, imported",Yangzhou,Fan Jinmin; Liu (1990),774
+Hubei,16.0,1.4,11.8,29.2,Lan (2001) Table 14,,Wuchang,30.55,114.31,Lianghuai,"inland, imported",Yangzhou,Fan Jinmin; Liu (1990),525
+Shanghai,8.3,1.5,1.7,11.5,Lan (2001) Table 14,,Songjiang,31.03,121.23,Liangzhe,"coastal, sea salt",Hangzhou,Fan Jinmin,133
+Zhejiang,9.9,2.6,1.0,13.5,Lan (2001) Table 14,,Hangzhou,30.27,120.16,Liangzhe,"coastal, sea salt",Hangzhou,Fan Jinmin,0
+Jiangsu,9.0,6.5,1.9,17.4,Lan (2001) Table 14,,Jiangning (Nanjing),32.06,118.8,Lianghuai,"coastal, sea salt",Yangzhou,Fan Jinmin,68
+Shandong,3.2,12.5,0.2,15.9,Lan (2001) Table 14,,Jinan,36.65,117.0,Shandong,"coastal, sea salt",Jinan,Chiang (1983); seat assumed,0
+Beijing,18.7,4.0,3.4,26.1,Lan (2001) Table 14,,Shuntian (Beijing),39.9,116.41,Changlu,"coastal, sea salt",Tianjin,"Qinding Da Qing huidian zeli, juan 45",109
+Shaanxi,11.2,4.5,9.0,24.7,Lan (2001) Table 14,,Xi'an,34.34,108.94,Hedong (lake salt),"inland, imported",Yuncheng,"Gujin tushu jicheng, Zhifang dian 290",203
+Anhui,7.5,7.5,4.7,19.9,Lan (2001) Table 14,Table 14 prints mala 7.5; components sum to 19.7 vs printed total 19.9 (Table 11 gives mala 7.7),Anqing,30.54,117.06,Lianghuai,"inland, imported",Yangzhou,Fan Jinmin,303
+Fujian,2.9,4.1,4.2,11.2,Lan (2001) Table 14,,Fuzhou,26.07,119.3,Fujian,"coastal, sea salt",Fuzhou,Chiang (1983),0
+Guangdong,6.7,0.04,2.1,8.84,Lan (2001) Table 14,,Guangzhou,23.13,113.26,Guangdong,"coastal, sea salt",Guangzhou,Chiang (1983),0

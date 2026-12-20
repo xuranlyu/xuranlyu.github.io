@@ -35,6 +35,15 @@ nav_order: 2
   </div>
 </section>
 
+<section class="aside-row ruled" id="salt-and-chili">
+  <h2>Salt and chili</h2>
+  <div>
+    <p class="meta">Research note · Version 2 · December 2026</p>
+    <p>Chili reached China through its coasts but conquered the interior. Under the Qing salt monopoly each county was legally assigned to one salt district, so assigned supply changed at district borders. I ask whether harder access to salt pushed inland households towards chili. The first step is to show that a legal border changed what salt actually cost, which in southern Hunan it apparently did not.</p>
+    <a class="text-link" href="{{ '/research/salt-and-chili/' | relative_url }}">Note, map and pilot data <span>→</span></a>
+  </div>
+</section>
+
 <section class="aside-row ruled" id="empirical">
   <h2>Empirical projects</h2>
   <div class="entries">
