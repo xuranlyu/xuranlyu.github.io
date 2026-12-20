@@ -15,6 +15,10 @@ math: true
   .downloads li + li { margin-top: 0.35rem; }
   .pilot-table { margin: 1.2rem 0 1.4rem; border-collapse: collapse; font-size: 0.95rem; }
   .pilot-table th, .pilot-table td { padding: 0.25rem 0.9rem 0.25rem 0; text-align: left; border-bottom: 1px solid var(--line); }
+  .ref-group { font-size: 1rem; margin: 1.4rem 0 0.5rem; }
+  .ref-list { padding-left: 1.1rem; font-size: 0.92rem; line-height: 1.5; }
+  .ref-list li + li { margin-top: 0.45rem; }
+  .ref-links { white-space: nowrap; }
 </style>
 
 <header class="page-head">
@@ -26,6 +30,7 @@ math: true
     <a class="text-link" href="#map">Explore the map <span>↓</span></a>
     <a class="text-link" href="{{ '/assets/salt-chili/notebook.html' | relative_url }}">Pilot notebook <span>↗</span></a>
     <a class="text-link" href="{{ '/thoughts/salt-and-chili/' | relative_url }}">The essay version <span>→</span></a>
+    <a class="text-link" href="#references">References <span>↓</span></a>
   </p>
 </header>
 
@@ -163,6 +168,61 @@ math: true
       <li><a class="text-link" href="{{ '/assets/pdf/salt-and-chili-note-v2.pdf' | relative_url }}">Research note, version 2 (PDF)</a></li>
       <li><a class="text-link" href="https://github.com/xuranlyu/xuranlyu.github.io/blob/main/assets/salt-chili/salt-chili-pilot.ipynb">Pilot notebook (.ipynb, on GitHub)</a></li>
       <li><a class="text-link" href="{{ '/assets/salt-chili/data/pilot_province_panel.csv' | relative_url }}" download>Province data (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/pilot_sensitivity.csv' | relative_url }}" download>Rank correlations (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/early_chili_records.csv' | relative_url }}" download>Early records (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_border_prefectures.csv' | relative_url }}" download>Border prefectures (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_forced_distance_proxy.csv' | relative_url }}" download>Forced distance (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/liang_sichuan_salt_per_capita.csv' | relative_url }}" download>Sichuan salt series (CSV)</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="aside-row ruled" id="references">
+  <h2>References</h2>
+  <div>
+    <p>Every work the research note cites. I don’t post copies of other people’s papers here; where a free, legal copy exists, the entry links to it. Free working-paper versions can differ from the published article.</p>
+    <h3 class="ref-group">Chili in China</h3>
+    <ul class="ref-list">
+      <li>Anonymous (2025). 文化丨贵州辣食文化溯源 [Tracing Guizhou's spicy food culture]. <em>The Paper</em> (澎湃号·政务), 23 November 2025. <span class="ref-links"><a class="text-link" href="https://www.thepaper.cn/newsDetail_forward_32026406">article</a></span></li>
+      <li>Billing, J. and P. W. Sherman (1998). Antimicrobial functions of spices: Why some like it hot. <em>Quarterly Review of Biology</em> 73(1), 3–49. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1086/420058">DOI</a></span></li>
+      <li>Cao Yu 曹雨 (2019). <em>中国食辣史</em> [A history of chili eating in China]. Beijing United Publishing. Quoted via the author's articles and interviews in <em>The Paper</em>.</li>
+      <li>Cheng Jie 程杰 (2020). 我国辣椒起源与早期传播考：起源山东，来自朝鲜半岛 [The origin and early spread of chili in China]. <em>The Paper</em> (澎湃新闻). <span class="ref-links"><a class="text-link" href="https://www.thepaper.cn/newsDetail_forward_8383960">article</a></span></li>
+      <li>Dott, B. R. (2020). <em>The Chile Pepper in China: A Cultural Biography</em>. Columbia University Press. <span class="ref-links"><a class="text-link" href="https://doi.org/10.7312/dott19532">DOI</a></span></li>
+      <li>Lan Yong 蓝勇 (2001). 中国饮食辛辣口味的地理分布及其成因研究 [The reasons and distribution of pungent flavour districts in China's dietetics]. <em>地理研究</em> 20(2), 229–237. <span class="ref-links"><a class="text-link" href="https://www.dlyj.ac.cn/CN/10.11821/yj2001020014">journal page (free)</a></span></li>
+      <li>Li, Q., Y. Cui, R. Jin, et al. (2017). Enjoyment of spicy flavor enhances central salty-taste perception and reduces salt intake and blood pressure. <em>Hypertension</em> 70(6), 1291–1299. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1161/hypertensionaha.117.09950">DOI</a> · <a class="text-link" href="https://www.ahajournals.org/doi/pdf/10.1161/HYPERTENSIONAHA.117.09950">free at the publisher</a></span></li>
+      <li>Liang Pinghan 梁平汉 (c. 2014). 中国烹饪创新背后的经济动力：以川菜发展历程为例 [The economics of culinary innovation in China: The case of Sichuan cuisine]. Manuscript listed as accepted by <em>经济资料译丛</em>, Xiamen University. <span class="ref-links"><a class="text-link" href="https://jzyc.xmu.edu.cn/info/1012/1123.htm">manuscript page</a></span></li>
+      <li>Ma, C., Z. Song, X. Yan and G. Zhao (2018). Accounting for tastes: Do low-income populations have a higher preference for spicy foods? <em>Journal of Chinese Sociology</em> 5, 17. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1186/s40711-018-0089-2">DOI</a> · <a class="text-link" href="https://journalofchinesesociology.springeropen.com/track/pdf/10.1186/s40711-018-0089-2">free at the publisher</a></span></li>
+      <li>Yan Zhe 闫哲 (2024). 谁人首载辣椒？——高濂《遵生八笺》“番椒”考 [Who first recorded chili?]. <em>The Paper</em>. <span class="ref-links"><a class="text-link" href="https://www.thepaper.cn/newsDetail_forward_27299138">article</a></span></li>
+      <li>Yu Weijie 俞为洁 (2019). 无心插柳：论辣椒在中国的选择性传播 [On the selective spread of chili in China]. <em>美食研究</em> 2019(1), 1–6.</li>
+      <li>《餘慶縣志》 [Gazetteer of Yuqing county], compiled by Jiang Shen 蔣深; Kangxi-era edition, dated Kangxi 57 (1718) by The Paper (2025). Juan 7, “Fengtu zhi”, image 21 of 38. <span class="ref-links"><a class="text-link" href="https://www.shidianguji.com/book/NA03130/chapter/1m6l9ggqxmybj">facsimile (Shidianguji)</a></span></li>
+    </ul>
+    <h3 class="ref-group">Salt in Qing China</h3>
+    <ul class="ref-list">
+      <li>CHGIS, Version 6 (2016). © Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, December 2016. 1820 layers, Harvard Dataverse. <span class="ref-links"><a class="text-link" href="https://doi.org/10.7910/DVN/ST5KKM">Dataverse</a></span></li>
+      <li>Chiang, T.-C. (1983). The salt trade in Ch'ing China. <em>Modern Asian Studies</em> 17(2), 197–219. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1017/s0026749x00015602">DOI</a></span></li>
+      <li>Fan Jinmin 范金民. 明代徽州盐商盛于两淮的时间与原因 [When and why Huizhou salt merchants rose in Lianghuai]. <span class="ref-links"><a class="text-link" href="https://www.aisixiang.com/data/117025.html">reprint</a></span></li>
+      <li>Fang Zhiyuan 方志远. 明清湘鄂赣地区的“淮界”与私盐 [The Huai salt territory and illicit salt in Hunan, Hubei and Jiangxi]. <span class="ref-links"><a class="text-link" href="https://www.sinoss.net/uploadfile/2010/1130/4751.pdf">PDF</a></span></li>
+      <li>Huang Guoxin 黄国信 (2005). 清代“淮粤之争”中的边界 [The boundary in the Qing Huai–Yue salt dispute]. <em>历史人类学学刊</em> 3(1), 31–76.</li>
+      <li>Liu, T.-J. (1990). Feature of imperfect competition of the Ming–Ch'ing salt market. In Y.-S. Lee and T.-J. Liu (eds.), <em>China's Market Economy in Transition</em>, 259–327. Taipei: Institute of Economics, Academia Sinica.</li>
+      <li>Miao, M., L. Zhang and Y. Zhao (2023). Trafficking, violence, and revolution: Evidence from the salt charter system in Qing China. Working paper.</li>
+      <li>Wang, R. (2023). The social cost of state monopoly: China's salt monopoly system and the rise of secret societies, 1640–1910. SSRN working paper. <span class="ref-links"><a class="text-link" href="https://doi.org/10.2139/ssrn.4445257">SSRN (free)</a></span></li>
+    </ul>
+    <h3 class="ref-group">Economics and empirical design</h3>
+    <ul class="ref-list">
+      <li>Atkin, D. (2016). The caloric costs of culture: Evidence from Indian migrants. <em>American Economic Review</em> 106(4), 1144–1181. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1257/aer.20140297">DOI</a> · <a class="text-link" href="https://doi.org/10.2139/ssrn.2306113">free working-paper version (SSRN, 2013)</a></span></li>
+      <li>Becker, G. S. and K. M. Murphy (1988). A theory of rational addiction. <em>Journal of Political Economy</em> 96(4), 675–700. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1086/261558">DOI</a></span></li>
+      <li>Bronnenberg, B. J., J.-P. H. Dubé and M. Gentzkow (2012). The evolution of brand preferences: Evidence from consumer migration. <em>American Economic Review</em> 102(6), 2472–2508. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1257/aer.102.6.2472">DOI</a></span></li>
+      <li>Chen, S. and J. K.-s. Kung (2016). Of maize and men: The effect of a New World crop on population and economic growth in China. <em>Journal of Economic Growth</em> 21(1), 71–99. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1007/s10887-016-9125-8">DOI</a> · <a class="text-link" href="https://doi.org/10.2139/ssrn.2102295">free working-paper version (SSRN, 2012)</a></span></li>
+      <li>Dell, M. (2010). The persistent effects of Peru's mining <em>mita</em>. <em>Econometrica</em> 78(6), 1863–1903. <span class="ref-links"><a class="text-link" href="https://doi.org/10.3982/ECTA8121">DOI</a> · <a class="text-link" href="https://doi.org/10.2139/ssrn.1596425">free working-paper version (SSRN, 2010)</a></span></li>
+      <li>Jia, R. (2014). Weather shocks, sweet potatoes and peasant revolts in historical China. <em>Economic Journal</em> 124(575), 92–118. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1111/ecoj.12037">DOI</a> · <a class="text-link" href="https://hicn.org/wp-content/uploads/2012/06/wp93.pdf">free working-paper version (HiCN)</a></span></li>
+      <li>Keele, L. J. and R. Titiunik (2015). Geographic boundaries as regression discontinuities. <em>Political Analysis</em> 23(1), 127–155. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1093/pan/mpu014">DOI</a> · <a class="text-link" href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A59F3077F49AD2B908B531F6E458430/S1047198700011645a.pdf/div-class-title-geographic-boundaries-as-regression-discontinuities-div.pdf">free at the publisher</a></span></li>
+      <li>Nunn, N. and N. Qian (2010). The Columbian exchange: A history of disease, food, and ideas. <em>Journal of Economic Perspectives</em> 24(2), 163–188. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1257/jep.24.2.163">DOI</a> · <a class="text-link" href="https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.24.2.163">free at the publisher</a></span></li>
+    </ul>
+    <h3 class="ref-group">Optimal transport and diffusion</h3>
+    <ul class="ref-list">
+      <li>Ammerman, A. J. and L. L. Cavalli-Sforza (1971). Measuring the rate of spread of early farming in Europe. <em>Man</em> 6(4), 674–688. <span class="ref-links"><a class="text-link" href="https://doi.org/10.2307/2799190">DOI</a></span></li>
+      <li>Aronson, D. G. and H. F. Weinberger (1978). Multidimensional nonlinear diffusion arising in population genetics. <em>Advances in Mathematics</em> 30(1), 33–76. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1016/0001-8708(78)90130-5">DOI</a> · <a class="text-link" href="https://doi.org/10.1016/0001-8708(78)90130-5">free at the publisher</a></span></li>
+      <li>Beckmann, M. (1952). A continuous model of transportation. <em>Econometrica</em> 20(4), 643–660. <span class="ref-links"><a class="text-link" href="https://doi.org/10.2307/1907646">DOI</a></span></li>
+      <li>Fisher, R. A. (1937). The wave of advance of advantageous genes. <em>Annals of Eugenics</em> 7(4), 355–369. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1111/j.1469-1809.1937.tb02153.x">DOI</a> · <a class="text-link" href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-1809.1937.tb02153.x">free at the publisher</a></span></li>
+      <li>Galichon, A. (2016). <em>Optimal Transport Methods in Economics</em>. Princeton University Press. <span class="ref-links"><a class="text-link" href="https://doi.org/10.23943/princeton/9780691172767.001.0001">DOI</a> · <a class="text-link" href="https://doi.org/10.2139/ssrn.2699381">free draft (SSRN, 2015)</a></span></li>
+      <li>Kolmogorov, A., I. Petrovsky and N. Piskunov (1937). Étude de l'équation de la diffusion avec croissance de la quantité de matière et son application à un problème biologique. <em>Bulletin de l'Université d'État à Moscou, Série internationale, Section A</em> 1(6), 1–25.</li>
+      <li>Santambrogio, F. (2015). <em>Optimal Transport for Applied Mathematicians</em>. Birkhäuser. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1007/978-3-319-20828-2">DOI</a></span></li>
+      <li>Villani, C. (2009). <em>Optimal Transport: Old and New</em>. Springer. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1007/978-3-540-71050-9">DOI</a></span></li>
     </ul>
   </div>
 </section>
