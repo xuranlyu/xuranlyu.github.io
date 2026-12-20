@@ -10,6 +10,10 @@
     {% if page.demo %}
       <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url }}">
     {% endif %}
+    {% if page.cointegration %}
+      <link rel="stylesheet" href="{{ '/assets/cointegration/essay.css' | relative_url }}">
+      <script defer src="{{ '/assets/cointegration/lab.js' | relative_url }}"></script>
+    {% endif %}
     <script src="{{ '/assets/profile/theme.js' | relative_url }}"></script>
     {% if page.math %}
       <script
@@ -38,6 +42,8 @@
             href="{{ link.url | relative_url }}"
             {% if page.url == link.url %}
               aria-current="page"
+            {% elsif page.cointegration and link.url == '/thoughts/' %}
+              aria-current="location"
             {% elsif page.demo and link.url == '/demos/' %}
               aria-current="location"
             {% endif %}
