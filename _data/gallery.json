@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "trading-under-uncertainty",
+    "title": "Trading Under Uncertainty",
+    "kind": "Textbook",
+    "pages": 534,
+    "summary": "A buyer instantly accepts your $55 offer on a contract worth $50 on average. What did the trade tell you? This question opens 27 chapters on probability, pricing, execution and risk.",
+    "sample": 45,
+    "label": "Building a probability model"
+  },
+  {
+    "slug": "summer-mathematics-learning-notes",
+    "title": "Summer Mathematics Learning Notes",
+    "kind": "Notes",
+    "pages": 176,
+    "summary": "From open sets and measurable functions to Brownian motion and Itô’s formula. The notes pair proof outlines with worked derivations in functional analysis and probability.",
+    "sample": 45,
+    "label": "Functional analysis"
+  }
+]
