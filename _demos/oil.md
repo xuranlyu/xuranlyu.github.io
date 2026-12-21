@@ -43,7 +43,7 @@ $$
 \partial_K^2\,(s-K)^+=\delta_s(K)\qquad\Longrightarrow\qquad C''(K)=p(K).
 $$
 
-So $$C$$ is convex, and its curvature is the probability. Breeden and Litzenberger pointed this out in 1978. You can also say it with a trade. Buy one call at $$K-h$$, sell two at $$K$$, buy one at $$K+h$$. That pays only if the price ends near $$K$$, so what it costs is the probability of ending there.
+So $$C$$ is convex, and its curvature is the probability. Breeden and Litzenberger pointed this out in 1978. You can also say it with a trade. Buy one call at $$K-h$$, sell two at $$K$$, buy one at $$K+h$$. That pays only if the price ends near $$K$$, so what it costs, divided by $$h^2$$, is the density there.
 
 ## Then you try it
 
