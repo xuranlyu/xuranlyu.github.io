@@ -22,6 +22,12 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 
 <article class="essay ruled">
 
+<p>This started with dinner. Butter chicken and mapo tofu are both red and both “hot”, but not in the same way. The butter chicken’s red comes mostly from Kashmiri chili, which is grown for colour more than heat. Mapo tofu adds Sichuan pepper, which is not a chili at all: its tingle comes from a different molecule acting on different nerves, and people match it to a vibration of about 50 Hz. Chinese calls all three of these plants 椒.</p>
+
+<figure>
+  <img src="{{ '/assets/salt-chili/img/three_peppers.png' | relative_url }}" alt="Three columns. Chili: capsaicin opens TRPV1, felt as burning heat. Sichuan pepper: hydroxy-alpha-sanshool blocks two-pore potassium channels and excites touch nerves, felt as tingling at about 50 Hz. Black pepper: piperine opens TRPV1 like capsaicin.">
+</figure>
+
 <p>Chili peppers are not Chinese. They came from the Americas, reached China by sea in the late sixteenth century, and first show up in the records of Zhejiang and Shandong as a curious garden plant. If you guessed where Chinese people would end up eating the most chili, you would guess the coast, where the plant arrived. You would be wrong. The coastal cuisines of Guangdong, Fujian, Jiangsu and Zhejiang stayed mild. The chili belt is inland: Sichuan, Hunan, Guizhou, western Hubei.</p>
 
 <p>The standard explanation is the weather. The historical geographer Lan Yong scored how much chili, Sichuan pepper and black pepper went into the recipes of twelve provincial cookbooks and found that the spiciest regions are the ones with cold, damp, sunless winters. That is a good answer, and it may be most of the answer. But there is a sentence in two old gazetteers that points somewhere else.</p>
@@ -31,6 +37,10 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 <p>Two gazetteers from eastern Guizhou, for Yuqing county (an edition dated 1718) and Sizhou prefecture (a 1722 edition), say the same thing:</p>
 
 <blockquote>海椒，俗名辣火。土苗用以代鹽。<br>“Haijiao, commonly called ‘fire-hot’; the Tu and Miao people use it in place of salt.”</blockquote>
+
+<figure>
+  <img src="{{ '/assets/salt-chili/img/three_jobs_of_a_chili.png' | relative_url }}" alt="Three jobs a chili can do: give heat in place of older pungent spices, give colour, and stand in for salt, the last being the hypothesis of this project.">
+</figure>
 
 <p>In place of salt. Guizhou had no salt of its own. Everything it ate had to be brought in, over mountains, by merchants licensed by the state.</p>
 
@@ -47,6 +57,12 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 <p>In my first version of this project I assumed that the legal border was a price border, so that people on the Huai side simply paid more. The historian Huang Guoxin quotes memorials from 1818 and 1824 that say otherwise: those three prefectures were Huai territory in name, but Huai salt barely arrived. Whatever salt people there ate, most of it was not the Huai salt the law assigned them.</p>
 
 <p>That changes the question. Before asking whether chili use jumps at a salt border, I have to show that the price of salt jumped there. Where it did not, the salt story predicts no jump at all, which is a useful test in its own right.</p>
+
+<p>Rivers make it harder still. Salt moved by boat, so I redid the distances on the 1820 river network. Southern Hunan still comes out as the place where the law forced salt furthest, which is exactly where smuggling paid best. The Jiangxi side, where the border is likelier to have held, turns out in the model to be where the law hardly mattered, because the Gan River brought Huai salt cheaply anyway.</p>
+
+<figure>
+  <img src="{{ '/assets/salt-chili/img/river_route_forced_cost.png' | relative_url }}" alt="Map of Hunan and Jiangxi shaded by how much more the legally assigned salt cost than the cheapest salt, highest in Yongzhou and southern Baoqing and lowest in Ji'an, with 1820 rivers and the Huai–Yue border.">
+</figure>
 
 <figure>
   <img src="{{ '/assets/salt-chili/img/model_border_mechanism.png' | relative_url }}" alt="Illustration: if each side really receives its assigned salt, the salt price jumps at a salt-district border, and the chili share of seasoning jumps with it.">

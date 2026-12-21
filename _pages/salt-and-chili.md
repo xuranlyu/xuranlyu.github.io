@@ -22,23 +22,48 @@ math: true
 </style>
 
 <header class="page-head">
-  <p class="eyebrow">Research note · Version 2 · December 2026</p>
+  <p class="eyebrow">Research note · Version 3 · December 2026</p>
   <h1>Salt access and the taste for chili</h1>
   <p>Chili reached China through its coasts, yet the cuisines that made it famous are inland. I ask whether access to salt, which the Qing state controlled through a monopoly, pushed inland households to season their food with chili instead, and whether that habit lasted. The project has not yet established any such effect; this page sets out what it would take.</p>
   <p class="actions">
-    <a class="primary" href="{{ '/assets/pdf/salt-and-chili-note-v2.pdf' | relative_url }}">Read the note (PDF) <span>↗</span></a>
+    <a class="primary" href="{{ '/assets/pdf/salt-and-chili-note-v3.pdf' | relative_url }}">Read the note (PDF) <span>↗</span></a>
     <a class="text-link" href="#map">Explore the map <span>↓</span></a>
     <a class="text-link" href="{{ '/assets/salt-chili/notebook.html' | relative_url }}">Pilot notebook <span>↗</span></a>
+    <a class="text-link" href="{{ '/assets/salt-chili/river-network-notebook.html' | relative_url }}">River-network notebook <span>↗</span></a>
     <a class="text-link" href="{{ '/thoughts/salt-and-chili/' | relative_url }}">The essay version <span>→</span></a>
     <a class="text-link" href="#references">References <span>↓</span></a>
   </p>
 </header>
 
+<section class="aside-row ruled" id="prologue">
+  <h2>Three peppers</h2>
+  <div>
+    <p>Butter chicken and mapo tofu are both red and both “hot”, yet they are not hot in the same way. Part of the difference is the chili. Classic recipes for butter chicken call for Kashmiri chili powder, ground from cultivars that give a bright red colour with low pungency: it is there for colour more than heat. The rest of the difference is a second plant. Mapo tofu is finished with Sichuan pepper (花椒, in many places sold as 麻椒), which is not a chili at all. Chinese writes 椒 for three unrelated plants: chili, Sichuan pepper and black pepper.</p>
+    <p>They work on different senses. Chili’s capsaicin opens TRPV1, an ion channel in pain-sensing neurons that also opens at painful temperatures: to the nerve, chili is heat. Black pepper’s piperine opens the same channel. Sichuan pepper’s hydroxy-α-sanshool works another way: it excites sensory neurons by blocking two-pore potassium channels, and people match the tingle it leaves on the lips to a vibration of about 50 Hz. The 麻辣 of mapo tofu is two senses at once, not one sense twice.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/three_peppers.png' | relative_url }}" alt="Three columns. Chili (Capsicum, nightshade family): capsaicin opens TRPV1, felt as burning heat. Sichuan pepper (Zanthoxylum, citrus family): hydroxy-alpha-sanshool blocks two-pore potassium channels and excites touch nerves, felt as tingling matched to about 50 Hz. Black pepper (Piper nigrum, pepper family): piperine opens TRPV1 like capsaicin. A bracket under chili and Sichuan pepper reads: 麻辣 in mapo tofu, two different senses at once.">
+      <figcaption>Three plants called 椒: the main pungent compound of each (structures from PubChem), what it acts on and what it feels like. Sources: Caterina et al. (1997), Bautista et al. (2008), McNamara et al. (2005), Hagura et al. (2013). A schematic, not data.</figcaption>
+    </figure>
+    <p>Chili came last. It was domesticated in Mexico and, after European contact, spread round the world in under two centuries, hardier than black pepper and more pungent. Wherever it arrived it took over some of the jobs of older seasonings, and Chinese texts say so in as many words: a Kangxi-era Shanyin gazetteer says chili “can stand in for 椒”, and the <em>Huajing</em> of 1688 says that ground chili was used in winter in place of black pepper. Yu Weijie argues that chili displaced Sichuan pepper and <em>zhuyu</em> (食茱萸) as the main pungent spices, except that Sichuan kept Sichuan pepper beside it, and the two became 麻辣.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/three_jobs_of_a_chili.png' | relative_url }}" alt="Three cards under the heading Three jobs a chili can do. Give heat, in place of older 椒: the 1671 Shanyin gazetteer, the 1688 Huajing, and Sichuan keeping 花椒 beside chili. Give colour: Kashmiri chili, low in pungency and bright red, the chili of classic butter chicken. Stand in for salt?: the 1718 Yuqing gazetteer says the Tu and Miao use it in place of salt; this is the hypothesis of the note.">
+      <figcaption>Three jobs a chili can do. The first two are documented; the third is the hypothesis this project examines.</figcaption>
+    </figure>
+    <p>The third job is the one this project is about. Heat and colour are jobs chili can do wherever it grows. Standing in for salt, if it happened on any scale, should have depended on where salt was dear, and in Qing China where salt was dear was decided partly by law.</p>
+  </div>
+</section>
+
 <section class="aside-row ruled" id="idea">
   <h2>The idea</h2>
   <div>
     <p>Two Guizhou gazetteers, for Yuqing county (an edition dated 1718) and Sizhou prefecture (a 1722 edition), carry the same sentence: the local Tu and Miao people use chili “in place of salt” (海椒，俗名辣火。土苗用以代鹽。). I have checked the Yuqing entry against a facsimile of the original page, where it closes a list of medicinal plants. The sentence shows that people did this, not why, and the year dates the edition, not the practice. Guizhou had no salt source of its own. Chili had been recorded earlier, in the east and north, as a garden plant and as a stand-in for pepper; these are the first texts I know of that say it replaced salt.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/early_chili_records.png' | relative_url }}" alt="Timeline of early chili records in China, 1591 to 1722, one row per place. Records begin in Zhejiang and Shandong; the 1671 Shanyin record is boxed as a pepper substitute; the Yuqing 1718 and Sizhou 1722 records in Guizhou are ringed as used in place of salt, with a note that they share one sentence.">
+      <figcaption>Early records of chili in China, by edition year and place. Ringed: the two Guizhou texts that say chili was used in place of salt; boxed: the Shanyin text that says it can replace pepper. Only the Yuqing entry has been checked against the original.</figcaption>
+    </figure>
+
     <p>Under the Qing salt monopoly every county was legally assigned to one salt district, and only that district’s licensed merchants could sell salt there. Assigned supply routes therefore changed abruptly at district borders. If chili and salt substitute in taste, places where salt was harder or dearer to get should have turned to chili earlier. Liang Pinghan has made a version of this argument for Sichuan and Hunan; what is missing is evidence where access to salt varies for reasons other than climate, migration and war.</p>
+
   </div>
 </section>
 
@@ -48,7 +73,7 @@ math: true
     <p>Nothing here is yet evidence that salt shaped taste. What the project adds is narrower:</p>
     <ol class="downloads">
       <li>It separates the salt territory a county was assigned in law, the salt that actually reached it, and what local writers recorded about seasoning. Any study that uses Qing salt borders as a source of variation, including recent work on trafficking and secret societies, needs to show that the border changed something on the ground.</li>
-      <li>It gives a simple reason why such borders can fail exactly where they should matter most: with a crossing cost \(e\), the price jump at a border is at most \(\min(\Delta, e)\), and smuggling pays best where the forced extra cost \(\Delta\) is large.</li>
+      <li>It gives a simple reason why such borders can fail exactly where they should matter most: with a crossing cost \(e\), the price jump at a border is at most \(\min(\Delta, e)\), and smuggling pays best where the forced extra cost \(\Delta\) is large. Version 3 proves this for a straight border and on a transport network, and computes \(\Delta\) on the 1820 river network.</li>
       <li>It turns the salt hypothesis into predictions about timing: a kink, and possibly a jump ahead, in when chili is first recorded at a salt border.</li>
       <li>It sets out the county-by-edition data needed to test any of this.</li>
     </ol>
@@ -60,6 +85,12 @@ math: true
   <div>
     <p>A legal salt district is not a price. The border I first planned to use, between the Huai and Guangdong salt territories in southern Hunan, shows why. In law, Hengzhou, Yongzhou and Baoqing prefectures had to buy Huai salt from the Jiangsu coast. But memorials of 1818 and 1824, quoted by Huang Guoxin (2005), report that Huai salt existed there in name only and did not actually arrive.</p>
     <p>So the first job is a first stage: showing that a legal border changed the price households actually paid. I now start on the Jiangxi part of the same border, where Wan’an county (Huai) faces Xingguo and Gan counties (Guangdong), and I collect dated assignments, deliveries and prices before any chili data. Southern Hunan becomes a check: if chili use jumps there as much as in Jiangxi, the jump is not about salt prices.</p>
+    <p>The river-network calculation below adds a caveat. On the Jiangxi segment the forced extra cost is small, so even if the border held there, it may not have moved prices much.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/estimand_first_stage.png' | relative_url }}" alt="Three schematic panels: the jump in delivered salt price at a border (the first stage), the jump in documented chili use (the reduced form), and a case where the legal border does not move the price and so predicts no jump in chili use.">
+      <figcaption>The two border estimands (schematic, no data): the first stage is the jump in delivered salt price; the reduced form is the jump in documented chili use. Where the legal border did not move the price, as reported for southern Hunan, the design predicts no jump.</figcaption>
+    </figure>
+
   </div>
 </section>
 
@@ -84,15 +115,31 @@ math: true
       <img src="{{ '/assets/salt-chili/img/ot_toy_flows.png' | relative_url }}" alt="Three square panels of a toy geography. Left: free trade, with salt flowing from a northern and a southern source and a curved boundary between their market areas. Middle: assigned territories, with flows stopping at a dashed legal border further south. Right: a heat map of the forced extra cost, positive only in the band between the two boundaries.">
       <figcaption>A toy geography (illustrative): free-trade market areas, assigned territories with a no-flux border, and the forced extra cost between them.</figcaption>
     </figure>
-    <p>Written as Beckmann’s flow problem, a legal border is a no-flux condition \(\sigma \cdot n = 0\). If smuggling lets salt cross at a cost \(e\), a formal duality calculation shows the price can jump at the border by at most \(e\), so the first stage is at most \(\min(\Delta, e)\). Where the law forced salt furthest, smuggling paid best: the borders that should matter most may matter least. A straight-line proxy puts southern Hunan’s forced distance well above Ji’an’s, which fits the reports that Huai salt never arrived there.</p>
+    <p>Written as Beckmann’s flow problem, a legal border is a no-flux condition \(\sigma \cdot n = 0\). Smuggling relaxes it: salt can cross at a cost \(e\). Version 2 of the note derived the consequence only formally. Version 3 proves it. Treat the two banks of a straight border as two copies of the border line, joined by a crossing that costs \(e(z)\) at each point \(z\). The cost of the cheapest smuggling route is then a metric \(d_e\), and the Kantorovich–Rubinstein duality theorem gives</p>
+    <p>\[ W_e(\mu,\nu) = \max_{u} \int u \, d(\nu-\mu), \]</p>
+    <p>where the maximum is over prices \(u\) that are \(\kappa\)-Lipschitz on each bank and satisfy \(|u(z_+) - u(z_-)| \le e(z)\) at every border point.</p>
+    <p>So the price may jump at the border, but by no more than the cost of crossing. The smuggling price also lies between the free-trade price and the legal price, so the jump is at most \(\min(\Delta, e)\). The same holds on any transport network, up to the cost of one step. Where the law forced salt furthest, smuggling paid best: the borders that should matter most may matter least.</p>
     <figure class="article-figure">
       <img src="{{ '/assets/salt-chili/img/ot_price_transect.png' | relative_url }}" alt="Left: delivered salt price along a line between two salt sources; the assigned price jumps at the legal border, but the price with smuggling jumps only by the crossing cost. Right: the border price jump equals the minimum of the forced extra cost and the crossing cost, for three crossing costs.">
       <figcaption>Smuggling caps the price jump at the crossing cost (illustrative).</figcaption>
     </figure>
     <figure class="article-figure">
       <img src="{{ '/assets/salt-chili/img/forced_distance_proxy.png' | relative_url }}" alt="Map of southern Hunan and Jiangxi with county seats on the nominal Huai side coloured by forced distance, and a strip plot: medians 709 km in Yongzhou, 576 in Baoqing, 473 in Hengzhou and 336 in Ji'an.">
-      <figcaption>Straight-line forced distance for county seats on the nominal Huai side (equal field prices assumed; a ranking to check, not a measurement).</figcaption>
+      <figcaption>Version 2’s first look: straight-line forced distance for county seats on the nominal Huai side (equal field prices assumed; a ranking to check, not a measurement).</figcaption>
     </figure>
+    <h3>On the 1820 river network</h3>
+    <p>Straight lines ignore rivers, and Qing salt moved by water. Version 3 computes \(\Delta\) on a 5 km grid over Hunan, Jiangxi, Guangdong and the Yangtze corridor, using the 1820 river and lake layers of CHGIS. A step overland costs its length in kilometres; a step along a river costs a fifth of that (a third and a tenth as checks). River systems are kept apart, so boats cannot jump the Nanling divide; the only waterway joining the Yangtze and Pearl systems in the layer is the Ling Canal, and closing it changes nothing below. Huai salt enters at Yizheng, Guangdong salt at Guangzhou, at equal field prices.</p>
+    <p>With water at a fifth of the land cost, Guangdong salt is the cheaper source for 55 of the 59 Huai-side county seats in Hunan and for 12 of the 51 in Jiangxi. Median \(\Delta\) is 146 land-km equivalents in Yongzhou, 95 in Baoqing, 74 in Hengzhou and 20 in Ji’an. The straight-line ranking survives (rank correlation 0.74 to 0.77 across the three water costs), but Ji’an’s \(\Delta\) nearly vanishes once rivers count: the Gan River brings Huai salt to it cheaply.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/river_route_forced_cost.png' | relative_url }}" alt="Left: map of Hunan and Jiangxi shaded by forced extra cost at water cost one fifth, highest in Yongzhou and southern Baoqing, low in Ji'an and northern Jiangxi, with 1820 rivers, the Huai–Yue legal border and Guangzhou marked. Right: forced extra cost for each county seat in ten Huai-side prefectures for three water costs, with medians.">
+      <figcaption>Forced extra cost \(\Delta\) on the 1820 river network. (a) The Huai side of Hunan and Jiangxi, water at a fifth of the land cost. (b) Each county seat in the Huai-side prefectures with any forced cost, for water at a third, a fifth and a tenth. Rivers, lakes and boundaries: CHGIS (2016); Yue prefectures: Huang (2005).</figcaption>
+    </figure>
+    <p>Then the smuggling price for crossing costs from 0 to 400. For small \(e\) the price jump at the border is about \(e\); once \(e\) passes \(\Delta\) it stops growing. No border edge exceeded the proposition’s bound, for any water cost or crossing cost. That is a check on the code, not on history. The levels of \(\Delta\) are not price predictions: costs are symmetric, field prices equal, and quotas ignored. The ranking of segments and the shape of the curve are what the calculation supports.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/border_jump_vs_crossing_cost.png' | relative_url }}" alt="Left: median price jump across 980 border edges against crossing cost, for three water costs; each rises along the line jump equals e, then levels off at 202, 120 and 64. Right: each border edge's jump against the bound at water cost one fifth and e equal to 100; every point lies on or below the diagonal.">
+      <figcaption>Price jump at the Huai–Yue border under smuggling. (a) Median over 980 border edges against the crossing cost, for three water costs. (b) Each edge against the bound of the proposition, at water cost one fifth and \(e = 100\).</figcaption>
+    </figure>
+
   </div>
 </section>
 
@@ -123,6 +170,12 @@ math: true
       <img src="{{ '/assets/salt-chili/img/event_study_1853_design.png' | relative_url }}" alt="Illustrative curves: a salt price spike after 1852, smaller near replacement salt, and event-time coefficients for first documented chili use that are zero before 1853 and positive after.">
       <figcaption>What the 1853 event study would need to show (illustrative curves, no data).</figcaption>
     </figure>
+    <p>Gazetteers give intervals, not dates. A county’s first documented use lies between the last edition that does not mention chili as food and the first that does, so adoption has to be modelled as interval-censored data.</p>
+    <figure class="article-figure">
+      <img src="{{ '/assets/salt-chili/img/interval_censoring.png' | relative_url }}" alt="Hypothetical counties on a timeline: open circles for gazetteer editions with no culinary mention of chili, filled circles for editions with one, and a shaded band between them containing the first documented use; one county is left-censored and one right-censored.">
+      <figcaption>How gazetteer editions bracket the date of first documented use (hypothetical counties).</figcaption>
+    </figure>
+
   </div>
 </section>
 
@@ -165,9 +218,10 @@ math: true
     <p>First, reconstruct the dated salt assignments of Wan’an, Xingguo and Gan counties and their neighbours, and find same-period salt prices and evidence of actual deliveries on both sides. If no price difference can be shown, the price story stops there. Second, inventory the gazetteer editions on both sides, including editions that never mention chili, and trace copied passages, starting with the Yuqing and Sizhou entries. If the border cannot carry a comparison, the gap between legal salt territory, actual deliveries and what local writers recorded is itself worth documenting.</p>
     <p>The project began as a question raised with Professor Luis Locay at the University of Miami. Comments are welcome.</p>
     <ul class="downloads">
-      <li><a class="text-link" href="{{ '/assets/pdf/salt-and-chili-note-v2.pdf' | relative_url }}">Research note, version 2 (PDF)</a></li>
+      <li><a class="text-link" href="{{ '/assets/pdf/salt-and-chili-note-v3.pdf' | relative_url }}">Research note, version 3 (PDF)</a></li>
+      <li><a class="text-link" href="{{ '/assets/salt-chili/river-network-notebook.html' | relative_url }}">River-network notebook</a> · <a class="text-link" href="https://github.com/xuranlyu/xuranlyu.github.io/blob/main/assets/salt-chili/river-network.ipynb">.ipynb, on GitHub</a></li>
       <li><a class="text-link" href="https://github.com/xuranlyu/xuranlyu.github.io/blob/main/assets/salt-chili/salt-chili-pilot.ipynb">Pilot notebook (.ipynb, on GitHub)</a></li>
-      <li><a class="text-link" href="{{ '/assets/salt-chili/data/pilot_province_panel.csv' | relative_url }}" download>Province data (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/pilot_sensitivity.csv' | relative_url }}" download>Rank correlations (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/early_chili_records.csv' | relative_url }}" download>Early records (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_border_prefectures.csv' | relative_url }}" download>Border prefectures (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_forced_distance_proxy.csv' | relative_url }}" download>Forced distance (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/liang_sichuan_salt_per_capita.csv' | relative_url }}" download>Sichuan salt series (CSV)</a></li>
+      <li><a class="text-link" href="{{ '/assets/salt-chili/data/pilot_province_panel.csv' | relative_url }}" download>Province data (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/pilot_sensitivity.csv' | relative_url }}" download>Rank correlations (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/early_chili_records.csv' | relative_url }}" download>Early records (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_border_prefectures.csv' | relative_url }}" download>Border prefectures (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/huai_yue_forced_distance_proxy.csv' | relative_url }}" download>Forced distance (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/liang_sichuan_salt_per_capita.csv' | relative_url }}" download>Sichuan salt series (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/river_route_delta_by_county.csv' | relative_url }}" download>River-route Δ by county (CSV)</a> · <a class="text-link" href="{{ '/assets/salt-chili/data/border_jump_vs_crossing_cost.csv' | relative_url }}" download>Border jump vs crossing cost (CSV)</a></li>
     </ul>
   </div>
 </section>
@@ -212,6 +266,16 @@ math: true
       <li>Jia, R. (2014). Weather shocks, sweet potatoes and peasant revolts in historical China. <em>Economic Journal</em> 124(575), 92–118. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1111/ecoj.12037">DOI</a> · <a class="text-link" href="https://hicn.org/wp-content/uploads/2012/06/wp93.pdf">free working-paper version (HiCN)</a></span></li>
       <li>Keele, L. J. and R. Titiunik (2015). Geographic boundaries as regression discontinuities. <em>Political Analysis</em> 23(1), 127–155. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1093/pan/mpu014">DOI</a> · <a class="text-link" href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A59F3077F49AD2B908B531F6E458430/S1047198700011645a.pdf/div-class-title-geographic-boundaries-as-regression-discontinuities-div.pdf">free at the publisher</a></span></li>
       <li>Nunn, N. and N. Qian (2010). The Columbian exchange: A history of disease, food, and ideas. <em>Journal of Economic Perspectives</em> 24(2), 163–188. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1257/jep.24.2.163">DOI</a> · <a class="text-link" href="https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.24.2.163">free at the publisher</a></span></li>
+    </ul>
+    <h3 class="ref-group">Peppers and the senses</h3>
+    <ul class="ref-list">
+      <li>Bautista, D. M., Y. M. Sigal, A. D. Milstein, et al. (2008). Pungent agents from Szechuan peppers excite sensory neurons by inhibiting two-pore potassium channels. <em>Nature Neuroscience</em> 11(7), 772–779. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1038/nn.2143">DOI</a> · <a class="text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3072296/">free author manuscript (PubMed Central)</a></span></li>
+      <li>Caterina, M. J., M. A. Schumacher, M. Tominaga, et al. (1997). The capsaicin receptor: a heat-activated ion channel in the pain pathway. <em>Nature</em> 389, 816–824. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1038/39807">DOI</a></span></li>
+      <li>Hagura, N., H. Barber and P. Haggard (2013). Food vibrations: Asian spice sets lips trembling. <em>Proceedings of the Royal Society B</em> 280, 20131680. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1098/rspb.2013.1680">DOI</a> · <a class="text-link" href="https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2013.1680">free at the publisher</a></span></li>
+      <li>Halikowski Smith, S. (2015). In the shadow of a pepper-centric historiography: Understanding the global diffusion of capsicums in the sixteenth and seventeenth centuries. <em>Journal of Ethnopharmacology</em> 167, 64–77. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1016/j.jep.2014.10.048">DOI</a></span></li>
+      <li>Kraft, K. H., C. H. Brown, G. P. Nabhan, et al. (2014). Multiple lines of evidence for the origin of domesticated chili pepper, <em>Capsicum annuum</em>, in Mexico. <em>Proceedings of the National Academy of Sciences</em> 111(17), 6165–6170. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1073/pnas.1308933111">DOI</a> · <a class="text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4035960/">free in PubMed Central</a></span></li>
+      <li>McNamara, F. N., A. Randall and M. J. Gunthorpe (2005). Effects of piperine, the pungent component of black pepper, at the human vanilloid receptor (TRPV1). <em>British Journal of Pharmacology</em> 144(6), 781–790. <span class="ref-links"><a class="text-link" href="https://doi.org/10.1038/sj.bjp.0706040">DOI</a> · <a class="text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1576058/">free in PubMed Central</a></span></li>
+      <li>Mir, J. I., D. B. Singh, G. Malik, et al. (2023). Capsaicinoid content, pungency and antioxidant potential of Himalayan hot pepper. <em>Indian Journal of Horticulture</em> 80(2), 143–149. <span class="ref-links"><a class="text-link" href="https://journal.iahs.org.in/index.php/ijh/article/download/434/276">article (free)</a></span></li>
     </ul>
     <h3 class="ref-group">Optimal transport and diffusion</h3>
     <ul class="ref-list">
