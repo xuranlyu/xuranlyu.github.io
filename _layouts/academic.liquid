@@ -10,6 +10,11 @@
     {% if page.demo %}
       <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url }}">
     {% endif %}
+    {% if page.studio %}
+      <link rel="stylesheet" href="{{ '/assets/studio/katex.min.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/studio/studio.css' | relative_url }}">
+      <script type="module" src="{{ '/assets/studio/demo.js' | relative_url }}"></script>
+    {% endif %}
     {% if page.cointegration %}
       <link rel="stylesheet" href="{{ '/assets/cointegration/essay.css' | relative_url }}">
       <script defer src="{{ '/assets/cointegration/lab.js' | relative_url }}"></script>

@@ -847,3 +847,24 @@ dd + dt {
     transition: none;
   }
 }
+/* Leave room for all eight links between phone and desktop widths. */
+@media (min-width: 741px) and (max-width: 1030px) {
+  .masthead {
+    flex-wrap: wrap;
+    padding-block: 1rem 0.35rem;
+    row-gap: 0.65rem;
+  }
+  nav {
+    order: 3;
+    flex: 0 0 100%;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+}
+@media (max-width: 530px) {
+  .masthead nav {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    row-gap: 0;
+  }
+}
