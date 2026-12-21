@@ -5,12 +5,12 @@ title: Interactive demos
 nav_label: Demos
 nav: true
 nav_order: 4
-description: Explore stochastic processes, the Cantor function, and pointwise convergence through interactive mathematical examples.
+description: Interactive mathematics by Xuran Lyu, from a picture of a black hole, a gravitational wave and the human brain to stochastic processes and the Cantor function.
 ---
 
 <header class="page-head">
   <h1>Interactive demos</h1>
-  <p>My experiments in probability and analysis. Change the parameters and compare what happens on the graph with what the mathematics predicts.</p>
+  <p>My experiments in probability and analysis. The first three start from real data: a black hole, a gravitational wave and the human brain. Change the parameters and compare what happens on the graph with what the mathematics predicts.</p>
 </header>
 
 <div class="gallery demo-list ruled">
