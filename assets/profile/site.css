@@ -27,14 +27,14 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --page: #111a24;
-  --panel: #17232f;
-  --ink: #f3f5f6;
-  --text: #d2dce6;
-  --muted: #abbcca;
-  --accent: #a0c6f7;
-  --line: #354455;
-  --wash: #213448;
+  --page: #1b1a19;
+  --panel: #242321;
+  --ink: #f1eee8;
+  --text: #d6d2ca;
+  --muted: #a7a299;
+  --accent: #9fc3d3;
+  --line: #3a3835;
+  --wash: #2f2d2a;
   color-scheme: dark;
 }
 * {
@@ -169,7 +169,6 @@ nav,
 }
 .masthead {
   padding-block: 1.38rem;
-  border-bottom: 1px solid var(--line);
 }
 .masthead a,
 .contacts a,
@@ -188,12 +187,6 @@ nav,
   line-height: 1;
   padding-top: 4px;
   font-weight: 560;
-}
-.brand img {
-  margin-top: -4px;
-}
-[data-theme="dark"] .brand img {
-  filter: brightness(1.95);
 }
 nav {
   gap: clamp(1.3rem, 3vw, 2.45rem);
@@ -235,72 +228,37 @@ nav a:hover {
 }
 .profile {
   display: grid;
-  grid-template-columns: 1.57fr 1fr;
-  grid-template-areas: "name photo" "bio photo" "contact photo";
-  column-gap: clamp(1rem, 4.5vw, 5rem);
-  padding-block: clamp(3.4rem, 5.8vw, 5rem);
-  align-items: center;
-}
-.identity {
-  grid-area: name;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+  column-gap: clamp(2rem, 7vw, 6rem);
+  padding-block: clamp(2.6rem, 5vw, 4.2rem) clamp(2.8rem, 5vw, 4.4rem);
+  align-items: start;
 }
 .profile h1 {
-  font-size: clamp(4rem, 7.5vw, 5.95rem);
-  letter-spacing: -0.046em;
+  font-size: clamp(2.5rem, 4.4vw, 3.3rem);
+  letter-spacing: -0.03em;
   line-height: 1;
-  font-weight: 460;
+  margin-bottom: 1.6rem;
 }
-.affiliation {
-  margin-top: 0.3rem;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.65vw, 1.24rem);
-  letter-spacing: -0.015em;
+.portrait {
+  order: 2;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 62% 50%;
 }
-.affiliation span {
-  padding-inline: 0.2em;
+.bio {
+  max-width: 60ch;
+  font-size: 1.09rem;
+  line-height: 1.7;
 }
-.affiliation a {
-  text-decoration: none;
-  font-weight: 530;
+.bio p + p {
+  margin-top: 1rem;
 }
-.affiliation a:hover,
 .contacts a:hover,
 .text-link:hover,
 .back:hover {
   text-decoration: underline;
-}
-.bio {
-  grid-area: bio;
-  margin-top: 1.45rem;
-  max-width: 59ch;
-  font-size: clamp(1.02rem, 1.45vw, 1.125rem);
-  line-height: 1.68;
-  letter-spacing: -0.01em;
-}
-.bio p + p {
-  margin-top: 0.9rem;
-}
-.portrait {
-  grid-area: photo;
-  display: grid;
-  place-items: center;
-  position: relative;
-}
-.portrait img,
-.portrait svg {
-  grid-area: 1 / 1;
-}
-.portrait img {
-  border-radius: 50%;
-  width: 67%;
-  height: auto;
-  position: relative;
-}
-.portrait svg {
-  width: 100%;
-  color: var(--accent);
-  opacity: 0.43;
-  stroke-width: 0.75;
 }
 .contacts {
   gap: 0.45rem 1.55rem;
@@ -313,19 +271,27 @@ nav a:hover {
   min-height: 2.25rem;
   white-space: nowrap;
 }
-.profile .contacts {
-  grid-area: contact;
-  margin-top: 1.35rem;
-}
 .ruled {
   border-top: 1px solid var(--line);
   padding-block: var(--section);
 }
 .work {
-  padding-top: 2.35rem;
+  padding-bottom: calc(var(--section) * 1.2);
+}
+.work h2,
+.work + .aside-row h2 {
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
 }
 .work h2 {
-  margin-bottom: 1.55rem;
+  margin-bottom: 1.2rem;
+}
+.work .gallery h3 {
+  font-size: 1.32rem;
+  margin-top: 1rem;
+}
+.work + .aside-row {
+  padding-bottom: calc(var(--section) * 1.2);
 }
 .gallery {
   display: grid;
@@ -338,7 +304,6 @@ nav a:hover {
 }
 .art {
   overflow: hidden;
-  border-radius: 9px;
   aspect-ratio: 360 / 184;
 }
 .art img {
@@ -366,12 +331,6 @@ nav a:hover {
   align-items: baseline;
   font-size: clamp(1.4rem, 2.14vw, 1.7rem);
   letter-spacing: -0.025em;
-}
-.gallery h3::after,
-.gallery h2::after {
-  content: "→";
-  font: 400 1.28rem/1 var(--sans);
-  color: var(--accent);
 }
 .gallery a:hover :is(h2, h3) {
   color: var(--accent);
@@ -540,9 +499,6 @@ dd + dt {
     column-gap: 1.35rem;
     grid-template-columns: 1.47fr 1fr;
   }
-  .profile .contacts {
-    gap: 0.35rem 1rem;
-  }
   .gallery {
     gap: 1.25rem;
   }
@@ -569,9 +525,6 @@ dd + dt {
   .brand {
     font-size: 1.42rem;
   }
-  .brand img {
-    width: 34px;
-  }
   nav {
     order: 3;
     flex-basis: 100%;
@@ -583,32 +536,16 @@ dd + dt {
     padding: 0.45rem 0 0.58rem;
   }
   .profile {
-    grid-template-areas: "name photo" "bio bio" "contact contact";
-    grid-template-columns: 1fr 34%;
-    gap: 0;
-    padding-block: 2.7rem;
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+    padding-block: 1.6rem 2.7rem;
+  }
+  .portrait {
+    order: 0;
+    width: 11rem;
   }
   .profile h1 {
     font-size: clamp(2.8rem, 10.8vw, 4rem);
-  }
-  .affiliation {
-    line-height: 1.45;
-    font-size: 1rem;
-  }
-  .affiliation a {
-    display: block;
-  }
-  .affiliation span {
-    display: none;
-  }
-  .portrait svg {
-    width: 126%;
-    max-width: none;
-    position: relative;
-    left: -1%;
-  }
-  .portrait img {
-    width: 85%;
   }
   .bio {
     margin-top: 1.5rem;
@@ -640,9 +577,6 @@ dd + dt {
   .contents {
     margin-top: 0;
   }
-  .work {
-    padding-top: 2rem;
-  }
   .colophon {
     flex-direction: column-reverse;
     align-items: flex-start;
@@ -656,10 +590,6 @@ dd + dt {
     font-size: 2.5rem;
   }
   .contacts,
-  .profile .contacts {
-    gap: 0.1rem 0.8rem;
-    font-size: 0.82rem;
-  }
   .contacts a {
     gap: 0.3rem;
   }
