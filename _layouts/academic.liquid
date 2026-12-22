@@ -102,6 +102,9 @@
         <noscript>Enable JavaScript to use the interactive plots.</noscript>
       {% endif %}
       {{ content }}
+      {% if page.url contains '/thoughts/' and page.url != '/thoughts/' %}
+        {% include comments.liquid %}
+      {% endif %}
     </main>
     <footer class="colophon wrap">
       <span

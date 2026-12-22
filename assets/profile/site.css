@@ -944,6 +944,22 @@ dd + dt {
     margin-bottom: 12rem;
   }
 }
+.comments {
+  max-width: 46rem;
+  padding-block: 1.6rem var(--section);
+  border-top: 1px solid var(--line);
+}
+.comments h2 {
+  font-size: clamp(1.45rem, 2.2vw, 1.7rem);
+}
+.comments p {
+  margin-block: 0.7rem 1.2rem;
+}
+.comments iframe {
+  width: 100%;
+  border: 0;
+  color-scheme: normal;
+}
 @media print {
   .sky {
     display: none;

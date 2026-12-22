@@ -99,7 +99,7 @@ It is better to look at the returns themselves. A cycle in them would be a peak.
 
 {% include fig.liquid name="ft-flat" alt="The strength of all waves in the daily returns, with the largest one marked" caption="All 13,179 waves in a century of daily returns. The strongest one has a period of 9.8 days. In shuffled returns the strongest wave lies in the blue band nine times out of ten. <span class='w'>Right</span><span class='n'>Below</span>, how many waves are stronger than a given level, against the law for pure noise." %}
 
-A wave of 9.8 days looks like a discovery until you ask how strong the best of 13,179 useless waves would be. Shuffled returns beat it 53% of the time.
+A wave of 9.8 days looks like a discovery until you ask how strong the best of 13,179 useless waves would be. Shuffled returns beat it 53% of the time. I say more about this kind of test in [Is it noise?]({{ '/thoughts/is-it-noise/' | relative_url }})
 
 ## How much there is to know
 

@@ -15,6 +15,18 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Statistics · Interactive</p>
+      <h3><a href="{{ '/thoughts/is-it-noise/' | relative_url }}">Is it noise?</a></h3>
+      <p>How do you know that a backtest is not noise? I tried 4,094 calendars on a century of stock prices, and moved the clocks of two detectors.</p>
+      <a class="text-link" href="{{ '/thoughts/is-it-noise/' | relative_url }}">Read and choose your months <span>→</span></a>
+    </article>
+    <article>
+      <p class="meta">December 2026 · Philosophy of mathematics · Interactive</p>
+      <h3><a href="{{ '/thoughts/convergence/' | relative_url }}">It converges, but at no point</a></h3>
+      <p>Six meanings of one word, five small functions that tell them apart, and what is beautiful about it.</p>
+      <a class="text-link" href="{{ '/thoughts/convergence/' | relative_url }}">Read and try the functions <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Philosophy of mathematics</p>
       <h3><a href="{{ '/thoughts/true-in-october/' | relative_url }}">Was it true in October?</a></h3>
       <p>A famous question about ℓ² was answered in November. When did the answer become true?</p>
