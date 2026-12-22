@@ -5,6 +5,7 @@ nav_label: About
 nav: true
 nav_order: 1
 permalink: /
+night: true
 ---
 
 <section class="profile" aria-labelledby="name">

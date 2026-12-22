@@ -852,3 +852,89 @@ dd + dt {
     row-gap: 0;
   }
 }
+/* The night above the home page. The picture melts into the page, in both themes. */
+.night {
+  position: relative;
+  isolation: isolate;
+}
+.sky {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto;
+  height: clamp(28rem, 33vw, 36rem);
+  overflow: hidden;
+  background:
+    url("./grain.webp"),
+    #143a9f url("./night.webp") 60% 68% / cover;
+  -webkit-mask-image: linear-gradient(#000 58%, rgb(0 0 0 / 88%) 68%, rgb(0 0 0 / 55%) 80%, rgb(0 0 0 / 20%) 91%, transparent);
+  mask-image: linear-gradient(#000 58%, rgb(0 0 0 / 88%) 68%, rgb(0 0 0 / 55%) 80%, rgb(0 0 0 / 20%) 91%, transparent);
+}
+.tonight {
+  position: absolute;
+  top: 31%;
+  left: 66.5%;
+  width: clamp(2.1rem, 3.6vw, 3.2rem);
+  overflow: visible;
+  translate: -50% -50%;
+}
+.tonight circle {
+  fill: rgb(255 255 255 / 7%);
+}
+.tonight path {
+  fill: #f7f6ea;
+  filter: blur(0.7px) drop-shadow(0 0 9px rgb(215 228 255 / 75%)) drop-shadow(0 0 34px rgb(190 212 255 / 55%));
+}
+.night .masthead {
+  margin-bottom: clamp(16rem, 20vw, 22.5rem);
+}
+.night .masthead :is(.brand, nav a, .theme) {
+  color: #fff;
+}
+.night nav a[aria-current],
+.night nav a:hover {
+  border-color: currentcolor;
+}
+.night .theme:hover {
+  background: rgb(255 255 255 / 16%);
+}
+.night .masthead :focus-visible {
+  outline-color: #fff;
+}
+@media (max-width: 1030px) {
+  .sky {
+    height: 26rem;
+  }
+  .tonight {
+    top: 40%;
+    left: 70%;
+  }
+  .night .masthead {
+    margin-bottom: 15.5rem;
+  }
+}
+@media (max-width: 740px) {
+  .sky {
+    height: 24rem;
+    background-position:
+      0 0,
+      61% 90%;
+  }
+  .tonight {
+    top: 44%;
+    left: 76%;
+  }
+  .night .masthead {
+    margin-bottom: 12rem;
+  }
+}
+@media print {
+  .sky {
+    display: none;
+  }
+  .night .masthead {
+    margin-bottom: 0;
+  }
+  .night .masthead :is(.brand, nav a) {
+    color: var(--ink);
+  }
+}

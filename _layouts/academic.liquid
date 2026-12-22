@@ -20,6 +20,10 @@
       <script defer src="{{ '/assets/cointegration/lab.js' | relative_url }}"></script>
     {% endif %}
     <script src="{{ '/assets/profile/theme.js' | relative_url }}"></script>
+    {% if page.night %}
+      <link rel="preload" href="{{ '/assets/profile/night.webp' | relative_url }}" as="image" type="image/webp">
+      <script defer src="{{ '/assets/profile/night.js' | relative_url | bust_file_cache }}"></script>
+    {% endif %}
     {% if page.math %}
       <script
         defer
@@ -38,7 +42,18 @@
       <script defer src="{{ '/assets/profile/demos/story.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
   </head>
-  <body>
+  <body
+    {% if page.night %}
+      class="night"
+    {% endif %}
+  >
+    {% if page.night %}
+      <div class="sky" aria-hidden="true">
+        <svg class="tonight" viewBox="-50 -50 100 100">
+          <circle r="40"/><path d="M0-40A40 40 0 0 1 0 40A40 40 0 0 1 0-40Z"/>
+        </svg>
+      </div>
+    {% endif %}
     <a class="skip" href="#main">Skip to content</a>
     <header class="masthead wrap">
       <a class="brand" href="{{ '/' | relative_url }}">
