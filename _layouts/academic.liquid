@@ -31,6 +31,9 @@
     {% if page.demo %}
       <script defer src="{{ '/assets/profile/demos/' | append: page.demo | append: '.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
+    {% if page.demo %}
+      <script defer src="{{ '/assets/profile/demos/string.js' | relative_url | bust_file_cache }}"></script>
+    {% endif %}
     {% if page.story %}
       <script defer src="{{ '/assets/profile/demos/story.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}

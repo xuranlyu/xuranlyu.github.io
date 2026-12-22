@@ -77,11 +77,13 @@
       back.disabled = k === 0;
       next.textContent = k === chapters.length - 1 ? "Start again" : "Next";
       bar.querySelector("span").textContent = `${k + 1} of ${chapters.length}`;
+      story.dispatchEvent(new CustomEvent("chapter", { detail: k }));
       if (!moved) return;
       chapters[k].focus({ preventScroll: true });
       play();
     }
 
+    story.goTo = (k) => show(k, true);
     back.addEventListener("click", () => show(now - 1, true));
     next.addEventListener("click", () => show((now + 1) % chapters.length, true));
     // Whoever takes hold of a control has it: stop moving the slider.
