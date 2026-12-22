@@ -1,7 +1,7 @@
 ---
 layout: academic
 title: What a theorem stands on
-description: Take a proof that a computer has checked and follow it down to its last assumption. Cantor’s theorem rests on 30 things, the fundamental theorem of algebra on 48,170.
+description: Take a proof that a computer has checked and follow it down to its last assumption. Cantor’s theorem rests on 29 things, the fundamental theorem of algebra on 48,169.
 lead: A computer can check a proof only if nothing is left out. So you can ask it what lies under a theorem, all the way down.
 topic: Logic · Real proofs in Lean
 demo: lean
@@ -42,7 +42,7 @@ story: true
     </div>
   </div>
   <p class="lean-say" data-role="say">Every polynomial that is not constant has a complex root.</p>
-  <p class="lean-facts"><b data-role="count">48,170</b> things below it, on <b data-role="levels">299</b> levels. Axioms used: <b data-role="axioms">3</b>. Share that needs the axiom of choice: <b data-role="share">52%</b>.</p>
+  <p class="lean-facts"><b data-role="count">48,169</b> things below it, on <b data-role="levels">299</b> levels. Axioms used: <b data-role="axioms">3</b>. Share that needs the axiom of choice: <b data-role="share">52%</b>.</p>
   <canvas data-role="mountain" height="520" role="img" aria-label="Everything below the theorem, one dot each, level by level"></canvas>
   <div class="lean-legend" data-role="legend"></div>
   <label class="lean-walk">Walk down <input type="range" min="0" max="298" value="0" step="1" data-role="walk"></label>
@@ -91,7 +91,7 @@ It takes a pair and hands it back the other way round. To check the proof is to 
 
 Cantor proved in 1891 that a set $$A$$ always has more subsets than elements. Suppose that some map $$e$$ from $$A$$ to the subsets of $$A$$ reaches every subset. Look at the elements that are not in their own subset, $$D=\{x : x\notin e(x)\}$$. It must be $$e(d)$$ for some $$d$$. Then $$d\in D$$ if and only if $$d\notin D$$.
 
-{% include fig.liquid name="le-cantor" alt="The thirty things under Cantor’s theorem and what uses what" caption="All of it. Thirty things, and lines from each to what it uses. At the bottom are equality, “there exists”, “if and only if”, falsehood and the idea of a set." %}
+{% include fig.liquid name="le-cantor" alt="Cantor’s theorem, the 29 things under it, and what uses what" caption="All of it. The theorem and the 29 things under it, and lines from each to what it uses. At the bottom are equality, “there exists”, “if and only if”, falsehood and the idea of a set." %}
 
 No axiom appears in this picture. The argument needs only the meaning of its own words. It is also the only one of the nine that does not end at the whole numbers.
 

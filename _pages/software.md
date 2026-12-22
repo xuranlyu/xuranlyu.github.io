@@ -21,6 +21,12 @@ description: Try Math Notes Studio, a local LaTeX editor for writing proofs, rev
   <small>Requires Python 3.10+ and TeX with latexmk. Includes a macOS launcher.</small>
 </header>
 
+<section class="studio-more" aria-labelledby="more-title">
+  <h2 id="more-title">What does a theorem stand on?</h2>
+  <p>My other tool. Type the name of a theorem that Lean has checked, and see how much lies under it, on how many levels, and which axioms it uses. The central limit theorem rests on 55,220 other things.</p>
+  <p><a class="text-link" href="{{ '/software/stands-on/' | relative_url }}">Look up a theorem <span>→</span></a></p>
+</section>
+
 <section class="studio-try" aria-labelledby="try-title">
   <h2 id="try-title">Try a formula</h2>
   <p>Edit the LaTeX or choose another example. This small demo renders math in your browser with KaTeX. Full PDF compilation runs in the local app.</p>

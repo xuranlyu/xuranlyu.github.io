@@ -137,3 +137,12 @@
     flex-basis: 100%;
   }
 }
+.studio-more {
+  max-width: 46rem;
+  padding-block: 1.6rem;
+  margin-bottom: 2.4rem;
+  border-block: 1px solid var(--line);
+}
+.studio-more h2 {
+  font-size: 1.5rem;
+}

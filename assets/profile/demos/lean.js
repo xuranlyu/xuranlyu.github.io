@@ -91,7 +91,7 @@
     const last = t.chain.length - 1;
     const c = t.chain[state.step];
     $("say").textContent = t.say;
-    $("count").textContent = t.n.toLocaleString("en-US");
+    $("count").textContent = (t.n - 1).toLocaleString("en-US");
     $("levels").textContent = t.rows.length;
     $("axioms").textContent = t.ax.length ? t.ax.length : "none";
     $("share").textContent = Math.round((100 * t.choice) / t.n) + "%";
