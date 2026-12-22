@@ -5,7 +5,7 @@ nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu, with chapter links to topology, measure theory, functional analysis, and stochastic calculus.
+description: Open-access mathematics notes by Xuran Lyu. A course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -29,6 +29,17 @@ chapters:
   <p>I keep these notes to work through definitions, test them against examples, and record the steps I tend to forget in a proof.</p>
 </header>
 
+<section class="feature ruled" id="time-series">
+  <div>
+    <p class="eyebrow">December 2026 · 146 pages · PDF</p>
+    <h2>Time Series: an analysis-first course</h2>
+    <p>For readers who know Hilbert spaces and Fourier analysis but not yet statistics. A random variable is a vector, covariance is an inner product, and a forecast is a projection.</p>
+    <p class="actions"><a class="primary" href="{{ '/notes/time-series/' | relative_url }}">Look inside <span>→</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/time-series-analysis-first.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+  </div>
+  <div class="art blue"><img src="{{ '/assets/profile/figures/time-series.svg' | relative_url }}" alt=""></div>
+</section>
+
 <section class="feature ruled" id="notes">
   <div>
     <p class="eyebrow">Summer 2026 · 176 pages · PDF</p>
@@ -44,7 +55,7 @@ chapters:
 <section class="aside-row ruled">
   <div>
     <h2>Selected sections</h2>
-    <p class="meta">Each link opens the PDF at the indicated page in a compatible viewer.</p>
+    <p class="meta">From the summer notes. Each link opens the PDF at the indicated page in a compatible viewer.</p>
   </div>
   <ul class="contents">
     {% for entry in page.chapters %}

@@ -53,7 +53,8 @@ permalink: /
   <h2>Beyond math</h2>
   <div>
     <p>I’m a mathematical platonist. I think that mathematical structures exist whether or not anyone thinks of them, and that we discover them. <a href="{{ '/thoughts/found-not-made/' | relative_url }}">Here is what I mean, in five pictures.</a></p>
-    <p>I also enjoy film and reading about Chinese intellectual history.</p>
     {% include fig-raw.liquid name="pl-worlds" alt="Many small mathematical objects above, pictures of the physical world and a brain below, joined in a loop by three arrows" caption="Three worlds, after Roger Penrose. The blue objects are the ones that the demos on this site needed. The dots at the edge stand for what nobody has found yet." %}
+    <p>I like horror films. I think horror is one of the most human kinds of art, because every place has grown its own. The old Chinese stories have fox spirits, wronged ghosts and courts for the dead. Elsewhere there are other gods, other rituals and other rules for what the dead may do. You learn a lot about people from what frightens them.</p>
+    <p>I also read about Chinese intellectual history, and here are <a href="{{ '/thoughts/coffee/' | relative_url }}">some thoughts on coffee</a>.</p>
   </div>
 </section>

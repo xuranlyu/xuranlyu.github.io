@@ -15,6 +15,18 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Fourier analysis · Interactive</p>
+      <h3><a href="{{ '/thoughts/fourier-trading/' | relative_url }}">Waves that are not there</a></h3>
+      <p>A trading rule that turns one dollar into 515 billion, and why it is worth nothing. What Fourier analysis can and cannot do for a trader.</p>
+      <a class="text-link" href="{{ '/thoughts/fourier-trading/' | relative_url }}">Read and try the rule <span>→</span></a>
+    </article>
+    <article>
+      <p class="meta">December 2026 · Coffee</p>
+      <h3><a href="{{ '/thoughts/coffee/' | relative_url }}">Five brews, one rule</a></h3>
+      <p>Espresso takes half a minute and cold brew takes a night. It is the same problem.</p>
+      <a class="text-link" href="{{ '/thoughts/coffee/' | relative_url }}">Read the piece <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Philosophy of mathematics</p>
       <h3><a href="{{ '/thoughts/found-not-made/' | relative_url }}">Found, not made</a></h3>
       <p>I am a platonist about mathematics. Here is what I mean, in five pictures.</p>
