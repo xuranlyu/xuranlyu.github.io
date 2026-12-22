@@ -98,6 +98,11 @@
   color: var(--page);
   border-color: var(--accent);
 }
+.demo-seg.small-words button {
+  min-height: 2rem;
+  min-width: 0;
+  padding: 0.2rem 0.6rem;
+}
 .demo-caption {
   margin: 0.85rem 0 1.1rem;
   font-size: 0.91rem;
@@ -145,6 +150,19 @@
 }
 .explanation h2 {
   margin: 2.5rem 0 1rem;
+}
+.explanation table {
+  margin: 1.4rem 0 1.6rem;
+  border-collapse: collapse;
+}
+.explanation th,
+.explanation td {
+  padding: 0.4rem 0 0.4rem 1.8rem;
+  border-bottom: 1px solid var(--line);
+}
+.explanation th:first-child,
+.explanation td:first-child {
+  padding-left: 0;
 }
 .explanation strong {
   font-weight: 620;
