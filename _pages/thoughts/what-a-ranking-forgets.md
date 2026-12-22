@@ -24,7 +24,7 @@ math: true
 
 In March 2009 the city of Burlington in Vermont elected a mayor. The voters could rank the candidates, and all the ballots were published. There were 8,980 of them, and three candidates who could win: Bob Kiss, Andy Montroll and Kurt Wright.
 
-{% include fig.liquid name="vo-rules" alt="Three ways to count the same ballots, with a different winner each time" caption="The same ballots, counted in three ways. Brown is the winner. In the official count of the last round it was 4,313 to 4,061." %}
+{% include fig.liquid name="vo-rules" alt="Three ways to count the same ballots, with a different winner each time" caption="The same ballots, counted in three ways. The coloured bar is the winner. In the official count of the last round it was 4,313 to 4,061." %}
 
 If you count first choices, Wright wins. The rule of the city was the instant runoff, where you drop the last candidate and hand his votes on until somebody has a majority. By that rule Kiss won, and he became mayor. But if you ask the voters about two candidates at a time, Montroll beats Kiss and he also beats Wright. All three rules sound fair. Nobody changed a ballot.
 

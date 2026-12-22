@@ -74,7 +74,7 @@ description: Look up any theorem in mathlib and see how much lies under it, on h
       <div><dt>axioms</dt><dd class="words" data-role="axioms">propext, Classical.choice, Quot.sound</dd></div>
     </dl>
     <div class="so-bar" aria-hidden="true"><i data-role="needle" style="left: 99.8%"></i></div>
-    <p class="so-say">More than under <b data-role="share">99.8%</b> of the theorems in mathlib.</p>
+    <p class="so-say">That is more than for <b data-role="share">99.8%</b> of the theorems in mathlib.</p>
     <details class="so-way" data-role="way" hidden>
       <summary>The longest way down</summary>
       <ol data-role="chain"></ol>
