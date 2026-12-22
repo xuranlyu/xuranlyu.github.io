@@ -56,6 +56,10 @@ night: true
     <p>I’m a mathematical platonist. I think that mathematical structures exist whether or not anyone thinks of them, and that we discover them. <a href="{{ '/thoughts/found-not-made/' | relative_url }}">Here is what I mean, in five pictures.</a></p>
     {% include fig-raw.liquid name="pl-worlds" alt="Many small mathematical objects above, pictures of the physical world and a brain below, joined in a loop by three arrows" caption="Three worlds, after Roger Penrose. The blue objects are the ones that the demos on this site needed. The dots at the edge stand for what nobody has found yet." %}
     <p>I like horror films. I think horror is one of the most human kinds of art, because every place has grown its own. The old Chinese stories have fox spirits, wronged ghosts and courts for the dead. Elsewhere there are other gods, other rituals and other rules for what the dead may do. You learn a lot about people from what frightens them.</p>
+    <a class="wood" href="{{ '/demos/woods/' | relative_url }}">
+      <img src="{{ '/assets/profile/figures/woods-night.webp' | relative_url }}" width="1620" height="705" alt="A wood in the snow at night. Somebody is standing between the trees" loading="lazy">
+      <span>A real wood in Massachusetts, drawn from the measured place of every tree. Go in.</span>
+    </a>
     <p>I also read about Chinese intellectual history, and here are <a href="{{ '/thoughts/coffee/' | relative_url }}">some thoughts on coffee</a>.</p>
   </div>
 </section>
