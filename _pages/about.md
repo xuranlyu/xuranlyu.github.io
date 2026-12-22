@@ -38,6 +38,17 @@ permalink: /
   </div>
 </section>
 
+<section class="aside-row" aria-labelledby="miami">
+  <h2 id="miami">Miami</h2>
+  <div>
+    <p>I graduated from the University of Miami in December 2024, with majors in mathematics, economics and philosophy.</p>
+    <div class="photo-pair">
+      <img src="{{ '/assets/profile/graduation-portrait.jpg' | relative_url }}" width="880" height="1100" alt="Xuran Lyu in cap and gown, holding his University of Miami diploma" loading="lazy">
+      <img src="{{ '/assets/profile/graduation-stage.jpg' | relative_url }}" width="880" height="1100" alt="Xuran Lyu on the stage at commencement, next to a member of the university in academic dress" loading="lazy">
+    </div>
+  </div>
+</section>
+
 <section class="aside-row">
   <h2>Beyond math</h2>
   <div>

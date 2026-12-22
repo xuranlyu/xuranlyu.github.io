@@ -283,7 +283,7 @@ nav a:hover {
   padding-bottom: clamp(2.6rem, 5vw, 4.1rem);
 }
 .work h2,
-.work + .aside-row h2 {
+.work ~ .aside-row h2 {
   font-size: 1.6rem;
   letter-spacing: -0.02em;
 }
@@ -294,8 +294,21 @@ nav a:hover {
   font-size: 1.32rem;
   margin-top: 1rem;
 }
-.work + .aside-row {
+.work ~ .aside-row {
   padding-bottom: clamp(2.6rem, 5vw, 4.1rem);
+}
+.photo-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 34rem;
+  margin-top: 1.2rem;
+}
+.photo-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
 }
 .gallery {
   display: grid;

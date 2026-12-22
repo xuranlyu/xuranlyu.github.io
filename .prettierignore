@@ -24,3 +24,4 @@ assets/profile/data/
 
 # Figures drawn by script
 _includes/figs/
+_includes/fig-raw.liquid
