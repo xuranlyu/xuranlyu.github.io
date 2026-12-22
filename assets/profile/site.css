@@ -246,10 +246,20 @@ nav a:hover {
 .portrait {
   order: 2;
   width: 100%;
+  margin: 0;
+}
+.portrait img {
+  display: block;
+  width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: 62% 50%;
+}
+.portrait figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
 }
 .bio {
   max-width: 60ch;
@@ -297,14 +307,14 @@ nav a:hover {
 .work ~ .aside-row {
   padding-bottom: clamp(2.6rem, 5vw, 4.1rem);
 }
-.photo-pair {
+.photo-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
-  max-width: 34rem;
-  margin-top: 1.2rem;
+  max-width: 51rem;
+  margin-block: 1.2rem 0.8rem;
 }
-.photo-pair img {
+.photo-row img {
   display: block;
   width: 100%;
   height: auto;
@@ -610,6 +620,15 @@ dd + dt {
     grid-template-columns: 1fr;
     gap: 1.8rem;
     padding-block: 1.6rem 2.7rem;
+  }
+  .photo-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .photo-row .ibis {
+    grid-column: 1 / -1;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: 50% 42%;
   }
   .portrait {
     order: 0;

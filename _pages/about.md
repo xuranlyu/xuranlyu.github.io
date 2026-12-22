@@ -9,7 +9,10 @@ night: true
 ---
 
 <section class="profile" aria-labelledby="name">
-  <img class="portrait" src="{{ '/assets/profile/portrait.jpg' | relative_url }}" width="720" height="720" alt="Xuran Lyu by the ocean" fetchpriority="high">
+  <figure class="portrait">
+    <img src="{{ '/assets/profile/portrait.jpg' | relative_url }}" width="720" height="720" alt="Xuran Lyu by the Atlantic Ocean" fetchpriority="high">
+    <figcaption>Atlantic Ocean, May 2023. Photo by Haichuan Liu (Gavin).</figcaption>
+  </figure>
   <div class="bio">
     <h1 id="name">Xuran Lyu</h1>
     <p>I’m a master’s student in economics at <a href="https://econ.duke.edu/">Duke</a>. I study probability, analysis, and mathematical finance, and I’m working on pricing double-barrier options when very few simulated paths stay between the barriers.</p>
@@ -43,10 +46,12 @@ night: true
   <h2 id="miami">Miami</h2>
   <div>
     <p>I graduated from the University of Miami in December 2024, with majors in mathematics, economics and philosophy.</p>
-    <div class="photo-pair">
+    <div class="photo-row">
       <img src="{{ '/assets/profile/graduation-portrait.jpg' | relative_url }}" width="880" height="1100" alt="Xuran Lyu in cap and gown, holding his University of Miami diploma" loading="lazy">
       <img src="{{ '/assets/profile/graduation-stage.jpg' | relative_url }}" width="880" height="1100" alt="Xuran Lyu on the stage at commencement, next to a member of the university in academic dress" loading="lazy">
+      <img class="ibis" src="{{ '/assets/profile/ibis.jpg' | relative_url }}" width="660" height="825" alt="A white ibis with a long curved pink bill, next to a path on the lawn" loading="lazy">
     </div>
+    <p class="meta">The third graduate is a white ibis on the campus in Coral Gables. The ibis is the mascot of the university. They say that it is <a href="https://welcome.miami.edu/about-um/traditions/index.html">the last to take shelter before a hurricane and the first to come back</a>. <a href="https://www.inaturalist.org/observations/393893257">Photo</a> by Luis Ángel Niño Barreat, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</p>
   </div>
 </section>
 

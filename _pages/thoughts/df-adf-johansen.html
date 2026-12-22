@@ -439,6 +439,83 @@ math: true
       historical rejection says little about hedge stability after a break, the time to convergence or the cost of holding both legs.
     </p>
 
+    <h2 id="sphere">Every hedge is a point on a sphere</h2>
+    <p>
+      Now take three prices. A hedge is a vector \(c=(c_1,c_2,c_3)\). Its length only changes the size of the position, so I can take \(\|c\|=1\), and
+      \(c\) and \(-c\) are the same spread upside down. All hedges together form a sphere, and I can colour it.
+    </p>
+    <p>
+      How well do yesterday’s levels of the spread \(c^\top X\) explain today’s changes? DF answers with the spread’s own change. Its squared cosine
+      is
+    </p>
+    <div class="formula">
+      \[R_{\mathrm{DF}}(c)=\cos^2\angle\big(c^\top\Delta X,\,c^\top X_{-1}\big)=\frac{(c^\top S_{01}c)^2}{(c^\top S_{00}c)(c^\top S_{11}c)}.\]
+    </div>
+    <p>
+      Johansen allows any combination \(a^\top\Delta X\) of the changes and keeps the best one. By Cauchy–Schwarz that maximum is a generalized
+      Rayleigh quotient,
+    </p>
+    <div class="formula">
+      \[R(c)=\max_{a}\cos^2\angle\big(a^\top\Delta X,\,c^\top X_{-1}\big)=\frac{c^\top S_{10}S_{00}^{-1}S_{01}c}{c^\top S_{11}c}.\]
+    </div>
+    <p>
+      DF is the choice \(a=c\), so it can never do better. The top of the hill is the largest Johansen root, and the hedge on the top is its
+      eigenvector.
+    </p>
+    <div class="formula">\[R_{\mathrm{DF}}(c)\le R(c)\le\max_{\|c\|=1}R(c)=\hat\lambda_1.\]</div>
+
+    <figure id="sphere-lab" hidden>
+      <div class="series">
+        <strong>Three prices</strong>
+        <button type="button" data-mode="coint" aria-pressed="true">cointegrated</button>
+        <button type="button" data-mode="null" aria-pressed="false">independent random walks</button>
+        <button type="button" class="again">New sample ↻</button>
+      </div>
+      <div class="pair">
+        <div>
+          <canvas
+            tabindex="0"
+            role="application"
+            aria-label="A sphere on which every point is a hedge, coloured by R of c. Drag or use the arrow keys to turn it. Tap a point to try that hedge."
+          ></canvas>
+          <p class="plot-note">
+            <span class="ramp" aria-hidden="true"></span> R(c) from 0 to <span class="peak"></span>. Drag to turn, tap to try a hedge.
+          </p>
+        </div>
+        <div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Hedge</th>
+                <th scope="col">DF τ</th>
+                <th scope="col">R<sub>DF</sub>(c)</th>
+                <th scope="col">R(c)</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <svg role="img" aria-label="The spread of the chosen hedge over 200 dates"></svg>
+          <p class="plot-note weights" aria-live="polite"></p>
+        </div>
+      </div>
+      <figcaption>
+        Fixed is price 1 minus price 2, chosen before any data. EG 1 regresses price 1 on the other two, and EG 2 regresses price 2 on the other two.
+        Green means that τ is below −2.87. There are 200 simulated dates, a constant and no lagged changes.
+      </figcaption>
+    </figure>
+
+    <p>
+      So the three methods look at the same hill. DF stands at one point that I named in advance. Engle–Granger goes where the spread has the least
+      variance if one chosen price has weight 1. Choose another price and it goes somewhere else. Johansen walks to the top, and no price has to come
+      first.
+    </p>
+    <p>
+      Now press <strong>independent random walks</strong>. There is nothing to find, but there is still a hill, and it still has a top. I simulated
+      40,000 such samples. The fixed hedge falls below −2.87 in <strong>5%</strong> of them, as it should. The regressed hedge does so in
+      <strong>30%</strong>, and the hedge on the top in <strong>60%</strong>. Nothing is wrong with the hedges. The cutoff was made for somebody who
+      does not search. That is why each method needs its own table.
+    </p>
+
     <details>
       <summary>Simulation settings and reproducible Python</summary>
       <p>

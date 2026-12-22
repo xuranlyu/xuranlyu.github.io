@@ -243,7 +243,7 @@
         for (const n of days) {
           let far = 0;
           if (n <= 10000) {
-            for (; k < n; ) {
+            while (k < n) {
               k++;
               S += random() < 0.5 ? 1 : -1;
               far = Math.max(far, Math.abs(S) / k);
@@ -263,11 +263,8 @@
         const hits = [];
         for (let k = 3; k <= 1000; k++) if (random() < 1 / (k * Math.log(k))) hits.push(k);
         // No jackpot between day m and day t has the chance log m / log t, up to an error below 0.0001.
-        for (let m = 1000; ; ) {
-          m = Math.ceil(Math.exp(Math.log(m) / (1 - random())));
-          if (!(m <= 10 ** LAST)) break;
-          hits.push(m);
-        }
+        const next = (m) => Math.ceil(Math.exp(Math.log(m) / (1 - random())));
+        for (let m = next(1000); m <= 10 ** LAST; m = next(m)) hits.push(m);
         const [V, M, P] = [[], [], []];
         let [S, i, before] = [0, 0, 1];
         for (const n of days) {
@@ -568,10 +565,15 @@
       gauge(lines[1], { values: list.map((m) => gap(m, l)), at: +tries.value - first, now: gap(n, l), verdict: "goes to 0", good: true });
       $(".n").textContent = n.toLocaleString("en-US");
       $(".l").textContent = l.toFixed(2);
-      $(".note").textContent =
-        `Every experiment has ${n.toLocaleString("en-US")} ${n === 1 ? "try" : "tries"}, each with chance ${p >= 0.01 ? num(p, 2) : p.toPrecision(1)}. ` +
-        `${settled === ROWS ? `All ${ROWS} rows have` : settled === 1 ? `One of the ${ROWS} rows has` : `${settled || "None"} of the ${ROWS} rows have`} the count that they will have in the limit.` +
-        (kicks ? " The short lines are the horse kicks." : "");
+      const who =
+        settled === ROWS ? `All ${ROWS} rows have` : settled === 1 ? `One of the ${ROWS} rows has` : `${settled || "None"} of the ${ROWS} rows have`;
+      const chance = p >= 0.01 ? num(p, 2) : p.toPrecision(1);
+      const note = [
+        `Every experiment has ${n.toLocaleString("en-US")} ${n === 1 ? "try" : "tries"}, each with chance ${chance}.`,
+        `${who} the count that they will have in the limit.`,
+      ];
+      if (kicks) note.push("The short lines are the horse kicks.");
+      $(".note").textContent = note.join(" ");
       horses.setAttribute("aria-pressed", String(kicks));
     }
     tries.addEventListener("input", draw);

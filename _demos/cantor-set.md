@@ -76,4 +76,6 @@ $$
 
 The missing hypothesis in the fundamental theorem of calculus is **absolute continuity**. The distribution associated with this staircase has no point masses, yet assigns all its probability to a set of length zero. This is a singular continuous distribution.
 
+This staircase is also the small picture in the tab of your browser. I chose it because that is how I climb. I am slow, and sometimes I stand still.
+
 </div>

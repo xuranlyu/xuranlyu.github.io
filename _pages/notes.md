@@ -64,6 +64,13 @@ chapters:
   </ul>
 </section>
 
+<section id="lectures" class="aside-row ruled">
+  <h2>Two lecturers I love</h2>
+  <div>
+    <p>One is Emanuel Carneiro, with <a href="https://www.youtube.com/watch?v=h-02WIomlv0&list=PLp0hSY2uBeP8hajKOVGZ9oIPjG3HKMfoY">Real Analysis</a> at the ICTP in Trieste. The other is Frederic Schuller, with <a href="https://www.youtube.com/playlist?list=PLPH7f_7ZlzxQVx5jRjbfRGEzWY_upS5K6">Quantum Theory</a>. Schuller needs the spectral theorem, so he stops and does measure theory first, and I love <a href="https://www.youtube.com/watch?v=ot253Lhx2_o&list=PLPH7f_7ZlzxQVx5jRjbfRGEzWY_upS5K6&index=6">his lecture on the integral</a>. Both are amazing.</p>
+  </div>
+</section>
+
 <section id="teaching" class="aside-row ruled">
   <h2>Teaching materials</h2>
   <div>

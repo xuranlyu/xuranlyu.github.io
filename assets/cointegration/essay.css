@@ -255,6 +255,66 @@
 .story .risk figcaption {
   margin: 0.5rem 0;
 }
+#sphere-lab {
+  margin: 1.8rem 0 2rem;
+  padding-block: 1.2rem;
+  border-block: 1px solid var(--line);
+  line-height: 1.5;
+}
+#sphere-lab .pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+}
+#sphere-lab canvas {
+  display: block;
+  width: 100%;
+  cursor: grab;
+  touch-action: none;
+  font-family: var(--sans);
+}
+#sphere-lab canvas:active {
+  cursor: grabbing;
+}
+#sphere-lab tbody button {
+  padding: 0;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 1em;
+}
+#sphere-lab tbody button[aria-pressed="true"] {
+  color: var(--clay);
+  font-weight: 650;
+}
+#sphere-lab tbody button:disabled,
+#sphere-lab td[colspan] {
+  color: var(--muted);
+}
+#sphere-lab svg {
+  display: block;
+  margin-top: 0.9rem;
+}
+#sphere-lab .weights {
+  margin-top: 0.3rem;
+}
+#sphere-lab .ramp {
+  display: inline-block;
+  width: 4.5rem;
+  height: 0.6rem;
+  margin-right: 0.3rem;
+  border-radius: 0.2rem;
+  background: linear-gradient(90deg, #343c8c, #1f828e, #46b876, #fac43e);
+}
+#sphere-lab figcaption {
+  margin-top: 1rem;
+}
+@media (max-width: 640px) {
+  #sphere-lab .pair {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
 @media (max-width: 900px) {
   .roots .lab-grid {
     grid-template-columns: 1fr;
