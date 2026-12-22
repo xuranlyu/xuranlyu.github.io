@@ -15,6 +15,12 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Philosophy of mathematics</p>
+      <h3><a href="{{ '/thoughts/true-in-october/' | relative_url }}">Was it true in October?</a></h3>
+      <p>A famous question about ℓ² was answered in November. When did the answer become true?</p>
+      <a class="text-link" href="{{ '/thoughts/true-in-october/' | relative_url }}">Read the piece <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Political philosophy</p>
       <h3><a href="{{ '/thoughts/what-a-ranking-forgets/' | relative_url }}">What a ranking forgets</a></h3>
       <p>One election, 8,980 ballots, three fair rules and three winners. Arrow proved that this cannot be avoided. I say which of his conditions I would give up.</p>
