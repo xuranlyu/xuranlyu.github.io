@@ -633,3 +633,157 @@
     transition: opacity 0.2s;
   }
 }
+/* The map of the distributions lab. */
+.lab-map {
+  position: relative;
+}
+.lab-map button {
+  position: absolute;
+  padding: 0 0 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 0.78rem;
+  line-height: 1.15;
+  text-align: center;
+  transform: translateX(-50%);
+}
+.lab-map button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 650;
+}
+.lab-bench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17.5rem;
+  gap: 1rem 2.4rem;
+  min-height: 25.5rem;
+  margin-bottom: 1rem;
+}
+.lab-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.3rem;
+}
+.lab-head h3 {
+  font-size: 1.5rem;
+}
+.lab-say {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+.lab-bench label[hidden] {
+  display: none;
+}
+.lab-bench .demo-controls {
+  min-height: 3rem;
+  margin-bottom: 0;
+}
+.lab-bench .demo-controls input[type="range"] {
+  width: 8rem;
+}
+.lab-side {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.lab-side .demo-seg {
+  margin-bottom: 0.8rem;
+}
+.lab-side .demo-seg button {
+  padding: 0.35rem 0.7rem;
+  font-size: 0.85rem;
+}
+.lab-side .demo-readout {
+  display: block;
+  margin-top: 0.9rem;
+  padding-top: 0.5rem;
+}
+.lab-side .demo-readout div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 0.16rem;
+}
+.lab-side .demo-readout .v {
+  font-size: 0.95rem;
+  text-align: right;
+  white-space: nowrap;
+}
+/* All formulas lie on top of each other, so that the page does not jump. */
+.lab-formulas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  color: var(--ink);
+}
+.lab-formulas > div {
+  grid-area: 1 / 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  visibility: hidden;
+}
+.lab-formulas > div.is-now {
+  visibility: visible;
+}
+.lab-own {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 1.5rem 2.4rem;
+}
+.lab-numbers {
+  display: block;
+}
+.lab-numbers textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  background: var(--page);
+  color: var(--ink);
+  font: 0.85rem/1.5 var(--mono);
+  resize: vertical;
+}
+.lab-ranking {
+  list-style: none;
+  margin: 1.2rem 0 0;
+  padding: 0;
+}
+.lab-ranking button {
+  display: grid;
+  grid-template-columns: 8.2rem 1fr auto;
+  gap: 0.6rem;
+  align-items: baseline;
+  width: 100%;
+  padding: 0.42rem 0.5rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+  font-size: 0.88rem;
+}
+.lab-ranking button:hover,
+.lab-ranking button[aria-pressed="true"] {
+  background: var(--wash);
+}
+.lab-ranking span,
+.lab-ranking i {
+  color: var(--muted);
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 740px) {
+  .lab-map button {
+    font-size: 0.7rem;
+  }
+  .lab-formulas {
+    font-size: 0.86rem;
+  }
+  .lab-own,
+  .lab-bench {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

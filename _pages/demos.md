@@ -5,12 +5,12 @@ title: Interactive demos
 nav_label: Demos
 nav: true
 nav_order: 4
-description: Interactive mathematics by Xuran Lyu. Real data from a black hole, planets, the brain, an earthquake, the tides of D-Day, the Federalist papers, Bitcoin mining and the oil market, and experiments in stochastic processes and measure theory.
+description: Interactive mathematics by Xuran Lyu. Real data from a black hole, planets, the brain, an earthquake, the tides of D-Day, the Federalist papers, Bitcoin mining and the oil market, sixteen famous distributions, and experiments in stochastic processes and measure theory.
 ---
 
 <header class="page-head">
   <h1>Interactive demos</h1>
-  <p>My experiments in probability and analysis. The first thirteen start from real data, and each of them tells a story, from a black hole and the centre of the Earth to a tooth and a box of bath toys. Change the parameters and compare what happens on the graph with what the mathematics predicts.</p>
+  <p>My experiments in probability and analysis. The first fourteen start from real data, and each of them tells a story, from a black hole and the centre of the Earth to a tooth and a box of bath toys. Change the parameters and compare what happens on the graph with what the mathematics predicts.</p>
 </header>
 
 <div class="gallery demo-list ruled">
