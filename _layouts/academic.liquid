@@ -8,7 +8,7 @@
     <link rel="preload" href="{{ '/assets/profile/fonts/inter.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/profile/site.css' | relative_url }}">
     {% if page.demo %}
-      <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url }}">
+      <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url | bust_file_cache }}">
     {% endif %}
     {% if page.studio %}
       <link rel="stylesheet" href="{{ '/assets/studio/katex.min.css' | relative_url }}">
@@ -29,10 +29,10 @@
       ></script>
     {% endif %}
     {% if page.demo %}
-      <script defer src="{{ '/assets/profile/demos/' | append: page.demo | append: '.js' | relative_url }}"></script>
+      <script defer src="{{ '/assets/profile/demos/' | append: page.demo | append: '.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
     {% if page.story %}
-      <script defer src="{{ '/assets/profile/demos/story.js' | relative_url }}"></script>
+      <script defer src="{{ '/assets/profile/demos/story.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
   </head>
   <body>
