@@ -320,6 +320,10 @@
       // Coastlines that cross the date line jump from 180 to -180. Undo the jumps.
       land.forEach((ring) => {
         for (let i = 2; i < ring.length; i += 2) ring[i] -= 360 * Math.round((ring[i] - ring[i - 2]) / 360);
+        // A ring that starts just east of the date line ends up a whole turn away, so bring it back.
+        let mean = 0;
+        for (let i = 0; i < ring.length; i += 2) mean += (2 * ring[i]) / ring.length;
+        for (let i = 0; i < ring.length; i += 2) ring[i] -= 360 * Math.round(mean / 360);
       });
       state.land = land;
       state.cell = grid();
