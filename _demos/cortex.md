@@ -77,6 +77,8 @@ $$
 
 They play the part that sines and cosines play on a line. The first few split the brain into front and back, then top and bottom. Later ones have shorter and shorter waves.
 
+{% include fig.liquid name="co-string" alt="Patterns on a string and on the cortex" caption="<span class='w'>Above</span><span class='n'>Left</span>, patterns 2, 3, 4 and 10 of a string whose ends are free. <span class='w'>Below</span><span class='n'>Right</span>, the patterns with the same numbers on the cortex. Red goes up while blue goes down." %}
+
 ## From a surface to a matrix
 
 The surface comes as 59,000 small triangles. On each one, take functions that are linear, and ask for the equation to hold when it is tested against every such function:
@@ -86,6 +88,8 @@ $$
 $$
 
 This is the weak form that Lax–Milgram uses. On triangles it becomes $$K\varphi=\lambda B\varphi$$, with two sparse matrices of size 29,696. The matrices are assembled here from scratch and solved for the first 200 patterns. The eigenvalues agree with those published by the authors of the surface file to about one part in ten thousand, and patterns 2 to 50 match theirs.
+
+{% include fig.liquid name="co-mesh" alt="A patch of triangles and the pattern of the matrix" caption="<span class='w'>Left</span><span class='n'>Above</span>, a patch of the real surface. The function that belongs to the marked corner is 1 there and 0 at every other corner, so it lives on six triangles. <span class='w'>Right</span><span class='n'>Below</span>, that is why the matrix is almost empty. Each row has about seven entries out of 29,696." %}
 
 ## Hearing the area of a brain
 
@@ -97,9 +101,13 @@ $$
 
 It holds for any surface, however folded, and only the area matters. This half of the cortex has an area of 511 cm². At the 200th eigenvalue, Weyl’s law predicts 196. The spectrum knows how large the sheet is, although the sheet is crumpled into a volume much smaller than it looks.
 
+{% include fig.liquid name="co-weyl" alt="Counting patterns on the cortex and on a flat square" caption="The number of patterns below λ. A flat square with the same area counts almost the same. It runs a little ahead because it has an edge of 90 cm, and the next term in Weyl’s law counts the edge." %}
+
 ## Does the brain use these patterns?
 
 That is an open argument. A [2023 paper in _Nature_](https://www.nature.com/articles/s41586-023-06098-1) by Pang and others showed that maps of brain activity can be rebuilt efficiently from these patterns, and concluded that the shape of the brain constrains what it does. [Others replied](https://www.biorxiv.org/content/10.1101/2023.07.20.549785.full.pdf) that a smooth basis with enough terms can rebuild almost any smooth map, so a good fit proves little. The mathematics on this page does not settle it.
+
+{% include fig.liquid name="co-basis" alt="A map of brain activity rebuilt from simple pieces" caption="I tried it on one person’s activity map from the data of the paper. The patterns of the surface rebuild 59% of it with 200 terms. Smooth bumps that I spread evenly over the surface, which know nothing about its patterns, reach 57%. This is one map, so it settles nothing, but it shows what the critics mean." %}
 
 ## The surface
 

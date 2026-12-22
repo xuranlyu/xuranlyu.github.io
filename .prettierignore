@@ -21,3 +21,6 @@ assets/salt-chili/river-network-notebook.html
 
 # Data files for the demos
 assets/profile/data/
+
+# Figures drawn by script
+_includes/figs/

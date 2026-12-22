@@ -52,6 +52,8 @@ The Cantor set $$C$$ lies inside every $$C_n$$. Its length is at most $$(2/3)^n$
 
 Each sequence of left and right choices still picks out a unique point. In base three those choices are the digits 0 and 2. A point belongs to $$C$$ if it has _some_ ternary expansion using just these two digits. For example, $$1/3=0.1000\ldots_3=0.0222\ldots_3$$. The second expansion shows why this endpoint survives.
 
+{% include fig.liquid name="ca-digits" alt="Five steps of the Cantor set with one path through them" caption="The first five steps. Every left turn writes a 0 and every right turn a 2, and no two paths end at the same point. There are as many paths as there are sequences of 0 and 2, although the length goes to zero." %}
+
 ## From ternary digits to a staircase
 
 On $$C$$, replace each 2 in that expansion by a 1 and read the result in base two. Every binary sequence can be obtained this way, so the map reaches the entire interval $$[0,1]$$. That also proves that $$C$$ is uncountable.
@@ -63,6 +65,8 @@ At stage $$n$$ the approximation $$F_n$$ rises linearly over the remaining inter
 $$
 \sup_{0\le x\le1}|F_n(x)-F(x)|\le 2^{-n}.
 $$
+
+{% include fig.liquid name="ca-steps" alt="The first three approximations and the limit" caption="The first approximations. The limit has to stay inside the shaded band, which is half as high at each step." %}
 
 This uniform bound makes the limit continuous. Almost every point lies in a gap, where the derivative is zero. Consequently,
 

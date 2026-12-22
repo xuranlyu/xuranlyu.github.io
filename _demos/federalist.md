@@ -71,6 +71,8 @@ $$
 
 Take logarithms and the product becomes a sum, so each word pushes the essay a bit to the left or to the right. That is all that happens when you press a button. The page starts from even odds.
 
+{% include fig.liquid name="fe-push" alt="How each word moves the odds for essay No. 55" caption="No. 55, the closest case, word by word. The essay never uses “upon”, and that alone does most of the work." %}
+
 ## Words come in clumps
 
 The simple model for $$x_w$$ is a Poisson variable, with a rate for each author times the length of the essay. But a word that has been used once tends to come back, so the counts vary more than that. Mosteller and Wallace took the negative binomial distribution, and I do the same. With mean $$\mu$$ and a number $$k$$ that says how clumped the word is,
@@ -82,13 +84,19 @@ $$
 
 A Poisson model would not know this and would be too sure of itself.
 
+{% include fig.liquid name="fe-clump" alt="How often the word his occurs in pieces of 200 words" caption="I cut Hamilton’s essays into 530 pieces of 200 words and counted the word “his”. Most pieces have none, but a piece about a king or a president has many. Poisson expects almost none with four or more, and there are 20." %}
+
 ## No essay is its own judge
 
 If an essay helped to set the rates, it would be no surprise that it fits them. So each of the 65 essays with a known author is judged by rates from the other 64. There is one flaw left. Mosteller and Wallace picked the thirty words after looking at many texts by the two men, so to find none on the wrong side is a little flattering.
 
+{% include fig.liquid name="fe-rates" alt="How often each man uses each word" caption="The thirty words and four common ones. On the dashed line both men use a word equally often. The words that do the work are far from the line, and most of them are rare." %}
+
 ## Don’t believe the trillions
 
 With thirty words some of the odds are astronomical. They come from multiplying as if the words were independent, which they are not, and from allowing only two authors. The order of the essays and the side they fall on mean something. The number of zeros does not. In the 1963 paper the lowest odds for No. 55 are 240 to 1, and after a discount for everything that might be wrong with the model they become 80 to 1. A few scholars still think that the two men wrote some of these essays together, and this page cannot rule that out.
+
+{% include fig.liquid name="fe-odds" alt="The odds for the twelve essays in 1963 and here" caption="The twelve disputed essays. The open circles are from 1963 and the brown dots are mine. The diamonds show what happens if the words are treated as Poisson. The answers are the same, only much too sure of themselves." %}
 
 The text and the details of the fit are not the same as in 1963, but the results are close. For No. 55 the logarithm of the odds is 6.1 here and 5.8 there, and for No. 56 it is 8.7 in both.
 

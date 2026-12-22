@@ -78,6 +78,8 @@ story: true
 
 A planet and its star circle their common centre of mass. The planet makes the big circle and the star makes a tiny one. We see the star’s motion as a shift in the colour of its light. For the largest planet here the shift is a speed of 7 metres per second, about that of a good runner, on a star 72 light years away.
 
+{% include fig.liquid name="st-circle" alt="The circle of the planet and the circle of the star" caption="<span class='w'>Left</span><span class='n'>Above</span>, the circle of the largest planet, twice as wide as the Earth’s. <span class='w'>Right</span><span class='n'>Below</span>, the star, drawn as large as the Sun. In the same 1197 days its centre goes around the small brown circle. The whole motion stays inside the star." %}
+
 ## Fourier analysis without a grid
 
 If the star were observed every night, this would be a job for the Fourier transform. It is not. There are clouds, daylight and seasons when the star is behind the Sun, so the times $$t_1,\dots,t_n$$ are scattered and sines of different periods are no longer orthogonal. So go back to what a Fourier coefficient is, a projection. Weigh each measurement by its error $$\sigma_i$$,
@@ -87,6 +89,8 @@ $$
 $$
 
 and for each period project the data onto the span of $$1$$, $$\cos(2\pi t/P)$$ and $$\sin(2\pi t/P)$$. The curve shows how much closer that brings you to the data. It is Bessel’s inequality at work: the projection can never explain more than is there.
+
+{% include fig.liquid name="st-window" alt="The dates of the observations, and how much two waves overlap" caption="Above, the 401 dates. Below, the inner product of two waves of length 1 that differ in frequency. With measurements all the time it would be zero everywhere except at the left end. Here it never quite is, and two waves that differ by one turn a day look nearly the same, because telescopes only work at night." %}
 
 Then take the best wave away and look again at what is left. This is what the buttons do.
 
@@ -109,11 +113,15 @@ $$
 
 Only $$m\sin i$$ is known, because an orbit seen from above does not move the star toward us at all.
 
+{% include fig.liquid name="st-fold" alt="The four signals, each folded over its period" caption="The four signals. Each panel folds twenty years over one period, after the other three have been taken away. Grey dots are single measurements, and blue dots are averages with their errors." %}
+
 ## When to stop
 
 Something always fits best, even in pure noise. To see how well noise can do, I shuffled the velocities among the dates 300 times and took the best fit each time. The dashed line is the level that only 3 of the 300 passed.
 
 Now press “4 removed”. There are still peaks above the line. The highest is at 60.9 days, and the archive lists no planet there. Shuffling treats the measurements as independent, and a real star is not so kind: it has spots, and it turns. A careful study of this star [found that it turns once in about 42 days](https://arxiv.org/abs/2005.03368), which is uncomfortably close to the fourth planet as well. Passing the test says that a signal is not blind luck. It does not say that the signal is a planet.
+
+{% include fig.liquid name="st-shuffle" alt="The best wave in shuffled data and in the real data" caption="The test for the fifth signal. In 300 shuffled copies the best wave never helped as much as the one at 60.9 days does in the real data. So it is not blind luck, and still it may be the star itself." %}
 
 ## Sources
 

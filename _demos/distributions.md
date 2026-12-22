@@ -212,6 +212,8 @@ $$\binom{n}{k}\Bigl(\frac{\lambda}{n}\Bigr)^k\Bigl(1-\frac{\lambda}{n}\Bigr)^{n-
 
 A corps has thousands of men, and each of them meets a horse every day. Nobody knows $$n$$ or $$p$$, and it does not matter, since only the product $$\lambda=np$$ is left. That is why one formula with one number can describe accidents, typing errors and radioactive atoms.
 
+{% include fig.liquid name="di-road" alt="Binomial probabilities approaching the Poisson distribution" caption="Bars are the binomial distribution with λ = 0.61, the rate of the horse kicks. Dots are the Poisson distribution. With ten tries you can hardly tell them apart." %}
+
 Some roads add things up and some take the largest. Some only change the ruler. On the road to the Pareto curve, a number $$X$$ becomes $$e^X$$, so sums turn into products and a decent tail turns into a wild one.
 
 ## Three curves in one formula
@@ -221,6 +223,8 @@ I did not expect this one. The uniform, the exponential and the Pareto curve are
 $$f(x)=(1+\xi x)^{-1/\xi-1},\qquad x\ge 0,\quad 1+\xi x>0.$$
 
 At $$\xi=-1$$ it is flat and stops at 1. At $$\xi=0$$ it is $$e^{-x}$$. Above zero it falls like a power of $$x$$, and the Danish fires are near $$\xi=0.73$$. When you walk from one to the other, only $$\xi$$ moves. This is the generalised Pareto family, and a theorem of Balkema, de Haan and Pickands says that it is what remains when you look only at values above a very high level, for most distributions that you meet.
+
+{% include fig.liquid name="di-family" alt="Four members of the generalised Pareto family" caption="Four members of the family." %}
 
 ## When the average stops working
 
@@ -232,21 +236,29 @@ $$\Bigl(e^{-\lvert t/n\rvert}\Bigr)^n=e^{-\lvert t\rvert}.$$
 
 Measuring a thousand times is then no better than measuring once. The law of large numbers does not fail here by accident. It needs a mean, and there is none.
 
+{% include fig.liquid name="di-mean" alt="Running averages of normal, Pareto and Cauchy values" caption="Running averages of up to 100,000 values, six runs each. The normal average settles at once. The Pareto one does so slowly and with jumps. The Cauchy average never settles, however long you wait." %}
+
 ## Why the zeros keep their distance
 
 Take a large random matrix with complex entries that is equal to its conjugate transpose. The joint density of its eigenvalues contains the factor $$\prod_{i<j}(\lambda_i-\lambda_j)^2$$, so two eigenvalues that are close together are very unlikely. For matrices of size two you can compute the gap by hand, and with the mean set to one you get the curve on the map, which starts like $$s^2$$. For large matrices it is still very close.
 
 Points that ignore each other have gaps below a tenth of the average 9.5% of the time. Among the 99,999 gaps between the zeros there are 79 of them, which is 0.08%, and the smallest gap is 0.022. Nobody has proved that the zeros follow this law. Montgomery’s theorem covers a part of it, under the Riemann hypothesis.
 
+{% include fig.liquid name="di-gaps" alt="Zeros of zeta next to random points, and the density of small gaps" caption='Above, zeros number 50,001 and following, and as many random points on the same stretch. Below, the density of small gaps. The zeros keep even more distance than the matrices do. <a href="https://www.ams.org/journals/mcom/1987-48-177/S0025-5718-1987-0866115-0/">Odlyzko</a> found that the two get closer for zeros much further up.' %}
+
 ## Where the curves do not fit
 
 I kept the misfits. The peak at CERN is 4.9 GeV wide, but the Z itself is only 2.5 GeV wide, because the detector blurs every mass by about 1.6 GeV. The shoulder on its left comes from muons that lost energy to light, and from pairs that never were a Z. There are 39 counties with more than a million people, and the log-normal curve expects 24. And for the waits between blocks I left out 214 of 53,472, since they are negative. The miners set their own clocks. Student’s heights are whole inches, so his hands of four often give the same average, and some bars come out too high.
+
+{% include fig.liquid name="di-blur" alt="The mass of muon pairs and the true width of the Z" caption="The peak from CERN. The dashed curve has the same area and the true width of the Z." %}
 
 Pearson’s test also gets harder to please when there is more data. With 200 reports about horses almost any decent curve passes. With fifty thousand waits, even the wrong clocks of the miners would be enough to fail. That is why I give the largest gap between the data and the curve instead when there are many numbers.
 
 ## Your own numbers
 
 The second tab fits up to ten curves by maximum likelihood and sorts them by Akaike’s criterion, $$2k-2\log L$$, where $$k$$ is the number of parameters. The list shows how much worse each curve is than the best one. A difference below 2 means very little, and one above 10 means a lot. Whole numbers such as counts get their own four candidates. None of this tells you that the best curve is true, only that the others are worse. The plot of dots shows you where it goes wrong, and with money it is usually at the ends.
+
+{% include fig.liquid name="di-fit" alt="Six curves fitted to the Danish fires" caption="The Danish fires, as an example. <span class='w'>Left</span><span class='n'>Above</span>, Akaike’s number minus the smallest one. <span class='w'>Right</span><span class='n'>Below</span>, the plot of dots for the best two. The log-normal curve does not believe in the giants, and the Pareto curve expects even larger ones." %}
 
 ## Sources
 

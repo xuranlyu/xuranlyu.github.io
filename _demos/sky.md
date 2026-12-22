@@ -83,6 +83,8 @@ $$
 
 Each degree $$\ell$$ has $$2\ell+1$$ harmonics, all with the same eigenvalue. Up to degree $$\ell$$ that makes $$(\ell+1)^2$$ numbers, and the finest pattern has patches about $$180^\circ/\ell$$ wide. The slider cuts the sum off. The page adds it up in your browser.
 
+{% include fig.liquid name="sk-sum" alt="Single harmonics, and the sky added up to the same degree" caption="<span class='w'>Above</span><span class='n'>Left</span>, one harmonic of each degree. <span class='w'>Below</span><span class='n'>Right</span>, the real sky added up to that degree, which takes 9, 36, 169 and 961 numbers." %}
+
 ## Our own galaxy is in the way
 
 Press “As measured”. The bright band is the Milky Way. It is much stronger than what is behind it, so the WMAP team covers it with a mask, and 62% of the sky is left.
@@ -95,9 +97,13 @@ $$
 
 This is the Dirichlet problem. By the maximum principle the filling is never hotter or colder than the edge, so it adds no spots of its own. It is still an invention. What you see in that band is a smooth guess and not a measurement.
 
+{% include fig.liquid name="sk-fill" alt="The sky as measured, masked, and filled in" caption="The map at each step. The small holes away from the middle are other bright sources that the mask covers too. The filled band looks blurred because a harmonic function has no bumps of its own." %}
+
 ## Is it the sky or the instrument
 
 The satellite measured the sky at several frequencies with separate receivers. I compared two of them, at 61 and 94 GHz, outside the mask. They agree with a correlation of 0.993. The pattern varies by about 60 millionths of a degree and half the difference between the two maps by 3.6, so almost all of what you see is really in the sky.
+
+{% include fig.liquid name="sk-two" alt="Two maps of the same sky compared" caption="<span class='w'>Left</span><span class='n'>Above</span>, the same 7,602 pixels seen by two receivers. <span class='w'>Right</span><span class='n'>Below</span>, the average of the two maps and half of their difference. If the pattern came from one receiver, the two would be equally wide." %}
 
 The bars show $$\ell(\ell+1)C_\ell/2\pi$$, in millionths of a degree squared, where $$C_\ell$$ is the average of $$\lvert a_{\ell m}\rvert^2$$ over $$m$$. I computed it from the product of the two maps, so that noise private to one of them averages out. The famous peaks, which come from sound waves in the young universe, begin near $$\ell=220$$. This map is too coarse to show them. You only see the bars begin to climb.
 

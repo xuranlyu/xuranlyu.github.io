@@ -81,6 +81,8 @@ $$
 
 Here $$S$$ is the noise spectrum, which I estimate from the recording itself. This is an inner product, so the data live in a Hilbert space with a geometry made for this instrument. In that geometry the noise is about the same size in every direction, and the wave stands out.
 
+{% include fig.liquid name="ch-spectrum" alt="Noise at Hanford and the strength of the wave" caption="The noise at Hanford, and on top of it the wave that was found. The tall spikes come from the power grid, from the wires that hold the mirrors and from calibration signals. Between about 40 and 250 Hz the wave is above the noise." %}
+
 ## Finding it is a projection
 
 Suppose the wave has a known shape $$h$$ and an unknown size. The best size is the orthogonal projection of the data $$d$$ onto the line spanned by $$h$$, and the length of that projection is the signal-to-noise ratio:
@@ -91,7 +93,11 @@ $$
 
 By Cauchy–Schwarz no other linear filter does better. With the numerical relativity template that LIGO published, I get $$\rho=18.8$$ at Hanford and $$13.4$$ at Livingston. Away from the event, the loudest peak in the same 32 seconds is 4.6.
 
+{% include fig.liquid name="ch-find" alt="Signal-to-noise ratio during 28 seconds" caption="The ratio ρ at every moment of the recording. Nothing else in these 28 seconds comes close." %}
+
 You can also do without a template. The two detectors are 3,000 km apart and have nothing in common but the sky. Move Livingston by 7.3 ms and flip it, since the detectors face different ways, and the two recordings agree with a correlation of 0.79. In 228 other stretches of the recording, no shift that light could explain gives more than 0.40.
+
+{% include fig.liquid name="ch-shift" alt="Agreement of the two detectors for different shifts" caption="How well Livingston agrees with Hanford when it is moved in time and flipped. The brown line is the event. The grey lines are the same comparison at 76 other moments." %}
 
 ## Weighing it with Newton
 
@@ -103,11 +109,17 @@ $$
 
 That is the brown curve. For each mass the page shows the best fit, and the ratio peaks near 38 suns. Two equal bodies with that chirp mass weigh about 87 suns together. The wave is strongest near 150 Hz, which means 75 orbits a second. By Kepler’s law they were then only about 370 km apart.
 
+{% include fig.liquid name="ch-sweep" alt="How the frequency rises with time, with three curves" caption="How loud each frequency is, from moment to moment, at Hanford. The lines are Newton’s formula for three chirp masses. A light pair would rise too slowly and a heavy one too late." %}
+
 Now rule out everything else. An ordinary star is over a million kilometres across. Two neutron stars are small enough and far too light. Two black holes of this mass would touch at about 260 km. Nothing else fits in the space.
+
+{% include fig.liquid name="ch-scale" alt="Two black holes and two neutron stars, to scale" caption="What can circle 75 times a second, drawn to scale. The black holes are almost touching. The neutron stars fit, but a pair that light would sweep through these frequencies over many seconds, not a fifth of one." %}
 
 ## How good is this
 
 The full analysis by the LIGO collaboration uses general relativity all the way through the merger. As seen from the Earth it gives a chirp mass near 30 suns, so the Newtonian estimate is about a quarter too high. That is expected, because Newton’s law fails in the last orbits, where the signal is loudest. The conclusion does not change.
+
+{% include fig.liquid name="ch-einstein" alt="The recording with the waves of Newton and Einstein" caption="The last tenth of a second at Hanford. Newton’s wave follows Einstein’s almost to the end. Then the black holes merge, and he has nothing to say about that." %}
 
 The argument for weighing the pair follows [_The basic physics of the binary black hole merger GW150914_](https://arxiv.org/abs/1608.01940). The data come from the [Gravitational Wave Open Science Center](https://www.gwosc.org/). The story follows [_Nature_](https://www.nature.com/articles/530261a) and a [talk by Peter Shawhan](https://physics.umd.edu/~pshawhan/gw/Shawhan_UMD_Feb2016.pdf) of the collaboration. The filtering, the fits and the page were made with Claude.
 

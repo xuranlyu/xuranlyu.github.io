@@ -97,7 +97,11 @@ $$
 
 where $$u$$ is the separation of the two dishes, counted in wavelengths. Dishes far apart see fine detail. With seven telescopes at five sites and a wavelength of 1.3 mm, the array acts like a single dish almost as wide as the Earth. It still measures $$V$$ at only a few hundred points. The right-hand picture above shows what happens if you pretend that the rest are zero.
 
+{% include fig.liquid name="bh-pair" alt="The black hole under a set of stripes, and a map of all measured points" caption="<span class='w'>Left</span><span class='n'>Above</span>, the stripes that Arizona and Spain see together at one moment, laid over my picture of M87. The pair measures how well the picture lines up with them, and nothing else. <span class='w'>Right</span><span class='n'>Below</span>, every pair of dishes during the night of 11 April 2017. Each dot is another set of stripes, and the turning Earth moves the dots along arcs." %}
+
 The ring leaves a mark even before there is a picture. A thin ring of diameter $$d$$ has $$V(u)\propto J_0(\pi d\lvert u\rvert)$$, which first vanishes at $$\lvert u\rvert=0.77/d$$. In the raw data the signal falls to a deep minimum near 3.4 billion wavelengths. For a thin ring, that alone gives a diameter of about 46 microarcseconds.
+
+{% include fig.liquid name="bh-null" alt="Signal strength against the distance between two dishes" caption="All four days, before any picture is made. The curve is the transform of a thin ring 46 microarcseconds across, with only its brightness fitted." %}
 
 ## The atmosphere drops out
 
@@ -115,6 +119,8 @@ $$
 
 Every unknown phase has cancelled. The phase of this product, the **closure phase**, belongs to the sky alone. A similar ratio over four dishes removes the unknown strengths. My pictures are fitted to these quantities, with the plain signal strengths given a small weight.
 
+{% include fig.liquid name="bh-closure" alt="Three scrambled phases and their steady sum" caption="Real recordings from Chile, Arizona and Mexico. To make the air as bad as it can be, I gave each telescope a new random delay at every moment. The three pairs turn into noise (<span class='w'>left</span><span class='n'>above</span>). Their sum around the triangle does not move at all (<span class='w'>right</span><span class='n'>below</span>)." %}
+
 ## Choosing one picture among infinitely many
 
 Finitely many Fourier values never determine an image. So minimise
@@ -126,6 +132,8 @@ $$
 $$
 
 over positive images with a fixed total brightness. The last two terms are the total variation and the Sobolev energy. They do for images what they do in a course on partial differential equations: they give compactness, so that a best image exists.
+
+{% include fig.liquid name="bh-smooth" alt="Three pictures from the same data" caption="The same data and the same program. Only the weight of the last two terms changes. The number is the closure-phase χ², and it is good for all three pictures. The telescopes alone cannot tell you which one to take." %}
 
 ## Does the method invent rings?
 
@@ -153,6 +161,8 @@ A disc comes back as a disc, two blobs as two blobs, and a ring as a ring. The f
 Under three different settings, the ring in the two pictures measures between 40 and 43 microarcseconds across. The collaboration reported [42 ± 3](https://arxiv.org/abs/1906.11243), and like them I find the south brighter than the north.
 
 One result I did not expect to see so clearly. The early days fit one picture, with a closure-phase $$\chi^2$$ of about 1.0, and so do the late days. When I force one picture on all four days, it rises to 2.7. The light around the black hole changed within a week. The collaboration [found the same change](https://arxiv.org/abs/1906.11240) in the closure data.
+
+{% include fig.liquid name="bh-week" alt="Closure phase against time on four days" caption="The closure phase of the triangle Arizona, Mexico and Hawaii. On 5 and 6 April it stays near 80 degrees for most of the night. On 10 and 11 April it climbs, and on the last night it passes 300. Neither the air nor the telescopes can do that. I left out four points with an error above 40 degrees." %}
 
 Do not trust the faint arc above the ring in both pictures. The array has large gaps from north to south, so copies of the ring can appear above or below it. With a wider starting guess, the copy becomes nearly as bright as the ring itself.
 

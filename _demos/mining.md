@@ -108,6 +108,8 @@ $$
 
 This is easy to test on real blocks. If the hash of a block is spread evenly below its target, then hash divided by target is uniform on $$[0,1]$$. I computed it for the first 927,360 blocks. Each tenth of the interval holds between 9.95% and 10.03% of them.
 
+{% include fig.liquid name="mi-flat" alt="Hash divided by target for all blocks" caption="All 927,360 blocks in a hundred bins. The shaded band is as wide as chance alone would make the line." %}
+
 ## The search has no memory
 
 The number of guesses is geometric, and when $$p$$ is tiny it is as good as exponential. For an exponential variable $$X$$,
@@ -117,6 +119,8 @@ P(X > s+t \mid X > s) = P(X > t).
 $$
 
 Having failed for an hour tells you nothing about the next minute. With many miners the blocks form a Poisson process, and waiting times with a mean of ten minutes should pass an hour with probability $$e^{-6}$$, about once in 400 blocks. In 2024 the mean was 9.86 minutes. That gives 121 such waits in the year, and there were 132.
+
+{% include fig.liquid name="mi-wait" alt="Chance of waiting longer, from a fresh start and after twenty minutes" caption="Waiting times in 2024. The blue line starts at a new block. The brown one looks only at the 6,944 times when nothing had happened for twenty minutes, and starts counting there. They are the same line. The dots are the exponential curve with a mean of 9.86 minutes." %}
 
 ## The rule that no one runs
 
@@ -130,6 +134,8 @@ but never by more than a factor of 4 up or down. I ran the rule on the 459 chang
 
 The rule also reacts to nothing. The time for 2,015 exponential waits has a relative standard deviation of $$1/\sqrt{2015}$$, or 2.2%, even if no miner comes or goes. Since 2016 a third of all the changes have been smaller than that.
 
+{% include fig.liquid name="mi-rule" alt="Changes of the difficulty since 2016 and what luck alone would do" caption="The 265 changes since 2016. If no miner ever came or <span class='w'>left</span><span class='n'>above</span>, they would follow the narrow curve. The centre is to the right of zero because the machines kept getting better." %}
+
 ## What the guessing is for
 
 Each block contains the hash of the one before it, so to change an old block you have to guess all the later ones again, faster than everybody else guesses new ones. Suppose you have a share $$q < \tfrac12$$ of the guessing power, the others have $$1-q$$, and you are $$z$$ blocks behind. That is a random walk, and it is the gambler’s ruin problem. The chance that you ever catch up is
@@ -140,9 +146,13 @@ $$
 
 This is near the end of Satoshi’s paper of 2008. With 10% of the power and six blocks to make up, it is about two in a million.
 
+{% include fig.liquid name="mi-ruin" alt="Random walks that fall behind, and the chance of catching up" caption="<span class='w'>Left</span><span class='n'>Above</span>, sixteen simulated attackers with 10% of the power who start six blocks behind. <span class='w'>Right</span><span class='n'>Below</span>, the formula for 10%, 20%, 30% and 40%." %}
+
 ## What it costs
 
 A guess that fails is thrown away, and up to December 2025 about $$8\cdot 10^{28}$$ guesses were made. In 2025 a study at Cambridge put the electricity for this at 138 TWh a year, about 0.5% of what the world uses. The rule makes sure that better machines do not help. If everybody guesses twice as fast, the guessing becomes twice as hard. You can think that this is a fair price for a ledger that nobody owns, or a terrible waste. The mathematics is the same.
+
+{% include fig.liquid name="mi-work" alt="All guesses made since 2009" caption="All the guesses since 2009, added up from the difficulty of each period." %}
 
 ## What is real here
 

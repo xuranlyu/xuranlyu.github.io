@@ -75,6 +75,8 @@ $$
 
 or $$\mu_n = \mu_0 P^n$$ in matrix form.
 
+{% include fig.liquid name="du-row" alt="Where buoys from one cell are five days later" caption="One row of the matrix. A buoy was seen 3,170 times in the marked cell, off the east coast of the United States. Five days later it was still there 27% of the time. The rest is spread over 29 other cells." %}
+
 The toys form a Markov chain. The next step depends on where a toy is and not on how it got there. Your browser does this multiplication 730 times for ten years.
 
 ## Why the start is forgotten
@@ -83,9 +85,13 @@ I kept only cells that can all be reached from one another, and a buoy can also 
 
 But the theorem does not say how long it takes. After ten years 99% of the toys from the spill are still in the Pacific. A set $$A$$ like that is called _almost invariant_, since hardly anything leaves it in one step. The five patches belong to this part of the story. They appear within a few years, long before the oceans have mixed with each other.
 
+{% include fig.liquid name="du-forget" alt="Share of the toys in the Pacific and in the patch over a thousand years" caption="The same chain, run for a thousand years. The patch between Hawaii and California takes in more than half of the toys within two years and holds about that many for decades. The Pacific as a whole leaks so slowly that half of the toys are still in it after almost 300 years." %}
+
 ## What the map gets wrong
 
 It was too slow for the real toys, and the anchor is only one reason. The chain has no seasons and no storms, and it does not know what year it is. Nothing ever washes up on a beach for good. In a few narrow seas, for example between Australia and New Guinea, and near the Arctic ice, the toys pile up in single cells. There are fewer buoys there, and one that ran aground would look like still water, so I would not believe those spots. I used only cells with at least 100 observations. To make the file small enough for a web page, I rounded the chances and dropped those under 0.4%, which moves about 2% of the toys to other cells.
+
+{% include fig.liquid name="du-few" alt="How many observations there are in each cell" caption="How many observations each cell has, darker for more. The brown cells have fewer than 100 and are not used." %}
 
 ## Sources
 

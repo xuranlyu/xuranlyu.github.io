@@ -40,5 +40,9 @@ permalink: /
 
 <section class="aside-row">
   <h2>Beyond math</h2>
-  <p>I’m interested in the philosophy of mathematics, especially the question of whether we invent mathematical structures or discover them. I also enjoy film and reading about Chinese intellectual history.</p>
+  <div>
+    <p>I’m a mathematical platonist. I think that mathematical structures exist whether or not anyone thinks of them, and that we discover them. <a href="{{ '/thoughts/found-not-made/' | relative_url }}">Here is what I mean, in five pictures.</a></p>
+    <p>I also enjoy film and reading about Chinese intellectual history.</p>
+    {% include fig-raw.liquid name="pl-worlds" alt="Many small mathematical objects above, pictures of the physical world and a brain below, joined in a loop by three arrows" caption="Three worlds, after Roger Penrose. The blue objects are the ones that the demos on this site needed. The dots at the edge stand for what nobody has found yet." %}
+  </div>
 </section>

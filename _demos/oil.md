@@ -75,9 +75,13 @@ $$
 
 So $$C$$ is convex, and its curvature is the probability. Breeden and Litzenberger pointed this out in 1978. You can also say it with a trade. Buy one call at $$K-h$$, sell two at $$K$$, buy one at $$K+h$$. That pays only if the price ends near $$K$$, so what it costs, divided by $$h^2$$, is the density there.
 
+{% include fig.liquid name="oi-trade" alt="Payoff of one call and of the trade of three" caption="The trade in pictures, with K = 100 and h = 10. The slope of the call jumps once. The three calls together make a small tent, and as h shrinks the tent divided by its area becomes a point mass." %}
+
 ## Then you try it
 
 The top picture is the formula applied to the real prices, which are quoted at every half dollar or so. Of 205 values, 34 are negative. The prices are not wrong. They are rounded to a cent, and dividing twice by a small step turns half a cent into a large error. Differentiation is not a bounded operator, so tiny changes in $$C$$ can make any change in $$C''$$.
+
+{% include fig.liquid name="oi-round" alt="Second differences from the market and from rounded theoretical prices" caption="<span class='w'>Left</span><span class='n'>Above</span>, the formula on the real prices, with negative probabilities in brown. <span class='w'>Right</span><span class='n'>Below</span>, I took prices from a perfect bell curve, rounded them to a cent and did the same. The mess is the same, so most of it is the rounding." %}
 
 ## What to do about it
 
@@ -89,11 +93,15 @@ $$
 
 The slider sets $$\alpha$$, in powers of ten. On the left the curve believes every last cent and breaks into spikes. On the right it is too stiff and misses the prices. There is a natural place to stop. Rounding to a cent gives a typical error of $$1/\sqrt{12}=0.29$$ cents, so a curve that comes closer than that is fitting the rounding. The slider starts a little to the right of that point. Do not read anything into small ripples that remain.
 
+{% include fig.liquid name="oi-stop" alt="The miss for each amount of smoothing, and three of the curves" caption="How far the curve misses the prices for each setting of the slider, and three of the curves that come out." %}
+
 ## What the market was paying for
 
 The dashed line is the bell curve of Black’s model, with the volatility of the options nearest to the current price. The two agree in the middle and part in the tails. For a fall below $65 the option prices put in a chance of about 0.6%, and the bell curve gives 0.04%, some fourteen times less. That holds up. Wherever you put the smoothing slider, the answer stays between 0.5% and 0.7%, even when the curve itself is nonsense, because a tail probability is an integral and integration forgives what differentiation does not.
 
 These are not forecasts. They are probabilities that make the prices right, and they include what people pay to be safe. Insurance against a fire costs more than the chance of a fire.
+
+{% include fig.liquid name="oi-tail" alt="Both curves on a logarithmic scale" caption="The two curves again, on a logarithmic scale, where the tails are easy to see. On the far left the options pay for something that the bell curve calls impossible." %}
 
 ## Sources
 

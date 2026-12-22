@@ -82,17 +82,25 @@ $$
 
 The page cuts the Earth into about 150 thin shells. Inside a shell it treats $$u$$ as a power of $$r$$, and then both integrals are elementary. This runs again each time you move the slider. I checked it against a standard program for travel times, and the two agree to a tenth of a second.
 
+{% include fig.liquid name="qu-snell" alt="Rays in the rock and the angle that they make on the way down" caption="Seven rays through the rock, computed for the real Earth. <span class='w'>Right</span><span class='n'>Below</span>, the angle between a ray and the vertical on its way down. Deeper rock is faster, so the angle grows, and where it reaches 90 degrees the ray turns." %}
+
 ## Where the shadow comes from
 
 At the edge of the core the speed drops from 13.7 to 8.0 km/s, so a ray that enters is bent toward the centre. As $$p$$ gets smaller, the point where the ray comes up first moves toward the earthquake and then turns back. The function $$\Delta(p)$$ has a minimum at 145°. No ray through a liquid core comes up closer than that, and near the minimum many rays come up almost together.
+
+{% include fig.liquid name="qu-fold" alt="Rays through a liquid core and the place where each comes up" caption="Rays through a core that is liquid all the way in. They leave a shadow, and at its edge they crowd together. The valley in the curve is the reason for both." %}
 
 ## Why the waves did not creep
 
 The excuse was not a silly one. Waves do creep along the edge of the core, and thirteen readings between 99° and 122° are of that kind. The page leaves them out. But a creeping wave comes early. Going by the one that reached Irkutsk, it would have been in Sverdlovsk after 16 minutes and 15 seconds, and the wave recorded there took 18 minutes and 59 seconds. That is almost three minutes later. It fits a wave that went through the core.
 
+{% include fig.liquid name="qu-creep" alt="Travel times of the creeping waves and of the waves in the shadow" caption="Readings from 1929. A wave that creeps along the core would continue the lower line. The ones that Lehmann saw in the shadow came minutes later." %}
+
 ## How sure is the size?
 
 There are 60 readings of core waves, and eight of them lie in the shadow. The valley above is wide, because the needles of 1929 were read to a few seconds at best. I fitted the radius with a score that does not let single bad readings decide, and got 1,220 km. When the stations are drawn again at random, nine fits in ten land between 1,120 and 1,320 km. The value in use today is about 1,220 km too, so the agreement to the last digit is luck.
+
+{% include fig.liquid name="qu-again" alt="Misfit for each radius, and the radius for stations drawn at random" caption="Above, how badly each radius fits. Below, the best radius when the 60 readings are drawn again with repeats, 2,000 times." %}
 
 I also had help that Lehmann did not have. The speeds in the rock and in the liquid, and the way the speed changes inside the inner core, come from a modern model of the Earth. The place of the earthquake was worked out again long after 1929. Here only the size of the ball is left open. She had to find all of it at once.
 

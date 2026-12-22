@@ -71,6 +71,8 @@ The picture on the right shows these numbers for 181 directions, one degree apar
 
 Here is a quick check that this is real. By Fubini the integral of a shadow over $$s$$ is the integral of $$f$$ over the plane, so it must be the same from every direction. In this scan it varies by 0.3%.
 
+{% include fig.liquid name="to-ray" alt="One direction of X-rays with its shadow, and the total of every shadow" caption="<span class='w'>Left</span><span class='n'>Above</span>, X-rays from one direction and the real shadow that they left on the detector. <span class='w'>Right</span><span class='n'>Below</span>, the total of the shadow for each of the 181 directions." %}
+
 ## One use of Fubini
 
 Take the Fourier transform of a shadow in $$s$$:
@@ -80,6 +82,8 @@ $$
 $$
 
 So each shadow gives you $$\hat f$$ along one line through the origin. All directions together give you $$\hat f$$ everywhere, and a function in $$L^1$$ is determined by its Fourier transform. Two different teeth cannot have the same shadows.
+
+{% include fig.liquid name="to-slice" alt="The transform of the tooth filled in line by line" caption="The transform of the tooth, as far as it is known after 1, 12 and 60 directions. The lines crowd in the middle and spread out further away." %}
 
 ## Why the filter is needed
 
@@ -91,11 +95,15 @@ $$
 
 The recipe is short. Multiply the transform of each shadow by $$\lvert\sigma\rvert$$, smear the result back across the plane, and add up. Leave out the factor and you count the low frequencies too often, since all the lines cross at the origin and are far apart further out. Press “Without” to see the fog this makes.
 
+{% include fig.liquid name="to-add" alt="Adding up smeared shadows with and without the filter" caption="Smearing the shadows back, with 1, 6, 30 and 180 of them. <span class='w'>Above</span><span class='n'>Left</span> without the filter, <span class='w'>below</span><span class='n'>right</span> with it. One shadow alone knows nothing about where along the beam things are." %}
+
 The factor has a price. It makes high frequencies larger, and noise lives there. The inverse of $$R$$ is unbounded on $$L^2$$, so a small error in the shadows can become a large error in the picture. With few directions you also see streaks, since whole wedges of $$\hat f$$ are missing.
 
 ## What you see
 
 The bright layers are the densest material, which in a tooth is enamel. The softer grey between them is dentine. The thin dark lines are cracks, and the large dark hollow is air. The faint circles are not in the tooth. Each one comes from a single faulty pixel of the detector, which stays in the same place while the tooth turns.
+
+{% include fig.liquid name="to-parts" alt="The parts of the tooth and how dense they are" caption="The same slice with its parts, and how often each density occurs in it." %}
 
 ## Sources
 

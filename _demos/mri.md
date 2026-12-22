@@ -82,11 +82,15 @@ $$
 
 Here $$u$$ is the picture and $$s_c$$ says how well receiver $$c$$ hears each place. This scanner has eight receivers. It takes the values $$k$$ one after another, and that is why you lie there for so long. In this scan it measured 12.4% of the grid, densely in the middle and at scattered points outside.
 
+{% include fig.liquid name="mr-space" alt="The measured frequencies and the view of each receiver" caption="<span class='w'>Left</span><span class='n'>Above</span>, the values that this scan measured, brighter where they are larger. Grey was never measured. <span class='w'>Right</span><span class='n'>Below</span>, a rough picture from each of the eight receivers. Each one hears its own side of the head best." %}
+
 ## Three ways to fill the gaps
 
 The data no longer fix the picture. Infinitely many pictures agree with them, so you have to say which one you want.
 
 **Zeros.** Pretend the missing values are zero. That multiplies the Fourier transform by a mask, so the picture is convolved with the transform of the mask. The result is a blur.
+
+{% include fig.liquid name="mr-point" alt="What becomes of a single bright point" caption="What filling with zeros does to one bright point. It gets wider, which is the blur, and it throws a faint haze over the whole picture. A head is a sum of such points." %}
 
 **Least squares.** Use what is known about the receivers, and among the pictures that fit take one with a small $$L^2$$ norm:
 
@@ -104,11 +108,15 @@ $$
 
 The unit ball of $$L^2$$ is round. The unit ball of $$L^1$$ has corners, and the corners lie on the axes, where most coefficients are zero. The pictures that fit the data form a flat set. Blow the ball up until it touches that set, and it tends to touch at a corner. So the $$L^1$$ answer uses few wavelets. Pictures of heads need few wavelets, because most of a head is smooth and the edges are thin. The errors that come from the gaps look like noise and need many. In 2006 Candès, Romberg and Tao [proved](https://arxiv.org/abs/math/0409186) that for sparse signals this can recover the exact answer from far fewer frequencies than the usual sampling rule asks for.
 
+{% include fig.liquid name="mr-corner" alt="Two unit balls touching a line, and how few wavelets a head needs" caption="<span class='w'>Left</span><span class='n'>Above</span>, all points on the line fit the data. The round ball touches it at a point with two coordinates, the one with corners at a point with one. <span class='w'>Right</span><span class='n'>Below</span>, this head keeps 99% of its energy in 4% of the wavelets. In pixels it takes 46%." %}
+
 ## Does it really work
 
 Nobody knows the true picture here, because the scanner never measured the rest. So before doing anything I set aside a tenth of the measured points outside the middle and asked each method to predict them. The error on the page is the size of the miss, as a share of the size of those values.
 
 With all the data that remain, the two norms are close, 31% against 26%. With 3.9% of the grid it is 57% against 37%, and you can see it. I also chose $$\lambda$$ by that score, which favours the sparse method a little.
+
+{% include fig.liquid name="mr-miss" alt="The miss on values that were set aside" caption="The error on the values that no method was shown. The fewer data there are, the more the choice of the norm matters." %}
 
 Look closely at the sparse picture at 3.9%, though. It is clean, and some of the folds are gone. A smooth picture is not the same as a correct one, and in a hospital that matters.
 

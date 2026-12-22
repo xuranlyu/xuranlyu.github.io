@@ -1,0 +1,13 @@
+<figure class="fig">
+  <div class="fig-w" role="img" aria-label="{{ include.alt | escape }}">
+    {% capture f %}figs/{{ include.name }}-w.svg{% endcapture -%}
+    {%- include {{ f }} %}
+  </div>
+  <div class="fig-n" role="img" aria-label="{{ include.alt | escape }}">
+    {% capture f %}figs/{{ include.name }}-n.svg{% endcapture -%}
+    {%- include {{ f }} %}
+  </div>
+  {% if include.caption %}
+    <figcaption>{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>

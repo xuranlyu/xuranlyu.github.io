@@ -20,6 +20,8 @@
   --accent: #28578f;
   --line: #d4dbe0;
   --wash: #edf3fa;
+  --clay: #ac5734;
+  --gold: #8a6a1c;
   --serif: Newsreader, Georgia, serif;
   --sans: Inter, system-ui, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
@@ -35,6 +37,8 @@
   --accent: #9fc3d3;
   --line: #3a3835;
   --wash: #2f2d2a;
+  --clay: #eda888;
+  --gold: #dcc078;
   color-scheme: dark;
 }
 * {
@@ -421,6 +425,29 @@ figcaption,
 figcaption {
   margin-top: 1rem;
 }
+.fig {
+  margin: 1.9rem 0 2.3rem;
+}
+.fig svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.fig svg * {
+  stroke-linecap: butt;
+  stroke-linejoin: round;
+}
+.fig text {
+  font-family: var(--sans);
+}
+.fig .fig-n,
+.fig .n {
+  display: none;
+}
+.fig figcaption {
+  margin-top: 0.8rem;
+}
 .text-link,
 .back {
   display: inline-block;
@@ -511,6 +538,20 @@ dd + dt {
   .feature,
   .aside-row {
     column-gap: 5%;
+  }
+}
+@media (max-width: 640px) {
+  .fig .fig-w,
+  .fig .w {
+    display: none;
+  }
+  .fig .n {
+    display: inline;
+  }
+  .fig .fig-n {
+    display: block;
+    max-width: 24rem;
+    margin: auto;
   }
 }
 @media (max-width: 740px) {

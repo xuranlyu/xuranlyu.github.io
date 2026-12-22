@@ -45,6 +45,8 @@ For an interval $$A$$, the indicator $$\mathbf{1}_A$$ takes the value 1 inside t
 
 **Vertical escape.** Set $$v_n=n\mathbf{1}_{[1/n,2/n]}$$. At the origin the value is always zero. For $$x>0$$, the spike lies to the left of $$x$$ as soon as $$n>2/x$$. Its width is $$1/n$$ and its height is $$n$$.
 
+{% include fig.liquid name="es-three" alt="The three families for n equal to 1, 2, 4 and 8" caption="The three families for n = 1, 2, 4 and 8. Every rectangle has area 1." %}
+
 All three sequences satisfy
 
 $$
@@ -59,6 +61,8 @@ Switch on the envelope. At each point it shows the largest height among the firs
 
 For horizontal escape the envelope has area $$n$$. For escape in width it has area $$1+1/2+\cdots+1/n$$. For vertical escape, restrict to the spikes with indices $$1,2,4,8,\ldots$$. Their intervals meet only at endpoints, so each adds another unit of area. All three envelope integrals grow without bound.
 
+{% include fig.liquid name="es-cover" alt="The envelope of the first eight steps in each family" caption="The envelopes after eight steps, for the third family only n = 1, 2, 4 and 8. A dominating function would have to cover all of them and still have finite area." %}
+
 **Fatou’s lemma** still applies. The integral of the pointwise limit is zero, strictly below the lower limit of the integrals, which is one.
 
 ## Two different failures
@@ -66,5 +70,7 @@ For horizontal escape the envelope has area $$n$$. For escape in width it has ar
 The first two families are bounded by one, but their mass leaves every fixed set of finite measure. They fail the tightness condition for integrals. The third family stays in $$[0,2]$$, yet it places a unit of mass on sets of arbitrarily small length. That violates uniform integrability.
 
 This distinction is useful in a proof. Check both where the mass is going and whether it can concentrate on small sets.
+
+{% include fig.liquid name="es-fail" alt="Where the mass of each family is as n grows" caption="Where the unit of mass is. The first two families push it past any fixed distance. The third one keeps it close and pushes it above any fixed height." %}
 
 </div>

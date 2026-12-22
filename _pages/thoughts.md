@@ -15,6 +15,12 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Philosophy of mathematics</p>
+      <h3><a href="{{ '/thoughts/found-not-made/' | relative_url }}">Found, not made</a></h3>
+      <p>I am a platonist about mathematics. Here is what I mean, in five pictures.</p>
+      <a class="text-link" href="{{ '/thoughts/found-not-made/' | relative_url }}">Look at the pictures <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Time series · Interactive</p>
       <h3><a href="{{ '/thoughts/df-adf-johansen/' | relative_url }}">DF, ADF and Johansen through two L² spaces</a></h3>
       <p>Which shocks survive a hedge? Which directions survive a regression? An interactive look at unit roots and cointegration through variance, orthogonal projection and principal angles.</p>
