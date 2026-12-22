@@ -12,11 +12,13 @@ description: An essay on a salt-access explanation for why chili conquered inlan
   .essay blockquote { margin: 1.4rem 0; padding-left: 1.1rem; border-left: 3px solid var(--line); color: var(--muted); }
   .essay figure { margin: 1.8rem 0; }
   .essay figure img { border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  .page-head p.credit { font-size: 1.05rem; color: var(--muted); }
 </style>
 
 <header class="page-head">
   <p class="eyebrow">Thoughts · December 2026</p>
   <h1>Why does inland China eat chili?</h1>
+  <p class="credit">This research topic was inspired by Professor Luis Locay at the University of Miami.</p>
   <p>A plant from the Americas landed on China’s coast and became the signature of its interior. Part of the reason may be salt, and the hardest part of testing that turns out to be finding out who actually got the salt.</p>
 </header>
 
