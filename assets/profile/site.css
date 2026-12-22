@@ -276,7 +276,7 @@ nav a:hover {
   padding-block: var(--section);
 }
 .work {
-  padding-bottom: calc(var(--section) * 1.2);
+  padding-bottom: clamp(2.6rem, 5vw, 4.1rem);
 }
 .work h2,
 .work + .aside-row h2 {
@@ -291,7 +291,7 @@ nav a:hover {
   margin-top: 1rem;
 }
 .work + .aside-row {
-  padding-bottom: calc(var(--section) * 1.2);
+  padding-bottom: clamp(2.6rem, 5vw, 4.1rem);
 }
 .gallery {
   display: grid;

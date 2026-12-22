@@ -266,7 +266,10 @@
     const { mouse } = state;
     items.forEach((item) => {
       const near = mouse ? Math.exp(-(((mouse.y - item.y) / 38) ** 2)) : 0;
-      item.link.style.setProperty("--near", near.toFixed(3));
+      // The site's minifier breaks calc() with variables, so the arithmetic is done here.
+      item.link.style.setProperty("--tint", (100 * near).toFixed(1) + "%");
+      item.link.style.setProperty("--dim", (0.82 + 0.18 * near).toFixed(3));
+      item.link.style.setProperty("--pop", Math.min(1, Math.max(0, 20 * near - 14.4)).toFixed(3));
       item.link.style.transform = `translate(${(at(item.y) * 0.7 + near * 3).toFixed(2)}px, -50%)`;
     });
   }

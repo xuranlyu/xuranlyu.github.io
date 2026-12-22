@@ -6,7 +6,7 @@
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/profile/mark.svg' | relative_url }}">
     <link rel="preload" href="{{ '/assets/profile/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="{{ '/assets/profile/fonts/inter.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ '/assets/profile/site.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/profile/site.css' | relative_url | bust_file_cache }}">
     {% if page.demo %}
       <link rel="stylesheet" href="{{ '/assets/profile/demos/lab.css' | relative_url | bust_file_cache }}">
     {% endif %}

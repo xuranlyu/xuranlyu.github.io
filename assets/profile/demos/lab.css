@@ -504,7 +504,9 @@
   width: 100%;
 }
 .string-toc a {
-  --near: 0;
+  --tint: 0%;
+  --dim: 0.82;
+  --pop: 0;
   position: absolute;
   left: 22px;
   max-width: 232px;
@@ -513,8 +515,8 @@
   font-size: 0.8rem;
   line-height: 1.25;
   text-wrap: balance;
-  color: color-mix(in srgb, var(--ink) calc(var(--near) * 100%), var(--muted));
-  opacity: calc(0.82 + 0.18 * var(--near));
+  color: color-mix(in srgb, var(--ink) var(--tint), var(--muted));
+  opacity: var(--dim);
   text-decoration: none;
   transform: translateY(-50%);
 }
@@ -603,7 +605,7 @@
   .string-toc:hover a,
   .string-toc:focus-within a {
     pointer-events: auto;
-    opacity: calc(var(--near) * 20 - 14.4);
+    opacity: var(--pop);
   }
   .string-toc a::before {
     content: "";

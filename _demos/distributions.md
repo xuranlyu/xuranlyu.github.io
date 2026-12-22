@@ -226,9 +226,9 @@ At $$\xi=-1$$ it is flat and stops at 1. At $$\xi=0$$ it is $$e^{-x}$$. Above ze
 
 For the fires the tail index is $$\alpha\approx1.37$$. A Pareto variable has a mean only if $$\alpha>1$$ and a variance only if $$\alpha>2$$. So the average fire exists, but the average is ruled by a few giants. Of 2,167 fires, the 22 largest cost 18% of all the money.
 
-The Cauchy curve is worse. The average of $$n$$ independent Cauchy variables has the same distribution as a single one, because its characteristic function is $$e^{-|t|}$$ and
+The Cauchy curve is worse. The average of $$n$$ independent Cauchy variables has the same distribution as a single one, because its characteristic function is $$e^{-\lvert t\rvert}$$ and
 
-$$\Bigl(e^{-|t/n|}\Bigr)^n=e^{-|t|}.$$
+$$\Bigl(e^{-\lvert t/n\rvert}\Bigr)^n=e^{-\lvert t\rvert}.$$
 
 Measuring a thousand times is then no better than measuring once. The law of large numbers does not fail here by accident. It needs a mean, and there is none.
 
