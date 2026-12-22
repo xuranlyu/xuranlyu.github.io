@@ -15,6 +15,24 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Political philosophy</p>
+      <h3><a href="{{ '/thoughts/what-a-ranking-forgets/' | relative_url }}">What a ranking forgets</a></h3>
+      <p>One election, 8,980 ballots, three fair rules and three winners. Arrow proved that this cannot be avoided. I say which of his conditions I would give up.</p>
+      <a class="text-link" href="{{ '/thoughts/what-a-ranking-forgets/' | relative_url }}">Read the piece <span>→</span></a>
+    </article>
+    <article>
+      <p class="meta">December 2026 · Metaphysics</p>
+      <h3><a href="{{ '/thoughts/one-object/' | relative_url }}">The path is already there</a></h3>
+      <p>Is a Brownian path a point that moves, or one finished object?</p>
+      <a class="text-link" href="{{ '/thoughts/one-object/' | relative_url }}">Read the piece <span>→</span></a>
+    </article>
+    <article>
+      <p class="meta">December 2026 · Setbacks</p>
+      <h3><a href="{{ '/thoughts/low-expectations/' | relative_url }}">Low expectations</a></h3>
+      <p>Frege, a letter from Russell, and 99 years of the stock market.</p>
+      <a class="text-link" href="{{ '/thoughts/low-expectations/' | relative_url }}">Read the piece <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Fourier analysis · Interactive</p>
       <h3><a href="{{ '/thoughts/fourier-trading/' | relative_url }}">Waves that are not there</a></h3>
       <p>A trading rule that turns one dollar into 515 billion, and why it is worth nothing. What Fourier analysis can and cannot do for a trader.</p>
