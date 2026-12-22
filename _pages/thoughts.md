@@ -23,8 +23,8 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
     <article>
       <p class="meta">December 2026 · Philosophy of mathematics · Interactive</p>
       <h3><a href="{{ '/thoughts/convergence/' | relative_url }}">It converges, but at no point</a></h3>
-      <p>Six meanings of one word, five small functions that tell them apart, and what is beautiful about it.</p>
-      <a class="text-link" href="{{ '/thoughts/convergence/' | relative_url }}">Read and try the functions <span>→</span></a>
+      <p>Modes of convergence, from almost surely to weakly and in distribution. The two laws of large numbers, the law of small numbers, four small labs, and what is beautiful about it.</p>
+      <a class="text-link" href="{{ '/thoughts/convergence/' | relative_url }}">Read and try the labs <span>→</span></a>
     </article>
     <article>
       <p class="meta">December 2026 · Philosophy of mathematics</p>
