@@ -82,13 +82,19 @@ It says that there is a $$T$$. The copies and the small entries are in the proof
 
 It is also not a sentence like the continuum hypothesis, which can be made true or false by Cohen’s method of adding new sets. An operator and a closed subspace can each be written as one real number. Then the sentence has the form “there is a real number such that for all real numbers …”, and what comes after that is only about whole numbers. By a theorem of Joseph Shoenfield, Cohen’s method cannot change whether a sentence of this form is true.
 
-## What this does not show
+## The sentence and the operator
 
-All three replies are about the sentence. They show that its truth is not up to us. They do not show that $$T$$ itself exists somewhere. There is [a remark](https://plato.stanford.edu/entries/platonism-mathematics/notes.html) that Michael Dummett credits to Georg Kreisel, and it says that only the first of these matters. If that is right, I can stop here.
+All three replies are about the sentence. They show that its truth is not up to us. They do not yet show that $$T$$ itself exists. There is [a remark](https://plato.stanford.edu/entries/platonism-mathematics/notes.html) that Michael Dummett credits to Georg Kreisel, and it says that only the first of these matters. Then I could stop here.
 
-Karl Popper stands in between. For him people made the numbers, but once they were made they had properties that nobody had put into them, such as which of them are prime. Then “made” and “found” are not opposites, and the objection above loses its force. I like this answer, but I believe more than that. I think that the numbers were there before anybody counted.
+I do not want to stop here. I want both. The sentence begins with “there is a bounded operator”. If it was true in October, and if it means what it says, then in October there was such an operator. Nobody had built it and nobody had thought of it, and it was there.
 
-My reasons are in [Found, not made]({{ '/thoughts/found-not-made/' | relative_url }}), and so is the question that I cannot answer. If $$T$$ is not in space and time, how could anybody find out about it, a person or a machine?
+This is not a proof. You can keep the truth and give up the operator, but then you have to say that the sentence does not mean what it says, and you have to tell me what it means instead. I would rather take it at its word.
+
+{% include fig.liquid name="tp-both" alt="A table with four views and two questions, whether the sentence was true in October and whether the operator was there" caption="Four views and two questions about October." %}
+
+Karl Popper comes close to this. For him people made the numbers, but once they were made they had properties that nobody had put into them, such as which of them are prime. Then “made” and “found” are not opposites, and the objection above loses its force. I like this answer, but I believe more than that. I think that the numbers were there before anybody counted, and $$T$$ was there before anybody built it.
+
+My other reasons are in [Found, not made]({{ '/thoughts/found-not-made/' | relative_url }}), and so is the question that I cannot answer. If $$T$$ is not in space and time, how could anybody find out about it, a person or a machine?
 
 Written with AI assistance (Claude), December 2026.
 
