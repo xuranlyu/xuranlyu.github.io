@@ -72,7 +72,7 @@ $$
 
 ## Why L¹ helps
 
-The unit ball of $$L^2$$ is round. The unit ball of $$L^1$$ has corners, and the corners lie on the axes, where most coefficients are zero. A flat constraint grows until it touches the ball, and it tends to touch a corner first. So the $$L^1$$ answer uses few wavelets. Pictures of heads need few wavelets, because most of a head is smooth and the edges are thin. The errors that come from the gaps look like noise and need many. In 2006 Candès, Romberg and Tao [proved](https://arxiv.org/abs/math/0409186) that for sparse signals this can recover the exact answer from far fewer frequencies than the usual sampling rule asks for.
+The unit ball of $$L^2$$ is round. The unit ball of $$L^1$$ has corners, and the corners lie on the axes, where most coefficients are zero. The pictures that fit the data form a flat set. Blow the ball up until it touches that set, and it tends to touch at a corner. So the $$L^1$$ answer uses few wavelets. Pictures of heads need few wavelets, because most of a head is smooth and the edges are thin. The errors that come from the gaps look like noise and need many. In 2006 Candès, Romberg and Tao [proved](https://arxiv.org/abs/math/0409186) that for sparse signals this can recover the exact answer from far fewer frequencies than the usual sampling rule asks for.
 
 ## Does it really work
 
@@ -84,6 +84,6 @@ Look closely at the sparse picture at 3.9%, though. It is clean, and some of the
 
 ## Sources
 
-The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. I wrote the reconstruction myself, with Daubechies wavelets and 150 steps of an accelerated gradient method. The analysis and the page were made with Claude.
+The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. The reconstruction was written from scratch for this page, with Daubechies wavelets and 150 steps of an accelerated gradient method. The analysis and the page were made with Claude.
 
 </div>
