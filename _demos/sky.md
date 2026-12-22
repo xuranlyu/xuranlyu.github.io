@@ -1,15 +1,45 @@
 ---
 layout: academic
 title: The oldest light, one harmonic at a time
-description: A real map of the light left over from the Big Bang, rebuilt from spherical harmonics. Add them one degree at a time and watch the sky appear.
-lead: This is the whole sky seen from outside, in microwaves. The light is 13.8 billion years old. Drag the globe, then add detail with the slider.
+description: The hiss that would not go away, and what was in it. A real map of the oldest light in the universe, built up from spherical harmonics.
+lead: It began as a hiss in an antenna, and two men blamed the pigeons.
 topic: Spherical harmonics · Real NASA data
 demo: sky
 order: 0.5
 figure: sky
 color: clay
 math: true
+story: true
 ---
+
+<section class="story" data-for="sky-demo" aria-label="The story">
+  <ol>
+    <li data-do="click [data-view='waves'];set L 1">
+      <h2>New Jersey, 1964</h2>
+      <p>Arno Penzias and Robert Wilson have an antenna shaped like a horn, with a mouth twenty feet wide, built for talking to satellites. They want to do astronomy with it, but it hisses. They point it at New York, and it is not the city. They point it at empty sky, and the hiss is the same in every direction. To them the sky looked like this globe, blank.</p>
+    </li>
+    <li data-do="click [data-view='waves'];set L 1">
+      <h2>The pigeons</h2>
+      <p>Pigeons had been nesting inside the horn. The two men trapped the birds and spent hours cleaning out the droppings. The hiss was still there.</p>
+    </li>
+    <li data-do="click [data-view='waves'];set L 1">
+      <h2>“We’ve been scooped”</h2>
+      <p>Not far away in Princeton, Robert Dicke had worked out that a hot young universe should have left a faint glow behind, and that it should still be there. Then Penzias and Wilson got in touch. Dicke went to see the antenna and told his colleagues, “We’ve been scooped.” The hiss was the oldest light there is, and it won Penzias and Wilson a Nobel Prize.</p>
+    </li>
+    <li data-do="click [data-view='waves'];slide L 1 12">
+      <h2>The sky is too smooth</h2>
+      <p>Now there was a new worry. If the young universe was the same everywhere, galaxies could never have formed. Somewhere it had to be a little denser. People looked for 27 years. In April 1992 the COBE satellite found the first blurred spots, differences of one part in 100,000.</p>
+    </li>
+    <li data-do="click [data-view='raw']">
+      <h2>A better camera</h2>
+      <p>NASA sent a sharper satellite, WMAP, and this is what it saw. Turn the globe. The bright band is our own galaxy, standing in front of everything else.</p>
+    </li>
+    <li data-do="click [data-view='waves'];slide L 1 48">
+      <h2>Behind the Milky Way</h2>
+      <p>Cover the band, fill the gap as calmly as mathematics allows, and add the waves one after another. These spots are the young universe. Where it was slightly denser, gravity had something to hold on to, and that is where galaxies came from. All of this was in the hiss.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="sky-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -73,6 +103,6 @@ The bars show $$\ell(\ell+1)C_\ell/2\pi$$, in millionths of a degree squared, wh
 
 ## Sources
 
-The maps are the seven-year maps of the [WMAP mission](https://lambda.gsfc.nasa.gov/product/wmap/dr4/), at reduced resolution, from the test data of the open software [healpy](https://github.com/healpy/healpy). The analysis and the page were made with Claude.
+The maps are the seven-year maps of the [WMAP mission](https://lambda.gsfc.nasa.gov/product/wmap/dr4/), at reduced resolution, from the test data of the open software [healpy](https://github.com/healpy/healpy). The story follows the [American Physical Society](https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background) on 1964 and the [Berkeley Lab](https://www2.lbl.gov/Science-Articles/Archive/smoot-and-wrinkles-in-time.html) on 1992. The analysis and the page were made with Claude.
 
 </div>

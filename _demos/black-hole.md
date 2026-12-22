@@ -1,14 +1,15 @@
 ---
 layout: academic
 title: A picture of a black hole, from the raw data
-description: Rebuild the image of the black hole in M87 from the public measurements of the Event Horizon Telescope, with an algorithm written from scratch.
-lead: The black hole in the galaxy M87 looks as small as an orange on the Moon. These pictures were computed for this page from the public telescope data.
+description: How do you take a picture without fooling yourself? Rebuild the black hole in M87 from the public telescope data, with a program written from scratch.
+lead: Everybody knew what a black hole should look like. That was the problem.
 topic: Fourier analysis · Real telescope data
 demo: black-hole
 order: 0.1
 figure: hole
 color: clay
 math: true
+story: true
 ---
 
 <style>
@@ -20,16 +21,30 @@ math: true
   .hole-title { margin: 0 0 0.5rem; font-size: 0.94rem; }
 </style>
 
-<div class="demo-widget pair">
-  <figure>
-    <img src="{{ '/assets/profile/figures/m87-early.jpg' | relative_url }}" width="720" height="720" alt="A bright ring around a dark centre, brighter in the south" />
-    <figcaption class="demo-caption">5 and 6 April 2017</figcaption>
-  </figure>
-  <figure>
-    <img src="{{ '/assets/profile/figures/m87-late.jpg' | relative_url }}" width="720" height="720" alt="The same ring four days later, with a different pattern of brightness" />
-    <figcaption class="demo-caption">10 and 11 April 2017</figcaption>
-  </figure>
-</div>
+<section class="story" data-for="hole-demo" aria-label="The story">
+  <ol>
+    <li data-do="off [data-site='Hawaii'];off [data-site='Mexico'];off [data-site='Arizona'];on [data-site='Chile'];on [data-site='Spain'];set time 100">
+      <h2>A telescope as wide as the Earth</h2>
+      <p>The black hole in M87 is 55 million light years away and looks as small as an orange on the Moon. To see it with radio waves you would need a dish as wide as the Earth. Nobody can build that. But two dishes far apart, say in Chile and in Spain, catch one small piece of what the giant dish would see.</p>
+    </li>
+    <li data-do="on [data-site];slide time 0 100">
+      <h2>April 2017</h2>
+      <p>So on a few nights in April 2017, radio telescopes on several continents turned to M87 together. The Earth carried them round, and each pair drew an arc. Everything went onto hard drives. Even so, most of the giant dish is missing.</p>
+    </li>
+    <li data-do="on [data-site];set time 100">
+      <h2>The fear</h2>
+      <p>With so many gaps, very many pictures fit the data. Everybody knew what they hoped to see, and that was the danger. So in 2018 the imaging group split into four teams. For seven weeks each team worked on its own and was not allowed to tell the others anything.</p>
+    </li>
+    <li data-do="on [data-site];set time 100">
+      <h2>25 June 2018</h2>
+      <p>The teams meet in Cambridge, Massachusetts, and put the four pictures side by side. They are not the same. But all four show a ring with a dark centre. “It was a remarkable moment,” said Kazunori Akiyama, who helped to lead the work.</p>
+    </li>
+    <li data-do="on [data-site];set time 100">
+      <h2>This page</h2>
+      <p>The data are public now. For this page they went through a new program that starts from a plain blob with no hole in it. The two pictures under the figure are what came out. Below them is the question that the four teams were afraid of. Would the program find a ring even if there were none?</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="hole-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -57,6 +72,17 @@ math: true
     <div><span class="k">measurements in use</span><span class="v" data-role="count">–</span></div>
     <div><span class="k">finest detail they can show</span><span class="v" data-role="detail">–</span></div>
   </div>
+</div>
+
+<div class="demo-widget pair">
+  <figure>
+    <img src="{{ '/assets/profile/figures/m87-early.jpg' | relative_url }}" width="720" height="720" alt="A bright ring around a dark centre, brighter in the south" />
+    <figcaption class="demo-caption">5 and 6 April 2017</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/profile/figures/m87-late.jpg' | relative_url }}" width="720" height="720" alt="The same ring four days later, with a different pattern of brightness" />
+    <figcaption class="demo-caption">10 and 11 April 2017</figcaption>
+  </figure>
 </div>
 
 <div class="explanation" markdown="1">
@@ -132,6 +158,6 @@ Do not trust the faint arc above the ring in both pictures. The array has large 
 
 ## Sources
 
-The data are the [first M87 release of the Event Horizon Telescope](https://github.com/eventhorizontelescope/2019-D01-01), which is in the public domain. The choice of terms to minimise follows the ideas in the collaboration’s [paper on imaging](https://arxiv.org/abs/1906.11241). The program is new and was written for this page with Claude. The measurements in the interactive figure have had their station errors removed with the help of the finished picture, so that figure explains the picture and is not independent evidence for it.
+The data are the [first M87 release of the Event Horizon Telescope](https://github.com/eventhorizontelescope/2019-D01-01), which is in the public domain. The choice of terms to minimise follows the ideas in the collaboration’s [paper on imaging](https://arxiv.org/abs/1906.11241). The story follows [_Physics Today_](https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole). The program is new and was written for this page with Claude. The measurements in the interactive figure have had their station errors removed with the help of the finished picture, so that figure explains the picture and is not independent evidence for it.
 
 </div>

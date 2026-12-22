@@ -1,15 +1,45 @@
 ---
 layout: academic
 title: A brain scan with 96% of the data missing
-description: Real MRI data from a scanner that measured only an eighth of what it should have. Throw away more, and see which mathematics still finds the brain.
-lead: An MRI scanner is slow because it measures the Fourier transform of your head one point at a time. So measure less, and let mathematics fill the gaps. The choice of norm decides whether that works.
+description: How do you scan someone who cannot lie still? Real MRI data, most of it thrown away, and the norm that brings the picture back.
+lead: A child in a scanner cannot hold its breath for minutes. This is how a change of norm helped.
 topic: L¹ and L² · Real scanner data
 demo: mri
 order: 0.6
 figure: mri
 color: green
 math: true
+story: true
 ---
+
+<section class="story" data-for="mri-demo" aria-label="The story">
+  <ol>
+    <li data-do="click [data-method='zero'];click [data-keep='90']">
+      <h2>Hold your breath</h2>
+      <p>An MRI scan takes minutes, and you must not move. A sick child cannot lie still for that long or hold its breath. Doctors had a way out, and it was not a nice one. They could deepen the anaesthesia until the child stopped breathing for a couple of minutes.</p>
+    </li>
+    <li data-do="click [data-method='zero'];click [data-keep='25']">
+      <h2>Measure less</h2>
+      <p>The scanner cannot simply go faster. It could only take fewer measurements. A group at the University of Wisconsin tried that, and the usual programs gave them pictures like this one. So they asked a mathematician at Caltech, Emmanuel Candès.</p>
+    </li>
+    <li data-do="click [data-method='l2'];click [data-keep='25']">
+      <h2>The sensible repair</h2>
+      <p>The obvious thing is to use everything you know about the machine and pick the smallest picture that fits, in the sense of least squares. It is better. The fine grain that covers it is the missing data.</p>
+    </li>
+    <li data-do="click [data-method='l1'];click [data-keep='25']">
+      <h2>“The truth”</h2>
+      <p>Candès punished the grain itself. He changed the norm, and hoped for a slightly cleaner image. On his test picture he got the original back, exactly. “What I was not expecting was that it would give me the truth,” he said later. A real head is harder than a test picture, so ours is not exact. Compare it with the last one, though. The data are the same.</p>
+    </li>
+    <li data-do="click [data-method='l1'];click [data-keep='50']">
+      <h2>Why should that work?</h2>
+      <p>It looked too good. The textbooks said that you need far more measurements than that. Candès took the question to Terence Tao, and together with Justin Romberg they proved it. If a picture is simple in the right language, a few random frequencies are enough.</p>
+    </li>
+    <li data-do="click [data-method='l1'];click [data-keep='90']">
+      <h2>Back to the hospital</h2>
+      <p>In 2017 two scanners built on this idea were approved in the United States. A theorem about the corners of a ball now shortens the time that people spend lying in the tube.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="mri-demo" data-base="{{ '/assets/profile/data/' | relative_url }}" data-errors='{"90":{"share":11.3,"zero":68,"l2":31,"l1":26},"50":{"share":6.7,"zero":79,"l2":42,"l1":30},"25":{"share":3.9,"zero":86,"l2":57,"l1":37}}'>
   <div class="demo-controls">
@@ -84,6 +114,6 @@ Look closely at the sparse picture at 3.9%, though. It is clean, and some of the
 
 ## Sources
 
-The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. The reconstruction was written from scratch for this page, with Daubechies wavelets and 150 steps of an accelerated gradient method. The analysis and the page were made with Claude.
+The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. The reconstruction was written from scratch for this page, with Daubechies wavelets and 150 steps of an accelerated gradient method. The story follows [Candès’s own account](https://typeset.io/pdf/a-short-tour-of-compressive-sensing-k199ojv6q7.pdf), an article in the [_Communications of the ACM_](https://cacm.acm.org/?p=21561) and [David Donoho’s briefing](https://legacy.slmath.org/system/cms/files/575/files/original/Donoho-Briefing-June2017.pdf) to Congress. The analysis and the page were made with Claude.
 
 </div>

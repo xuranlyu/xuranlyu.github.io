@@ -1,15 +1,41 @@
 ---
 layout: academic
 title: See inside a tooth without cutting it
-description: Real X-ray shadows of a tooth from 181 directions. The page turns them into a picture of the inside, with a theorem from 1917 and one use of Fubini.
-lead: An X-ray is only a shadow. Add up enough shadows in the right way and you get the inside. Slide the number of directions, and switch the filter off to see what goes wrong.
+description: The mathematics behind CT scans lay unread for half a century. Follow the people who found it again, and use it on real X-rays of a tooth.
+lead: The idea behind this picture was found three times, each time by someone who did not know about the others.
 topic: Fubini and Fourier · Real X-ray data
 demo: tooth
 order: 0.7
 figure: tooth
 color: clay
 math: true
+story: true
 ---
+
+<section class="story" data-for="tooth-demo" aria-label="The story">
+  <ol>
+    <li data-do="click [data-filter='on'];set count 2">
+      <h2>Cape Town, 1956</h2>
+      <p>The hospital physicist has resigned, and the law says that a physicist must be there. Allan Cormack is the only nuclear physicist in town, so he fills in for a day and a half each week. He sees doctors plan radiation as if the body were the same all the way through. It is not. So he asks a question. Could you find out what is inside from measurements taken outside?</p>
+    </li>
+    <li data-do="click [data-filter='on'];slide count 2 12">
+      <h2>Two days in the summer of 1963</h2>
+      <p>He has moved to America and still has the question. He builds a fake head, with a ring of aluminium for the skull and two small discs for tumours. A student who wants to learn programming helps him to measure it. The measuring takes two days, and it works. With only a few directions, the tooth below is about as far as you get.</p>
+    </li>
+    <li data-do="click [data-filter='off'];set count 181">
+      <h2>Nobody writes back</h2>
+      <p>He publishes in 1963 and again in 1964. There is almost no response. The most interesting letter comes from a Swiss centre for avalanche research that wants to measure snow. Without the right formula, every shadow in the world gives you only the fog below. He had the formula, and nobody had noticed.</p>
+    </li>
+    <li data-do="click [data-filter='on'];set count 45">
+      <h2>London, 1 October 1971</h2>
+      <p>Godfrey Hounsfield, an engineer at EMI, the company that sold the Beatles’ records, has never heard of Cormack. He has carried cow brains across London on the Underground to test a machine of his own. Now a woman with a suspected brain tumour lies in it. The picture shows the tumour, and a surgeon takes it out.</p>
+    </li>
+    <li data-do="click [data-filter='on'];slide count 45 181">
+      <h2>The paper from 1917</h2>
+      <p>Only then does Cormack learn that the problem had been solved before he was born. Johann Radon had published the formula in 1917, as pure mathematics, with no machine in mind. It had waited for more than fifty years. In 1979 Cormack and Hounsfield, a physicist and an engineer, shared the Nobel Prize in Medicine.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="tooth-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -73,6 +99,6 @@ The bright layers are the densest material, which in a tooth is enamel. The soft
 
 ## Sources
 
-Johann Radon proved the inversion formula in 1917, long before anyone could use it. The scan is a test file of the open software [TomoPy](https://github.com/tomopy/tomopy) from Argonne National Laboratory. It holds one thin slice, so there is no whole tooth to turn around. The reconstruction and the page were made with Claude.
+The scan is a test file of the open software [TomoPy](https://github.com/tomopy/tomopy) from Argonne National Laboratory. It holds one thin slice, so there is no whole tooth to turn around. The story follows [Cormack’s Nobel lecture](https://www.nobelprize.org/uploads/2018/06/cormack-lecture.pdf), the [Nobel Prize site](https://www.nobelprize.org/prizes/medicine/1979/perspectives/) and a [history of the first scan](https://pmc.ncbi.nlm.nih.gov/articles/PMC8555965). The reconstruction and the page were made with Claude.
 
 </div>

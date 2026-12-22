@@ -1,15 +1,45 @@
 ---
 layout: academic
 title: What the oil market was afraid of
-description: Take 332 real option prices from one day in 2012, differentiate twice, and read off the probabilities that traders were paying for.
-lead: On 1 October 2012 a barrel of oil for December delivery cost about $93. Option prices from that day contain a whole probability distribution for the price six weeks later. You only have to differentiate twice, and that is where the trouble starts.
+description: Real option prices from one day in 2012 show what oil traders were afraid of. Differentiate twice and read off the odds.
+lead: Somebody paid three cents a barrel in case oil lost a third of its price. Was that silly?
 topic: Distributions · Real option prices
 demo: oil
 order: 0.8
 figure: oil
 color: clay
 math: true
+story: true
 ---
+
+<section class="story" data-for="oil-demo" aria-label="The story">
+  <ol>
+    <li data-do="set a 12;set level 65">
+      <h2>Three cents of fear</h2>
+      <p>It is 1 October 2012, and oil costs $93 a barrel. For three cents a barrel you can buy the right to sell it at $65 in the middle of November. That is only worth something if oil loses almost a third of its price in six weeks. Who would buy that, and what do they think is going to happen?</p>
+    </li>
+    <li data-do="set a 12;set level 65">
+      <h2>What the textbook says</h2>
+      <p>The standard formula for these options is from 1976 and rests on a bell curve, the dashed line. It gives the fall a chance of 0.04%, one in 2,500. By that count, three cents is far too much to pay.</p>
+    </li>
+    <li data-do="slide a 0;set level 65">
+      <h2>Ask the prices</h2>
+      <p>Nobody has to guess, because the prices say it. In 1978 Breeden and Litzenberger noticed that the second derivative of the option price is the probability that the market is paying for. So differentiate twice. The result is a mess. The prices are rounded to a cent, and that is enough to ruin it.</p>
+    </li>
+    <li data-do="slide a 12;set level 65">
+      <h2>One in 170</h2>
+      <p>Do it more carefully, and a curve appears. It agrees with the textbook in the middle. On the far left it is fatter. The market gives the fall about 0.6%, fourteen times as much as the bell curve does. Three cents was not a mistake. It was the price of sleeping well.</p>
+    </li>
+    <li data-do="set a 12;set level 85">
+      <h2>Nothing happens</h2>
+      <p>In the middle of November oil stands at about $85. The three cents are gone. That is how insurance looks in most years.</p>
+    </li>
+    <li data-do="set a 12;slide level 50">
+      <h2>20 April 2020</h2>
+      <p>Less than eight years later there is a pandemic, and nobody has room left to store oil. The price falls below $65, then below $20, and then below zero. That day it settles at −$37.63. The bell curve on this page gives that a chance of exactly nothing, since it cannot go below zero. Two days later the exchange changed its formula to one that can.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="oil-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <canvas data-role="raw" height="170" role="img" aria-label="Second differences of the option prices against the strike"></canvas>
@@ -67,6 +97,6 @@ These are not forecasts. They are probabilities that make the prices right, and 
 
 ## Sources
 
-The prices are settlement prices of options on West Texas crude oil futures, from the data that come with the R package [RND](https://cran.r-project.org/package=RND). These options can be exercised early, and I treat them as if they could not. With interest near zero and six weeks to go the difference is small. The analysis and the page were made with Claude. Nothing here is advice about trading.
+The prices are settlement prices of options on West Texas crude oil futures, from the data that come with the R package [RND](https://cran.r-project.org/package=RND). These options can be exercised early, and I treat them as if they could not. With interest near zero and six weeks to go the difference is small. The price in November 2012 is from the [_Oil & Gas Journal_](https://www.ogj.com/general-interest/economics-markets/article/17273422/market-watch-crude-markets-torn-between-middle-east-conflict-weak-demand), the one of April 2020 from the [regulator’s report](https://cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download), and the change of formula from [Risk.net](https://www.risk.net/commodities/7546071/bachelier-a-strange-new-world-for-oil-options). The analysis and the page were made with Claude. Nothing here is advice about trading.
 
 </div>

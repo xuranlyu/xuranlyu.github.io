@@ -1,15 +1,41 @@
 ---
 layout: academic
 title: The vibrations of a human brain
-description: Solve the Laplace eigenvalue problem on the folded surface of the human cortex, turn it in 3D, and read its area off the spectrum.
-lead: This is the left half of the human cortex. The colours show one of its natural patterns of vibration. Drag to turn it, and move the slider to go up the spectrum.
+description: Can you hear the size of a brain? A riddle from 1910, tried out on the folded surface of the human cortex in 3D.
+lead: In 1910 a physicist asked what a drum tells you about its size. Here the drum is a human brain.
 topic: Spectral geometry · Brain
 demo: cortex
 order: 0.3
 figure: cortex
 color: green
 math: true
+story: true
 ---
+
+<section class="story" data-for="cortex-demo" aria-label="The story">
+  <ol>
+    <li data-do="off [data-role='wave-button'];click [data-yaw='-0.5'][data-pitch='0.04'];set mode 1">
+      <h2>Göttingen, October 1910</h2>
+      <p>The physicist Hendrik Lorentz is giving a lecture, and he poses a riddle. Strike a drum and it gives many notes. Count the notes below some pitch. Does the count depend only on the area of the drum, whatever its shape? David Hilbert, the most famous mathematician of his time, is in the room. He is said to have answered that this would not be proved in his lifetime.</p>
+    </li>
+    <li data-do="off [data-role='wave-button'];click [data-yaw='-0.5'][data-pitch='0.04'];slide mode 1 12">
+      <h2>The student</h2>
+      <p>Hermann Weyl, who had been Hilbert’s student, is in the room as well. Less than two years later he has the proof, and he built it with Hilbert’s own tools. Hilbert lived for thirty more years.</p>
+    </li>
+    <li data-do="off [data-role='wave-button'];click [data-yaw='-0.5'][data-pitch='0.04'];slide mode 12 20">
+      <h2>A strange drum</h2>
+      <p>Now take a surface that nobody would call a drum. This is half of the sheet that covers the human brain, crumpled up so that it fits inside a skull. A computer can work out how it would vibrate. The first patterns are broad, and then they get finer and finer.</p>
+    </li>
+    <li data-do="off [data-role='wave-button'];click [data-yaw='-0.5'][data-pitch='0.04'];set mode 26">
+      <h2>Count the notes</h2>
+      <p>Go up to pattern 200. Weyl’s law, using only the area, says that there should be 196. All those folds, and the notes hardly notice them. If you could hear this brain, you could tell how large the sheet is without ever unfolding it.</p>
+    </li>
+    <li data-do="click [data-yaw='-0.5'][data-pitch='0.49'];set mode 2;on [data-role='wave-button']">
+      <h2>Does the brain play them?</h2>
+      <p>In 2023 a paper in <em>Nature</em> argued that maps of brain activity are built from these patterns, so that the shape of the brain limits what it can do. Others wrote back that almost any smooth patterns would have done as well. That argument is still open.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="cortex-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -77,6 +103,6 @@ That is an open argument. A [2023 paper in _Nature_](https://www.nature.com/arti
 
 ## The surface
 
-The mesh is a population average, not one person’s brain. It is the fsLR-32k template from the [code and data of the _Nature_ paper](https://github.com/NSBLab/BrainEigenmodes). The solver, the viewer and the renders were made for this page with Claude.
+The mesh is a population average, not one person’s brain. It is the fsLR-32k template from the [code and data of the _Nature_ paper](https://github.com/NSBLab/BrainEigenmodes). The story of 1910 is told in [_112 years of listening to Riemannian manifolds_](https://arxiv.org/abs/2406.18369). The solver, the viewer and the renders were made for this page with Claude.
 
 </div>

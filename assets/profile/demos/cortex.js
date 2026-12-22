@@ -159,6 +159,7 @@
     state.waving = !state.waving;
     state.start = performance.now();
     $("wave-button").textContent = state.waving ? "Stop" : "Let it vibrate";
+    $("wave-button").setAttribute("aria-pressed", String(state.waving));
     loop();
   });
   if (calm) $("wave-button").title = "Starts an animation";

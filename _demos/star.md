@@ -1,15 +1,45 @@
 ---
 layout: academic
 title: Four planets in the wobble of a star
-description: Nineteen years of real telescope data on the star HD 164922. Take its velocity apart, one period at a time, and the planets come out.
-lead: Nobody has seen these planets. All we have is how fast the star moves toward us or away from us, in 401 measurements. Slide the period until the dots fall on a wave.
+description: Nineteen years of real telescope data on the star HD 164922. Follow the astronomers who found its planets one by one, and decide for yourself when to stop.
+lead: Four planets were hiding in the same list of numbers. It took fifteen years to see them all, and the last one still leaves a question.
 topic: Fourier analysis · Real telescope data
 demo: star
 order: 0.4
 figure: star
 color: blue
 math: true
+story: true
 ---
+
+<section class="story" data-for="star-demo" aria-label="The story">
+  <ol>
+    <li data-do="click [data-stage='0'];set period 5.7">
+      <h2>A star that will not hold still</h2>
+      <p>HD 164922 is a star much like the Sun, 72 light years away. For nineteen years astronomers pointed telescopes at it and wrote down one number each time, its speed toward us or away from us. That is all there is below. There is no picture, only 401 speeds that look like noise.</p>
+    </li>
+    <li data-do="click [data-stage='0']">
+      <h2>2006: the giant</h2>
+      <p>In July 2006 a planet was announced. Lay the nineteen years on top of each other, 1197 days at a time, and you can see why. The dots fall into a wave. Something at least 110 times as heavy as the Earth goes round this star once in a little over three years.</p>
+    </li>
+    <li data-do="click [data-stage='1']">
+      <h2>2016: ten more years</h2>
+      <p>Now take the giant away. What is left looks like noise again, and for ten years nobody announced anything more. Then a team put nearly two decades of old data together with a small telescope that could come back night after night. A second planet had been there all along, moving the star at the speed of a slow jog.</p>
+    </li>
+    <li data-do="click [data-stage='2']">
+      <h2>2020: smaller still</h2>
+      <p>Take that one away too. A team on the island of La Palma collected more than 300 new spectra of the same star and found a third planet. Its year lasts twelve and a half days. The same wave is in the data on this page, about 1.5 metres per second high.</p>
+    </li>
+    <li data-do="click [data-stage='3']">
+      <h2>2021: is it a planet?</h2>
+      <p>The archive lists a fourth, with a year of 41.8 days. But the team on La Palma had measured something else as well. The star itself turns once in about 42 days, and a spot that turns with the star can look just like a planet. The archive calls it confirmed. Keep the number 42 in mind.</p>
+    </li>
+    <li data-do="click [data-stage='4']">
+      <h2>When do you stop?</h2>
+      <p>Take away all four. There is still a peak above the line that chance rarely reaches, at 60.9 days, and nobody lists a planet there. It could be a spot, or a fifth planet, or nothing. Every planet in this story began as a bump like this one, and so did every mistake.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="star-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -87,6 +117,6 @@ Now press “4 removed”. There are still peaks above the line. The highest is 
 
 ## Sources
 
-The velocities were measured with the Keck telescope and the Automated Planet Finder by the California planet search. I took them from the examples in their open software [RadVel](https://github.com/California-Planet-Search/radvel). The analysis and the page were made with Claude.
+The velocities were measured with the Keck telescope and the Automated Planet Finder by the California planet search. I took them from the examples in their open software [RadVel](https://github.com/California-Planet-Search/radvel). The dates in the story follow the papers of [2016](https://arxiv.org/abs/1607.00007) and [2020](https://arxiv.org/abs/2005.03368) and the NASA archive. The analysis and the page were made with Claude.
 
 </div>

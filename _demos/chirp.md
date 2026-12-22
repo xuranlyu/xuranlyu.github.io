@@ -1,15 +1,41 @@
 ---
 layout: academic
 title: Two black holes, in 0.2 seconds of real data
-description: Start from the raw LIGO recording of 14 September 2015, uncover the first gravitational wave ever detected, and weigh the black holes that made it.
-lead: This is the public recording from both LIGO detectors. The signal is in the first picture, and you cannot see it. Press the second button.
+description: The signal that everyone took for a test. Start from the raw LIGO recording of 14 September 2015, find the wave, and weigh the black holes that made it.
+lead: The first gravitational wave came while the detectors were still being tested, and almost everyone thought that it was a fake.
 topic: Hilbert spaces · Real LIGO data
 demo: chirp
 order: 0.2
 figure: chirp
 color: blue
 math: true
+story: true
 ---
+
+<section class="story" data-for="chirp-demo" aria-label="The story">
+  <ol>
+    <li data-do="click [data-view='raw'];set mass 24">
+      <h2>Monday, 14 September 2015</h2>
+      <p>Two detectors in Washington State and Louisiana are being warmed up. The first real search is a few days away. At 9:50 in the morning, Greenwich time, both of them move. This is the recording. You cannot see anything, and neither could anyone else.</p>
+    </li>
+    <li data-do="click [data-view='clean'];set lag 0">
+      <h2>An email in Hannover</h2>
+      <p>Three minutes later a computer sends an automatic email. In Germany it is almost noon, and Marco Drago, a young physicist, opens it. Flatten the noise and you see what he saw. There are two short chirps, one from each detector.</p>
+    </li>
+    <li data-do="click [data-view='clean'];slide lag 0 30">
+      <h2>It must be a test</h2>
+      <p>It looked too good. A few people in the project were allowed to add a fake signal in secret, to see whether the others were awake. They had done it in 2010, and the others had fallen for it. Drago’s boss thought “an injection, obviously” and went to lunch. Meanwhile, slide one detector over the other. They agree when they are 7 milliseconds apart.</p>
+    </li>
+    <li data-do="click [data-view='clean'];set lag 30;slide mass 24 38">
+      <h2>Nobody did it</h2>
+      <p>Gabriela González, who spoke for the collaboration, spent a long day on the phone. The secret tests had not started yet. Nobody had put the signal there. So what was it? The pitch rises faster when the bodies are heavier. Move the mass until the curve fits, and you get two things far heavier than the Sun, only about 370 km apart.</p>
+    </li>
+    <li data-do="click [data-view='clean'];set lag 30;set mass 38">
+      <h2>What had happened</h2>
+      <p>Two black holes had met and become one, more than a billion years ago. The wave had been on its way since there was hardly anything on Earth but microbes. It arrived a few days before anyone was officially listening.</p>
+    </li>
+  </ol>
+</section>
 
 <div class="demo-widget" id="chirp-demo" data-base="{{ '/assets/profile/data/' | relative_url }}">
   <div class="demo-controls">
@@ -83,6 +109,6 @@ Now rule out everything else. An ordinary star is over a million kilometres acro
 
 The full analysis by the LIGO collaboration uses general relativity all the way through the merger. As seen from the Earth it gives a chirp mass near 30 suns, so the Newtonian estimate is about a quarter too high. That is expected, because Newton’s law fails in the last orbits, where the signal is loudest. The conclusion does not change.
 
-The argument for weighing the pair follows [_The basic physics of the binary black hole merger GW150914_](https://arxiv.org/abs/1608.01940). The data come from the [Gravitational Wave Open Science Center](https://www.gwosc.org/). The filtering, the fits and the page were made with Claude.
+The argument for weighing the pair follows [_The basic physics of the binary black hole merger GW150914_](https://arxiv.org/abs/1608.01940). The data come from the [Gravitational Wave Open Science Center](https://www.gwosc.org/). The story follows [_Nature_](https://www.nature.com/articles/530261a) and a [talk by Peter Shawhan](https://physics.umd.edu/~pshawhan/gw/Shawhan_UMD_Feb2016.pdf) of the collaboration. The filtering, the fits and the page were made with Claude.
 
 </div>
