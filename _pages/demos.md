@@ -5,7 +5,7 @@ title: Interactive demos
 nav_label: Demos
 nav: true
 nav_order: 4
-description: Interactive mathematics by Xuran Lyu. Real data from a wood in Massachusetts, a black hole, planets, the brain, an earthquake, the tides of D-Day, the Federalist papers, Bitcoin mining and the oil market, sixteen famous distributions, proofs checked by a computer, Riemann surfaces to walk on, a needle that needs no room, and experiments in stochastic processes and measure theory.
+description: Interactive mathematics by Xuran Lyu. Real data from a wood in Massachusetts, a black hole, planets, the brain, an earthquake, the tides of D-Day, the Federalist papers, Bitcoin mining and the oil market, sixteen famous distributions, proofs checked by a computer, Riemann surfaces to walk on, a needle that needs no room, a surface with 27 straight lines, a ring of spheres to even out, and experiments in stochastic processes and measure theory.
 ---
 
 <header class="page-head">
