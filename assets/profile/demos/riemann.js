@@ -214,7 +214,7 @@
         return place(far);
       },
     });
-    S.H = 1.16 * Math.max(...Array.from({ length: 97 }, (_, i) => Math.abs(S.at(S.edge(i / 96)).w[0])));
+    S.H = 1.36 * Math.max(...Array.from({ length: 97 }, (_, i) => Math.abs(S.at(S.edge(i / 96)).w[0])));
     // The start lies straight above the turning point. Walk there from a place where q is known.
     let q = [K, 0.05 * L];
     const from = S.at(q).z;
