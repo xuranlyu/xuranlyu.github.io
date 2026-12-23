@@ -79,6 +79,7 @@ story: true
   .im-legend span::before { content: ""; display: inline-block; width: 1.5rem; margin-right: 0.45rem; border-top: 3px solid var(--accent); vertical-align: 0.28em; }
   .im-legend .k2::before { border-top: 1.5px dashed var(--ink); }
   .im-legend .k3::before { border-color: var(--clay); }
+  .explanation ul { margin-block: 0.8rem 1.3rem; }
   .explanation .rule { margin: 1.4rem 0; padding-left: 1.1rem; border-left: 3px solid var(--line); color: var(--ink); }
   #line-lab { margin-block: 1.8rem 2rem; padding: 0; background: none; border: 0; }
   #line-lab .demo-controls { margin-bottom: 0.9rem; }
