@@ -1,11 +1,11 @@
 ---
 layout: academic
-title: Mathematics notes
+title: Notes
 nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu. A course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus.
+description: Open-access mathematics notes by Xuran Lyu. A course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -25,7 +25,7 @@ chapters:
 {% assign book = '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url %}
 
 <header class="page-head">
-  <h1>Mathematics notes</h1>
+  <h1>Notes</h1>
   <p>I keep these notes to work through definitions, test them against examples, and record the steps I tend to forget in a proof.</p>
 </header>
 
@@ -38,6 +38,16 @@ chapters:
     <a class="text-link" href="{{ '/assets/pdf/time-series-analysis-first.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
   </div>
   <div class="art blue"><img src="{{ '/assets/profile/figures/time-series.svg' | relative_url }}" alt=""></div>
+</section>
+
+<section class="feature ruled" id="epistemology">
+  <div>
+    <p class="eyebrow">December 2026 · Philosophy · Interactive</p>
+    <h2>Notes on epistemology</h2>
+    <p>What do you have when you know something, and not only believe it? Eleven short notes, with a clock that stands still, three children with mud on their faces, and a truth that nobody can know.</p>
+    <p class="actions"><a class="primary" href="{{ '/notes/epistemology/' | relative_url }}">Read the notes <span>→</span></a></p>
+  </div>
+  <div class="art clay"><img src="{{ '/assets/profile/figures/knowing.svg' | relative_url }}" alt=""></div>
 </section>
 
 <section class="feature ruled" id="notes">

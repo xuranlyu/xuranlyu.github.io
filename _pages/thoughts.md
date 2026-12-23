@@ -15,6 +15,12 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Epistemology · Interactive</p>
+      <h3><a href="{{ '/notes/epistemology/' | relative_url }}">Notes on epistemology</a></h3>
+      <p>What do you have when you know something, and not only believe it? Eleven short notes, from Plato’s road to Larissa to Zhuangzi’s fish.</p>
+      <a class="text-link" href="{{ '/notes/epistemology/' | relative_url }}">Read the notes <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Statistics · Interactive</p>
       <h3><a href="{{ '/thoughts/is-it-noise/' | relative_url }}">Is it noise?</a></h3>
       <p>How do you know that a backtest is not noise? I tried 4,094 calendars on a century of stock prices, and moved the clocks of two detectors.</p>
