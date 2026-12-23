@@ -216,7 +216,7 @@ math: true
   <h2>Next steps</h2>
   <div>
     <p>First, reconstruct the dated salt assignments of Wan’an, Xingguo and Gan counties and their neighbours, and find same-period salt prices and evidence of actual deliveries on both sides. If no price difference can be shown, the price story stops there. Second, inventory the gazetteer editions on both sides, including editions that never mention chili, and trace copied passages, starting with the Yuqing and Sizhou entries. If the border cannot carry a comparison, the gap between legal salt territory, actual deliveries and what local writers recorded is itself worth documenting.</p>
-    <p>The project began as a question raised with Professor Luis Locay at the University of Miami. Comments are welcome.</p>
+    <p>The project began as a question raised with Professor <a href="https://people.miami.edu/profile/0e200e11fe01f4c48fe8c6f5370c5e23">Luis Locay</a> at the University of Miami. Comments are welcome.</p>
     <ul class="downloads">
       <li><a class="text-link" href="{{ '/assets/pdf/salt-and-chili-note-v3.pdf' | relative_url }}">Research note, version 3 (PDF)</a></li>
       <li><a class="text-link" href="{{ '/assets/salt-chili/river-network-notebook.html' | relative_url }}">River-network notebook</a> · <a class="text-link" href="https://github.com/xuranlyu/xuranlyu.github.io/blob/main/assets/salt-chili/river-network.ipynb">.ipynb, on GitHub</a></li>

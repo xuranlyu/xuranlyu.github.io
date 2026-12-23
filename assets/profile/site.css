@@ -248,13 +248,24 @@ nav a:hover {
   width: 100%;
   margin: 0;
 }
+/* The photo melts into the page. It is a little wider than its column, so that the sea can run out on the left. */
 .portrait img {
   display: block;
-  width: 100%;
+  width: 130%;
+  max-width: none;
   height: auto;
-  aspect-ratio: 4 / 5;
+  margin: -0.8rem -6% 0 -24%;
+  aspect-ratio: 1;
   object-fit: cover;
-  object-position: 62% 50%;
+  pointer-events: none;
+  -webkit-mask-image:
+    linear-gradient(90deg, #0000 1%, #0002 12%, #0008 24%, #000d 36%, #000 48%, #000 84%, #000a 92%, #0000 99%),
+    linear-gradient(#0000 1%, #0003 7%, #000a 14%, #000 22%, #000 66%, #000c 76%, #0006 87%, #0001 95%, #0000 99%);
+  mask-image:
+    linear-gradient(90deg, #0000 1%, #0002 12%, #0008 24%, #000d 36%, #000 48%, #000 84%, #000a 92%, #0000 99%),
+    linear-gradient(#0000 1%, #0003 7%, #000a 14%, #000 22%, #000 66%, #000c 76%, #0006 87%, #0001 95%, #0000 99%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
 }
 .portrait figcaption {
   margin-top: 0.55rem;
@@ -632,7 +643,11 @@ dd + dt {
   }
   .portrait {
     order: 0;
-    width: 11rem;
+    width: 17rem;
+  }
+  .portrait img {
+    width: 114%;
+    margin: -1.4rem 0 0 -7%;
   }
   .profile h1 {
     font-size: clamp(2.8rem, 10.8vw, 4rem);

@@ -223,10 +223,10 @@ Jacob Bernoulli proved the weak law for coins. It was printed in 1713, eight yea
 
 There is a third law, and it has the best name. Let $$K_n$$ be the number of hits in $$n$$ independent tries, each with chance $$p$$. If you keep $$p$$ fixed, $$K_n/n$$ goes to $$p$$. That was the law of large numbers. Now let the tries become many and each of them rare, so that $$\lambda=np$$ stays fixed.
 
-**Law of small numbers.** Let $$\lambda>0$$ and let $$K_n$$ be binomial with $$n$$ tries and chance $$\lambda/n$$. For every $$k=0,1,2,\dots$$ the chance $$\mathbb P(K_n=k)$$ goes to $$e^{-\lambda}\dfrac{\lambda^k}{k!}$$. So $$K_n$$ converges in distribution to a Poisson variable.
+**Law of small numbers.** Let $$\lambda>0$$ and let $$K_n$$ be binomial with $$n$$ tries and chance $$\lambda/n$$. For every $$k=0,1,2,\dots$$ the chance $$\mathbb P(K_n=k)$$ goes to $$e^{-\lambda}\dfrac{\lambda^k}{k!}$$. So $$K_n$$ converges **in distribution** to a Poisson variable.
 {: .law }
 
-Here the randomness does not go away. The count does not settle down to a number, only its distribution does.
+So the weak law is convergence in probability, the strong law is convergence almost surely, and this one is convergence in distribution, the weak convergence from above. For whole numbers it is enough to check every single $$k$$. And it is not more than that. The count does not settle down to a number, only its distribution does. If you draw fresh tries for every $$n$$, then $$K_n$$ does not converge in probability at all, because two late counts still differ as often as two independent Poisson numbers do.
 
 {::nomarkdown}
 
@@ -237,7 +237,7 @@ Here the randomness does not go away. The count does not settle down to a number
   <div class="row run"><label for="ls-l">λ = <span class="l">3.00</span></label><input id="ls-l" type="range" min="0.2" max="8" value="3" step="0.01"><button type="button" class="horses" aria-pressed="false">Horse kicks</button></div>
   <p class="note" aria-live="polite"></p>
   <div class="gauge"><span>Chance of no hit <small>(1 − λ/n)ⁿ</small></span><svg viewBox="0 0 200 44" aria-hidden="true"></svg><output></output><b></b></div>
-  <div class="gauge"><span>Distance between the two <small>total variation, at most λ²/n</small></span><svg viewBox="0 0 200 44" aria-hidden="true"></svg><output></output><b></b></div>
+  <div class="gauge"><span>Distance between the two <small>in distribution, at most λ²/n</small></span><svg viewBox="0 0 200 44" aria-hidden="true"></svg><output></output><b></b></div>
 </div>
 {:/}
 
@@ -246,6 +246,8 @@ Let $$n$$ grow and watch the rows. The blocks get thin, and then they stay where
 The name is from Ladislaus von Bortkiewicz, who called his book of 1898 _Das Gesetz der kleinen Zahlen_. He counted the soldiers who were killed by the kick of a horse. [His table](https://www.york.ac.uk/depts/maths/histstat/bortkiewicz.pdf) has ten corps of the Prussian army over 20 years. In 109 of these 200 cases nobody died, in 65 one man, in 22 two, in 3 three, and once it was four. That is 0.61 on average. Press the button above, and short lines show how often each number happened. You find the horses among fifteen other data sets in [the lab of distributions]({{ '/demos/distributions/' | relative_url }}).
 
 {% include fig.liquid name="cv-three" alt="Three columns of histograms for growing n, one for each of three ways to rescale the number of heads" caption="One coin and three limits. K is the number of heads in n throws. If p is fixed and you divide by n, everything gathers at one point. If you enlarge the difference by √n, a bell remains. If p = λ/n, you divide by nothing, and Poisson’s distribution remains. All three converge in distribution. Only in the first case does a single player see the numbers settle down." %}
+
+{% include fig.liquid name="cv-laws" alt="Four theorems with what converges and in which sense" caption="The four theorems of this page and their modes of convergence." %}
 
 ## The arrows are not ours
 

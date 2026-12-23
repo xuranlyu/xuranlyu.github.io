@@ -18,7 +18,7 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 <header class="page-head">
   <p class="eyebrow">Thoughts · December 2026</p>
   <h1>Why does inland China eat chili?</h1>
-  <p class="credit">This research topic was inspired by Professor Luis Locay at the University of Miami.</p>
+  <p class="credit">This research topic was inspired by Professor <a href="https://people.miami.edu/profile/0e200e11fe01f4c48fe8c6f5370c5e23">Luis Locay</a> at the University of Miami.</p>
   <p>A plant from the Americas landed on China’s coast and became the signature of its interior. Part of the reason may be salt, and the hardest part of testing that turns out to be finding out who actually got the salt.</p>
 </header>
 
@@ -84,7 +84,7 @@ description: An essay on a salt-access explanation for why chili conquered inlan
 
 <h2>Why I like this question</h2>
 
-<p>Professor Luis Locay first suggested I look at salt taxes and spicy food when I was at the University of Miami. What draws me to it is the idea that a taste we think of as cultural, almost as part of a regional identity, might be an old price that people got used to. And the first lesson has already been a good one: the law tells you what was supposed to happen, not what people actually had in their kitchens.</p>
+<p>Professor <a href="https://people.miami.edu/profile/0e200e11fe01f4c48fe8c6f5370c5e23">Luis Locay</a> first suggested I look at salt taxes and spicy food when I was at the University of Miami. What draws me to it is the idea that a taste we think of as cultural, almost as part of a regional identity, might be an old price that people got used to. And the first lesson has already been a good one: the law tells you what was supposed to happen, not what people actually had in their kitchens.</p>
 
 <p>The research note, the map and the pilot notebook are on the <a class="text-link" href="{{ '/research/salt-and-chili/' | relative_url }}">project page <span>→</span></a></p>
 
