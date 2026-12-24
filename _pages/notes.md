@@ -5,7 +5,7 @@ nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu. A course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
+description: Open-access mathematics notes by Xuran Lyu. Notes from a course on measure theory, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -28,6 +28,17 @@ chapters:
   <h1>Notes</h1>
   <p>I keep these notes to work through definitions, test them against examples, and record the steps I tend to forget in a proof.</p>
 </header>
+
+<section class="feature ruled" id="measure-theory">
+  <div>
+    <p class="eyebrow">Fall 2026 · 39 pages · PDF</p>
+    <h2>Measure theory</h2>
+    <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They go from outer measure to the Radon–Nikodym theorem, Fourier analysis, and martingales, with 38 pictures along the way.</p>
+    <p class="actions"><a class="primary" href="{{ '/assets/pdf/measure-theory.pdf' | relative_url }}">Open the PDF <span>↗</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/measure-theory.pdf' | relative_url }}" download>Download <span>↓</span></a></p>
+  </div>
+  <div class="art green"><img src="{{ '/assets/profile/figures/measure.svg' | relative_url }}" alt=""></div>
+</section>
 
 <section class="feature ruled" id="time-series">
   <div>
