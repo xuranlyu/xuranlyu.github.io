@@ -4,7 +4,7 @@ its statement and proof use, directly or through others, on how many levels, wit
 axioms, and the longest chain from `foo` down to something that uses nothing else.
 
 Copy this file into your project, `import` it, and write `#stands_on` below your theorem.
-Only Lean itself is needed. Written with AI assistance (Claude), December 2026. Public domain (CC0).
+Only Lean itself is needed. December 2026. Public domain (CC0).
 -/
 import Lean
 
