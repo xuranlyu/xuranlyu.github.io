@@ -109,6 +109,6 @@ The bars show $$\ell(\ell+1)C_\ell/2\pi$$, in millionths of a degree squared, wh
 
 ## Sources
 
-The maps are the seven-year maps of the [WMAP mission](https://lambda.gsfc.nasa.gov/product/wmap/dr4/), at reduced resolution, from the test data of the open software [healpy](https://github.com/healpy/healpy). The story follows the [American Physical Society](https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background) on 1964 and the [Berkeley Lab](https://www2.lbl.gov/Science-Articles/Archive/smoot-and-wrinkles-in-time.html) on 1992. The analysis and the page were made with Claude.
+The maps are the seven-year maps of the [WMAP mission](https://lambda.gsfc.nasa.gov/product/wmap/dr4/), at reduced resolution, from the test data of the open software [healpy](https://github.com/healpy/healpy). The story follows the [American Physical Society](https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background) on 1964 and the [Berkeley Lab](https://www2.lbl.gov/Science-Articles/Archive/smoot-and-wrinkles-in-time.html) on 1992.
 
 </div>

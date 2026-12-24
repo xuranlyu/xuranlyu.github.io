@@ -153,7 +153,7 @@ Before I believe a backtest, I want to know five things.
 
 The first person whom I should ask is myself.
 
-The daily market returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), from July 1926 to October 2026, without trading costs, and the LIGO data are from [the Gravitational Wave Open Science Center](https://gwosc.org/). Nothing here is advice. Written with AI assistance (Claude), December 2026.
+The daily market returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), from July 1926 to October 2026, without trading costs, and the LIGO data are from [the Gravitational Wave Open Science Center](https://gwosc.org/). Nothing here is advice. December 2026.
 
 </article>
 

@@ -125,6 +125,6 @@ Now press “4 removed”. There are still peaks above the line. The highest is 
 
 ## Sources
 
-The velocities were measured with the Keck telescope and the Automated Planet Finder by the California planet search. I took them from the examples in their open software [RadVel](https://github.com/California-Planet-Search/radvel). The dates in the story follow the papers of [2016](https://arxiv.org/abs/1607.00007) and [2020](https://arxiv.org/abs/2005.03368) and the NASA archive. The analysis and the page were made with Claude.
+The velocities were measured with the Keck telescope and the Automated Planet Finder by the California planet search. I took them from the examples in their open software [RadVel](https://github.com/California-Planet-Search/radvel). The dates in the story follow the papers of [2016](https://arxiv.org/abs/1607.00007) and [2020](https://arxiv.org/abs/2005.03368) and the NASA archive.
 
 </div>

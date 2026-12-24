@@ -122,6 +122,6 @@ Look closely at the sparse picture at 3.9%, though. It is clean, and some of the
 
 ## Sources
 
-The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. The reconstruction was written from scratch for this page, with Daubechies wavelets and 150 steps of an accelerated gradient method. The story follows [Candès’s own account](https://typeset.io/pdf/a-short-tour-of-compressive-sensing-k199ojv6q7.pdf), an article in the [_Communications of the ACM_](https://cacm.acm.org/?p=21561) and [David Donoho’s briefing](https://legacy.slmath.org/system/cms/files/575/files/original/Donoho-Briefing-June2017.pdf) to Congress. The analysis and the page were made with Claude.
+The scan comes from the open [SigPy tutorial](https://github.com/mikgroup/sigpy-mri-tutorial) by the group of Michael Lustig at Berkeley. The reconstruction was written from scratch for this page, with Daubechies wavelets and 150 steps of an accelerated gradient method. The story follows [Candès’s own account](https://typeset.io/pdf/a-short-tour-of-compressive-sensing-k199ojv6q7.pdf), an article in the [_Communications of the ACM_](https://cacm.acm.org/?p=21561) and [David Donoho’s briefing](https://legacy.slmath.org/system/cms/files/575/files/original/Donoho-Briefing-June2017.pdf) to Congress.
 
 </div>

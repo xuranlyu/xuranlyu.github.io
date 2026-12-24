@@ -7812,7 +7812,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-note" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_note" data-mime-type="text/markdown">
 <p><em>50 of the 70 cells that ran are not in this notebook (2 failed).</em></p>
 </div>
 </div>
@@ -7823,8 +7823,8 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-note" data-mime-type="text/markdown">
-<p>Claude wrote this code. Read it before you run it.</p>
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_note" data-mime-type="text/markdown">
+<p>Read this code before you run it.</p>
 <ul>
 <li>Made with <code>Python 3.13.18</code>, <code>geopandas 1.2.1</code>, <code>matplotlib 3.11.2</code>, <code>networkx 3.7</code>, <code>numpy 2.5.3</code>, <code>pandas 3.0.5</code>, <code>scipy 1.18.1</code>, <code>shapely 2.2.0</code></li>
 </ul>
@@ -7938,7 +7938,7 @@ prefs 320 EPSG:2333 ['SYS_ID', 'NAME_PY', 'NAME_CH', 'NAME_FT', 'PRES_LOC', 'TYP
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Inspect-river-names-and-orders-in-the-study-area,-and-province-and-prefecture-names"><code>Inspect river names and orders in the study area, and province and prefecture names</code><a class="anchor-link" href="#Inspect-river-names-and-orders-in-the-study-area,-and-province-and-prefecture-names">¶</a></h4>
 </div>
 </div>
@@ -8033,7 +8033,7 @@ Index: []
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Reproject-the-1820-layers-and-look-at-the-rivers-in-the-study-area"><code>Reproject the 1820 layers and look at the rivers in the study area</code><a class="anchor-link" href="#Reproject-the-1820-layers-and-look-at-the-rivers-in-the-study-area">¶</a></h4>
 </div>
 </div>
@@ -8280,7 +8280,7 @@ navigable river km in box: 50611 | water cells: 8188
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Narrow-navigable-water-to-named-rivers-and-lakes,-and-quick-look-the-water-mask"><code>Narrow navigable water to named rivers and lakes, and quick-look the water mask</code><a class="anchor-link" href="#Narrow-navigable-water-to-named-rivers-and-lakes,-and-quick-look-the-water-mask">¶</a></h4>
 </div>
 </div>
@@ -8294,11 +8294,8 @@ navigable river km in box: 50611 | water cells: 8188
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<span class="k">try</span><span class="p">:</span>  <span class="c1"># load Claude Science's figure helpers</span>
-    <span class="n">exec</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"CS_PLUGINS"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"/claude-science/skills/sci-core-figure-style/kernel.py"</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
-<span class="k">except</span> <span class="p">(</span><span class="ne">KeyError</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"figure helpers not loaded"</span><span class="p">)</span>
-    <span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
+<span class="c1"># The figures shown here used a few extra style helpers. These stand-ins keep matplotlib's own look.</span>
+<span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <span class="n">nm</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">NAME_CH</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
 <span class="n">rule</span> <span class="o">=</span> <span class="n">nm</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">endswith</span><span class="p">((</span><span class="s2">"江"</span><span class="p">,</span> <span class="s2">"水"</span><span class="p">,</span> <span class="s2">"河"</span><span class="p">))</span> <span class="o">|</span> <span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">ORDER_</span> <span class="o">==</span> <span class="mi">6</span><span class="p">)</span>
@@ -8404,7 +8401,7 @@ water links across the Huai/Yue line at: [(112.09, 25.0, '永州府'), (112.14, 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Find-water-links-across-the-Nanling-divide-(Hunan/Jiangxi-vs-Guangdong/Guangxi-provinces)"><code>Find water links across the Nanling divide (Hunan/Jiangxi vs Guangdong/Guangxi provinces)</code><a class="anchor-link" href="#Find-water-links-across-the-Nanling-divide-(Hunan/Jiangxi-vs-Guangdong/Guangxi-provinces)">¶</a></h4>
 </div>
 </div>
@@ -8473,7 +8470,7 @@ water links across the Huai/Yue line at: [(112.09, 25.0, '永州府'), (112.14, 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Group-river-lines-into-connected-river-systems-so-water-routes-cannot-jump-the-Nanling-divide"><code>Group river lines into connected river systems so water routes cannot jump the Nanling divide</code><a class="anchor-link" href="#Group-river-lines-into-connected-river-systems-so-water-routes-cannot-jump-the-Nanling-divide">¶</a></h4>
 </div>
 </div>
@@ -8538,7 +8535,7 @@ water links across the Huai/Yue line at: [(112.09, 25.0, '永州府'), (112.14, 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Find-which-river-lines-join-the-Yangtze-and-Pearl-systems"><code>Find which river lines join the Yangtze and Pearl systems</code><a class="anchor-link" href="#Find-which-river-lines-join-the-Yangtze-and-Pearl-systems">¶</a></h4>
 </div>
 </div>
@@ -8599,7 +8596,7 @@ min node cut: []
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Locate-the-line-contacts-that-link-the-two-basins-with-a-minimum-edge-cut"><code>Locate the line contacts that link the two basins with a minimum edge cut</code><a class="anchor-link" href="#Locate-the-line-contacts-that-link-the-two-basins-with-a-minimum-edge-cut">¶</a></h4>
 </div>
 </div>
@@ -8878,7 +8875,7 @@ w=1/10: Huai-side counties matched 35; Spearman(straight-line forced km, river �
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Summarise-which-counties-are-forced-onto-the-dearer-source,-by-side-and-prefecture"><code>Summarise which counties are forced onto the dearer source, by side and prefecture</code><a class="anchor-link" href="#Summarise-which-counties-are-forced-onto-the-dearer-source,-by-side-and-prefecture">¶</a></h4>
 </div>
 </div>
@@ -8954,7 +8951,7 @@ NAME_CH LEV2_CH  delta
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Sensitivity-check:-recompute-%CE%94-with-the-Ling-Canal-closed-to-boats"><code>Sensitivity check: recompute Δ with the Ling Canal closed to boats</code><a class="anchor-link" href="#Sensitivity-check:-recompute-%CE%94-with-the-Ling-Canal-closed-to-boats">¶</a></h4>
 </div>
 </div>
@@ -9034,7 +9031,7 @@ Hunan Huai-side forced without canal: 55 of 59
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Compute-border-price-jumps-over-a-fine-grid-of-crossing-costs-for-the-three-water-cost-ratios"><code>Compute border price jumps over a fine grid of crossing costs for the three water-cost ratios</code><a class="anchor-link" href="#Compute-border-price-jumps-over-a-fine-grid-of-crossing-costs-for-the-three-water-cost-ratios">¶</a></h4>
 </div>
 </div>
@@ -9139,11 +9136,8 @@ median border Δ (max of the two sides) by w: {'1/3': 221.4, '1/5': 127.5, '1/10
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<span class="k">try</span><span class="p">:</span>  <span class="c1"># load Claude Science's figure helpers</span>
-    <span class="n">exec</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"CS_PLUGINS"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"/claude-science/skills/sci-core-figure-style/kernel.py"</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
-<span class="k">except</span> <span class="p">(</span><span class="ne">KeyError</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"figure helpers not loaded"</span><span class="p">)</span>
-    <span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
+<span class="c1"># The figures shown here used a few extra style helpers. These stand-ins keep matplotlib's own look.</span>
+<span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span><span class="o">,</span><span class="w"> </span><span class="nn">matplotlib</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">mpl</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.lines</span><span class="w"> </span><span class="kn">import</span> <span class="n">Line2D</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.patches</span><span class="w"> </span><span class="kn">import</span> <span class="n">Patch</span>
@@ -9252,7 +9246,7 @@ median border Δ (max of the two sides) by w: {'1/3': 221.4, '1/5': 127.5, '1/10
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Redraw-the-forced-cost-map-with-the-legend-moved-off-the-map-and-clearer-labels"><code>Redraw the forced-cost map with the legend moved off the map and clearer labels</code><a class="anchor-link" href="#Redraw-the-forced-cost-map-with-the-legend-moved-off-the-map-and-clearer-labels">¶</a></h4>
 </div>
 </div>
@@ -9348,7 +9342,7 @@ median border Δ (max of the two sides) by w: {'1/3': 221.4, '1/5': 127.5, '1/10
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Re-save-the-forced-cost-map-with-its-method-notes-corrected-(river-selection-wording)"><code>Re-save the forced-cost map with its method notes corrected (river selection wording)</code><a class="anchor-link" href="#Re-save-the-forced-cost-map-with-its-method-notes-corrected-(river-selection-wording)">¶</a></h4>
 </div>
 </div>
@@ -9443,7 +9437,7 @@ median border Δ (max of the two sides) by w: {'1/3': 221.4, '1/5': 127.5, '1/10
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Draw-border-price-jump-against-crossing-cost,-and-the-per-edge-check-of-the-bound"><code>Draw border price jump against crossing cost, and the per-edge check of the bound</code><a class="anchor-link" href="#Draw-border-price-jump-against-crossing-cost,-and-the-per-edge-check-of-the-bound">¶</a></h4>
 </div>
 </div>
@@ -9516,7 +9510,7 @@ median border Δ (max of the two sides) by w: {'1/3': 221.4, '1/5': 127.5, '1/10
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Fix-label-collisions-in-the-border-jump-figure"><code>Fix label collisions in the border-jump figure</code><a class="anchor-link" href="#Fix-label-collisions-in-the-border-jump-figure">¶</a></h4>
 </div>
 </div>

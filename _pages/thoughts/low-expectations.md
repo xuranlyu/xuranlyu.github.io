@@ -35,6 +35,6 @@ Low expectations are not low standards. You can expect that a proof will not wor
 
 I do not know how I would answer Frege’s letter. I would like to be somebody who can put it in the appendix.
 
-The returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Written with AI assistance (Claude), December 2026.
+The returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). December 2026.
 
 </article>

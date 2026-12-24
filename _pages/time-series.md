@@ -88,6 +88,6 @@ The second half is about what goes wrong when a series wanders. There the geomet
 
 Every definition is stated in full, and every step of a proof has its reason next to it. Where I state a result without a proof, the text says so and points to a book. Each chapter ends with counterexamples and exercises. The first half follows Brockwell and Davis, _Time Series: Theory and Methods_, and the chapters on unit roots and cointegration follow Hamilton, _Time Series Analysis_.
 
-These are study notes, written with AI assistance (Claude) while I was learning the subject. I have not yet compared every theorem number that I cite with the printed books. If you find a mistake, please [write to me](mailto:xl533@duke.edu).
+These are study notes, written while I was learning the subject. I have not yet compared every theorem number that I cite with the printed books. If you find a mistake, please [write to me](mailto:xl533@duke.edu).
 
 </article>

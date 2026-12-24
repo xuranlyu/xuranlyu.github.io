@@ -50,6 +50,6 @@ In 1972 Hugh Montgomery [told Freeman Dyson over tea](https://www.ias.edu/about/
 
 If mathematical objects are not in space and time, how do we come to know about them? Paul Benacerraf [asked this in 1973](https://iep.utm.edu/benacerraf-problem-of-mathematical-truth-and-knowledge/), and I do not have a good answer. People who think that we invent mathematics have the opposite problem. It is easy for them to say how we know it, and hard to say why the last two pictures come out as they do. I prefer my problem to theirs. In [Was it true in October?]({{ '/thoughts/true-in-october/' | relative_url }}) I try this out on a theorem that is a few weeks old.
 
-The three worlds are in the first chapter of Penrose’s _The Road to Reality_. The figures were computed and drawn with Claude. December 2026.
+The three worlds are in the first chapter of Penrose’s _The Road to Reality_. December 2026.
 
 </article>

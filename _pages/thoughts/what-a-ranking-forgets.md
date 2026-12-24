@@ -61,6 +61,6 @@ You can also ask voters for numbers instead of rankings. Then you have distances
 
 So I do not think that there is a right answer here that I could prove. Arrow’s theorem tells you that you have to pay. It lets you choose with what.
 
-The ballots are from [PrefLib](https://preflib.github.io/PrefLib-Jekyll/dataset/00005) and come from Jeffrey O’Neill’s OpenSTV. I counted them myself. Written with AI assistance (Claude), December 2026.
+The ballots are from [PrefLib](https://preflib.github.io/PrefLib-Jekyll/dataset/00005) and come from Jeffrey O’Neill’s OpenSTV. I counted them. December 2026.
 
 </article>

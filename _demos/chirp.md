@@ -121,6 +121,6 @@ The full analysis by the LIGO collaboration uses general relativity all the way 
 
 {% include fig.liquid name="ch-einstein" alt="The recording with the waves of Newton and Einstein" caption="The last tenth of a second at Hanford. Newton’s wave follows Einstein’s almost to the end. Then the black holes merge, and he has nothing to say about that." %}
 
-The argument for weighing the pair follows [_The basic physics of the binary black hole merger GW150914_](https://arxiv.org/abs/1608.01940). The data come from the [Gravitational Wave Open Science Center](https://www.gwosc.org/). The story follows [_Nature_](https://www.nature.com/articles/530261a) and a [talk by Peter Shawhan](https://physics.umd.edu/~pshawhan/gw/Shawhan_UMD_Feb2016.pdf) of the collaboration. The filtering, the fits and the page were made with Claude.
+The argument for weighing the pair follows [_The basic physics of the binary black hole merger GW150914_](https://arxiv.org/abs/1608.01940). The data come from the [Gravitational Wave Open Science Center](https://www.gwosc.org/). The story follows [_Nature_](https://www.nature.com/articles/530261a) and a [talk by Peter Shawhan](https://physics.umd.edu/~pshawhan/gw/Shawhan_UMD_Feb2016.pdf) of the collaboration.
 
 </div>

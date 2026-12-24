@@ -119,7 +119,7 @@ The library has 832,788 declarations that use each other 22 million times. To co
 
 Two things to keep in mind. The numbers are about one proof in one library. Another proof of the same theorem may rest on much less. And I left out names that Lean makes for its own use, so you cannot search for those, but they are counted.
 
-This is mathlib v4.37.1 with Lean 4.37.1. There is a longer story about nine of these theorems in [this demo]({{ '/demos/lean/' | relative_url }}). Made with AI assistance (Claude), December 2026.
+This is mathlib v4.37.1 with Lean 4.37.1. There is a longer story about nine of these theorems in [this demo]({{ '/demos/lean/' | relative_url }}). December 2026.
 
 </article>
 

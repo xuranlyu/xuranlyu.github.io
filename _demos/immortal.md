@@ -198,6 +198,6 @@ Professor Grigorescu taught me real analysis at the University of Miami. These a
 - M. Kwaśnicki, [Fleming–Viot couples live forever](https://arxiv.org/abs/2307.04143), 2023
 - K. Burdzy and J. Engländer, [The spine of the Fleming–Viot process driven by Brownian motion](https://arxiv.org/abs/2112.01720), 2024, and with D. Marshall for [two particles](https://arxiv.org/abs/2308.14290)
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </div>

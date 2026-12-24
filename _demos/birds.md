@@ -201,6 +201,6 @@ Chris Cosner is a professor of mathematics at the University of Miami, where I s
 - C. Cosner, [Reaction-diffusion-advection models for the effects and evolution of dispersal](http://ims.ruc.edu.cn/upfile/file/20160529/survey-Cosner-6-24-2013.pdf), a survey from 2013
 - R. S. Cantrell, C. Cosner and K.-Y. Lam, [Ideal free dispersal under general spatial heterogeneity and time periodicity](https://arxiv.org/abs/2007.01341), 2021
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </div>

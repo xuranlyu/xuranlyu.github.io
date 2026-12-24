@@ -102,6 +102,6 @@ The text and the details of the fit are not the same as in 1963, but the results
 
 ## Sources
 
-The text is [Project Gutenberg’s edition](https://www.gutenberg.org/ebooks/1404) of the Federalist papers. It prints Madison’s name over the disputed essays, so I marked those by hand. Leaving out the five by Jay and the three that Hamilton and Madison wrote together, there are 77. The method and the thirty words are from Mosteller and Wallace, [Inference in an authorship problem](https://gwern.net/doc/statistics/bayes/1963-mosteller.pdf) (1963). The story also follows the [Online Library of Liberty](https://oll.libertyfund.org/page/hamilton-the-federalist) for the slip of paper and the [Library of Congress](https://lcm.loc.gov/issue/may-june-2026/the-founders-footnotes/) for the edition of 1818. The analysis and the page were made with Claude.
+The text is [Project Gutenberg’s edition](https://www.gutenberg.org/ebooks/1404) of the Federalist papers. It prints Madison’s name over the disputed essays, so I marked those by hand. Leaving out the five by Jay and the three that Hamilton and Madison wrote together, there are 77. The method and the thirty words are from Mosteller and Wallace, [Inference in an authorship problem](https://gwern.net/doc/statistics/bayes/1963-mosteller.pdf) (1963). The story also follows the [Online Library of Liberty](https://oll.libertyfund.org/page/hamilton-the-federalist) for the slip of paper and the [Library of Congress](https://lcm.loc.gov/issue/may-june-2026/the-founders-footnotes/) for the edition of 1818.
 
 </div>

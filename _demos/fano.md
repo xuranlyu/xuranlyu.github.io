@@ -180,6 +180,6 @@ Shoshichi Kobayashi and Takushiro Ochiai had asked which Fano manifolds have one
 
 This page is here because of him.
 
-The lines were followed by computer from Clebsch’s surface to all the others, with all 27 checked at each step. Other sources are [Schläfli’s count](https://arxiv.org/abs/2002.10367), [the 105 families](https://arxiv.org/abs/2609.27942), [the polytopes](https://arxiv.org/abs/hep-th/0002240), [the memories of Fano’s son](https://mathshistory.st-andrews.ac.uk/Extras/Fano_memories) and [the definition of the connection](https://arxiv.org/abs/math/0210117). Written with AI assistance (Claude), December 2026.
+The lines were followed by computer from Clebsch’s surface to all the others, with all 27 checked at each step. Other sources are [Schläfli’s count](https://arxiv.org/abs/2002.10367), [the 105 families](https://arxiv.org/abs/2609.27942), [the polytopes](https://arxiv.org/abs/hep-th/0002240), [the memories of Fano’s son](https://mathshistory.st-andrews.ac.uk/Extras/Fano_memories) and [the definition of the connection](https://arxiv.org/abs/math/0210117). December 2026.
 
 </div>

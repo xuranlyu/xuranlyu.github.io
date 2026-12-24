@@ -176,6 +176,6 @@ Are the trees too large? The thickest is a hemlock of 93.5 cm. There is somethin
 </figure>
 {:/}
 
-The trees are from the [Harvard Forest Data Archive](https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=HF253), data set HF253 by David Orwig, David Foster and Aaron Ellison. I used the census of 2014, including the dead trees that are still standing. The places were estimated by hand, to about ten centimetres. The branches are drawn, and the needles of the hemlocks hide more than the trunks alone. I got the look from [Silent Field](https://www.youtube.com/@SilentFieldSK), who goes out at night to record wind and snow in the Carpathians. Made with AI assistance (Claude), December 2026.
+The trees are from the [Harvard Forest Data Archive](https://harvardforest1.fas.harvard.edu/exist/apps/datasets/showData.html?id=HF253), data set HF253 by David Orwig, David Foster and Aaron Ellison. I used the census of 2014, including the dead trees that are still standing. The places were estimated by hand, to about ten centimetres. The branches are drawn, and the needles of the hemlocks hide more than the trunks alone. I got the look from [Silent Field](https://www.youtube.com/@SilentFieldSK), who goes out at night to record wind and snow in the Carpathians. December 2026.
 
 </div>

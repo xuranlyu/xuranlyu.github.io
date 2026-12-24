@@ -147,6 +147,6 @@ The longest way down has 298 steps. It starts at a polynomial, goes through circ
 
 I am [a platonist about mathematics]({{ '/thoughts/found-not-made/' | relative_url }}), and this does not prove me right. A machine can tell you that a proof is correct and what it assumes. It cannot tell you why the diagonal is beautiful.
 
-The proofs are from [mathlib](https://github.com/leanprover-community/mathlib4), version 4.37.1. I counted every constant that a proof uses, directly or not. Definitions, lemmas, types and small steps that Lean made for itself all count as one. Lawvere’s paper is [here](http://www.tac.mta.ca/tac/reprints/articles/15/tr15abs.html). Made with AI assistance (Claude), December 2026.
+The proofs are from [mathlib](https://github.com/leanprover-community/mathlib4), version 4.37.1. I counted every constant that a proof uses, directly or not. Definitions, lemmas, types and small steps that Lean made for itself all count as one. Lawvere’s paper is [here](http://www.tac.mta.ca/tac/reprints/articles/15/tr15abs.html). December 2026.
 
 </div>

@@ -7812,7 +7812,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-note" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_note" data-mime-type="text/markdown">
 <p><em>24 of the 30 cells that ran are not in this notebook (1 failed).</em></p>
 </div>
 </div>
@@ -7823,8 +7823,8 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-note" data-mime-type="text/markdown">
-<p>Claude wrote this code. Read it before you run it.</p>
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_note" data-mime-type="text/markdown">
+<p>Read this code before you run it.</p>
 </div>
 </div>
 </div>
@@ -8011,7 +8011,7 @@ Guangdong          6.7 coastal, sea salt           Guangdong                    
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-session" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_session" data-mime-type="text/markdown">
 <p><em>A separate Python from here: the variables above aren't in it.</em></p>
 </div>
 </div>
@@ -8097,11 +8097,8 @@ Guangdong          6.7 coastal, sea salt           Guangdong                    
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span><span class="o">,</span><span class="w"> </span><span class="nn">glob</span>
-<span class="k">try</span><span class="p">:</span>  <span class="c1"># load Claude Science's figure helpers</span>
-    <span class="n">exec</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"CS_PLUGINS"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"/claude-science/skills/sci-core-figure-style/kernel.py"</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
-<span class="k">except</span> <span class="p">(</span><span class="ne">KeyError</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"figure helpers not loaded"</span><span class="p">)</span>
-    <span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
+<span class="c1"># The figures shown here used a few extra style helpers. These stand-ins keep matplotlib's own look.</span>
+<span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span><span class="o">,</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span><span class="o">,</span><span class="w"> </span><span class="nn">geopandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">gpd</span><span class="o">,</span><span class="w"> </span><span class="nn">warnings</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.patches</span><span class="w"> </span><span class="kn">import</span> <span class="n">Rectangle</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.lines</span><span class="w"> </span><span class="kn">import</span> <span class="n">Line2D</span>
@@ -8152,7 +8149,6 @@ Guangdong          6.7 coastal, sea salt           Guangdong                    
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>layout check: 7.35 in wide (target 7.2 in); nothing found
-saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_0.png
 </pre>
 </div>
 </div>
@@ -8188,7 +8184,7 @@ saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_0.png
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-session" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_session" data-mime-type="text/markdown">
 <p><em>Back in the earlier Python, with its variables.</em></p>
 </div>
 </div>
@@ -8202,11 +8198,8 @@ saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_0.png
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<span class="k">try</span><span class="p">:</span>  <span class="c1"># load Claude Science's figure helpers</span>
-    <span class="n">exec</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"CS_PLUGINS"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"/claude-science/skills/sci-core-figure-style/kernel.py"</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
-<span class="k">except</span> <span class="p">(</span><span class="ne">KeyError</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"figure helpers not loaded"</span><span class="p">)</span>
-    <span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
+<span class="c1"># The figures shown here used a few extra style helpers. These stand-ins keep matplotlib's own look.</span>
+<span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <span class="n">apply_figure_style</span><span class="p">(</span><span class="n">sizes</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">7</span><span class="p">))</span>
 <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">401</span><span class="p">);</span> <span class="n">B</span> <span class="o">=</span> <span class="mf">0.62</span><span class="p">;</span> <span class="n">p0</span><span class="p">,</span> <span class="n">kappa</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span>
@@ -8258,7 +8251,6 @@ saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_0.png
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>chili share just inside Huai side vs just inside Yue side: 0.689 0.579
 layout check: 6.35 in wide (target 7.2 in); nothing found
-saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_a.png crop_b.png
 </pre>
 </div>
 </div>
@@ -8293,7 +8285,7 @@ saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_a.png 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-session" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_session" data-mime-type="text/markdown">
 <p><em>Back in the earlier Python, with its variables.</em></p>
 </div>
 </div>
@@ -8362,7 +8354,7 @@ leave one province out: 0.560 (without Shandong) to 0.763 (without Anhui)
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_claude-science-caption" data-mime-type="text/markdown">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput celltag_caption" data-mime-type="text/markdown">
 <h4 id="Pilot-figure-as-one-self-contained-cell"><code>Pilot figure as one self-contained cell</code><a class="anchor-link" href="#Pilot-figure-as-one-self-contained-cell">¶</a></h4>
 </div>
 </div>
@@ -8376,11 +8368,8 @@ leave one province out: 0.560 (without Shandong) to 0.763 (without Anhui)
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<span class="k">try</span><span class="p">:</span>  <span class="c1"># load Claude Science's figure helpers</span>
-    <span class="n">exec</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"CS_PLUGINS"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"/claude-science/skills/sci-core-figure-style/kernel.py"</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
-<span class="k">except</span> <span class="p">(</span><span class="ne">KeyError</span><span class="p">,</span> <span class="ne">OSError</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"figure helpers not loaded"</span><span class="p">)</span>
-    <span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
+<span class="c1"># The figures shown here used a few extra style helpers. These stand-ins keep matplotlib's own look.</span>
+<span class="n">apply_figure_style</span> <span class="o">=</span> <span class="n">set_frame</span> <span class="o">=</span> <span class="n">panel_letter</span> <span class="o">=</span> <span class="n">goodness_arrow</span> <span class="o">=</span> <span class="n">check_figure</span> <span class="o">=</span> <span class="n">render_check</span> <span class="o">=</span> <span class="n">panel_crops</span> <span class="o">=</span> <span class="k">lambda</span> <span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">k</span><span class="p">:</span> <span class="p">{}</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span><span class="o">,</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span><span class="o">,</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib.ticker</span><span class="w"> </span><span class="kn">import</span> <span class="n">FixedLocator</span><span class="p">,</span> <span class="n">NullLocator</span>
 <span class="n">apply_figure_style</span><span class="p">(</span><span class="n">sizes</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">7</span><span class="p">))</span>
@@ -8450,7 +8439,6 @@ leave one province out: 0.560 (without Shandong) to 0.763 (without Anhui)
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>layout check: 7.05 in wide (target 7.2 in); nothing found
-saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_a.png crop_b.png
 </pre>
 </div>
 </div>
@@ -8476,7 +8464,7 @@ saved in /root/claude-science-work/claude-042486f3/.cache: whole.png crop_a.png 
 <li>Being far from the salt districts is almost the same as being inland, and Lan (2001) explains the spicy zone by damp, sunless winters. Twelve provinces cannot separate the two.</li>
 </ul>
 <p><strong>Next:</strong> before any chili data, show that the legal salt border changed the delivered price. Start with the Jiangxi segment of the Huai–Guangdong border (Wan'an against Xingguo and Gan county): dated assignments, deliveries and prices on both sides. Then inventory gazetteer editions on both sides, counting copied passages once.</p>
-<p><em>Running this notebook elsewhere:</em> the figure cells try to load Claude Science's figure-style helpers and fall back to plain matplotlib if they are missing; the figures then keep matplotlib's default look.</p>
+<p><em>Running this notebook elsewhere:</em> the figures shown here were drawn with a few extra style helpers that are not included; without them they keep matplotlib's default look.</p>
 </div>
 </div>
 </div>

@@ -168,6 +168,6 @@ $$
 
 In words, the needles hardly overlap at all. The needles of a Kakeya set, one for each direction, satisfy the condition, and the theorem follows. [The paper](https://arxiv.org/abs/2502.17655) has 127 pages, and [Tao explains the idea](https://terrytao.wordpress.com/2025/02/25/the-three-dimensional-kakeya-conjecture-after-wang-and-zahl/) in a few. In four dimensions nobody knows the answer.
 
-The history is from [a survey of Wang’s work](https://arxiv.org/abs/2609.40161) and from [a survey of the conjecture](https://arxiv.org/abs/2512.09397). The slides in the trees come from a numerical search, so perhaps there are slightly better ones. Made with AI assistance (Claude), December 2026.
+The history is from [a survey of Wang’s work](https://arxiv.org/abs/2609.40161) and from [a survey of the conjecture](https://arxiv.org/abs/2512.09397). The slides in the trees come from a numerical search, so perhaps there are slightly better ones. December 2026.
 
 </div>

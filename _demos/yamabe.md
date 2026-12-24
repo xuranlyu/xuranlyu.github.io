@@ -201,6 +201,6 @@ shapes. I like that the number of solutions of a differential equation is just t
 
 The button follows the flow of Richard Hamilton, $$\partial_t g=-(S-\bar S)\,g$$, where $$\bar S$$ is the mean of $$S$$. The price never goes up. On spaces like this one it always arrives, which [Rugang Ye proved in 1994](https://doi.org/10.4310/jdg/1214454674). He is not the Ye of [the other page]({{ '/demos/fano/' | relative_url }}). If you start with two beads and pull at one of them, it eats the other.
 
-I learned about this equation in Mark Stern’s course on elliptic equations in the autumn of 2026. The history is in the survey by [John Lee and Thomas Parker](https://doi.org/10.1090/S0273-0979-1987-15514-5), and what came later is in [the one by Simon Brendle and Fernando Marques](https://arxiv.org/abs/1010.4960). Written with AI assistance (Claude), December 2026.
+I learned about this equation in Mark Stern’s course on elliptic equations in the autumn of 2026. The history is in the survey by [John Lee and Thomas Parker](https://doi.org/10.1090/S0273-0979-1987-15514-5), and what came later is in [the one by Simon Brendle and Fernando Marques](https://arxiv.org/abs/1010.4960). December 2026.
 
 </div>

@@ -28,7 +28,7 @@ The word _invariant_ sounds a little like Plato to me. Everything moves, and som
 
 Two rooms are always there, $$\{0\}$$ and the whole space. A complex matrix of size two or more always has another one, the line through an eigenvector. Does every bounded operator on $$\ell^2$$, the space of square-summable sequences, have another closed one? This is the invariant subspace problem. John von Neumann proved a special case in the 1930s, and in October 2026 the question was still open.
 
-In November the answer came, and it is no. There is a $$T$$ on $$\ell^2$$ that has only the two rooms that everybody has. I should say who found it. [The paper](https://hexagonmath.org/2612.00240v1) is by Claude, the AI that also helped me to write this page. The proof has been checked in Lean. Terence Tao has written [35 pages](https://arxiv.org/abs/2612.21477) to explain it, and Catalin Badea has [built more such operators](https://arxiv.org/abs/2612.11974) with a proof that does not rely on the first one. As far as I know, no journal has refereed any of this yet. In what follows I take it to be correct.
+In November the answer came, and it is no. There is a $$T$$ on $$\ell^2$$ that has only the two rooms that everybody has. I should say who found it. [The paper](https://hexagonmath.org/2612.00240v1) is by an AI, Claude. The proof has been checked in Lean. Terence Tao has written [35 pages](https://arxiv.org/abs/2612.21477) to explain it, and Catalin Badea has [built more such operators](https://arxiv.org/abs/2612.11974) with a proof that does not rely on the first one. As far as I know, no journal has refereed any of this yet. In what follows I take it to be correct.
 
 Now take the sentence that was proved.
 
@@ -96,6 +96,6 @@ Karl Popper comes close to this. For him people made the numbers, but once they 
 
 My other reasons are in [Found, not made]({{ '/thoughts/found-not-made/' | relative_url }}), and so is the question that I cannot answer. If $$T$$ is not in space and time, how could anybody find out about it, a person or a machine?
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </article>

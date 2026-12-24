@@ -50,6 +50,6 @@ Caffeine is one substance, and coffee has hundreds. People say that the sour one
 
 That is what I like about it. There are five rituals with their own pots and their own opinions, and under all of them is a ball that loses heat.
 
-The grain sizes are from the [Honest Coffee Guide](https://honestcoffeeguide.com/guides/coffee-grind-size-chart/), and the times are the ones that people commonly recommend. The effect of temperature is from [a Brazilian study](https://repositorio.unesp.br/entities/publication/d83211f4-e442-4908-99e1-fb3cb6285b71). Real grains are not balls, and a real grinder makes all sizes at once. Written with AI assistance (Claude), December 2026.
+The grain sizes are from the [Honest Coffee Guide](https://honestcoffeeguide.com/guides/coffee-grind-size-chart/), and the times are the ones that people commonly recommend. The effect of temperature is from [a Brazilian study](https://repositorio.unesp.br/entities/publication/d83211f4-e442-4908-99e1-fb3cb6285b71). Real grains are not balls, and a real grinder makes all sizes at once. December 2026.
 
 </article>

@@ -293,7 +293,7 @@ But look at Hardy’s three words again. What is unexpected depends on what I kn
 
 The hard question stays open, the one from [Found, not made]({{ '/thoughts/found-not-made/' | relative_url }}). If these things are not in space and time, how can we know anything about them? I have no answer. I find it remarkable that this framework exists, and that we are able to understand it.
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </article>
 

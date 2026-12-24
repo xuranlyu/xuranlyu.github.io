@@ -96,7 +96,7 @@ math: true
       <li><a class="text-link" href="{{ '/assets/mackinnon/notebook.html' | relative_url }}">Notebook (HTML)</a> · <a class="text-link" href="https://github.com/xuranlyu/xuranlyu.github.io/blob/main/assets/mackinnon/mackinnon_replication.ipynb">Notebook (.ipynb, on GitHub)</a></li>
       <li><a class="text-link" href="{{ '/assets/mackinnon/data/experiment_quantiles.csv' | relative_url }}" download>The 650 experiment quantiles (CSV)</a> · <a class="text-link" href="{{ '/assets/mackinnon/data/response_surface.json' | relative_url }}" download>Fitted coefficients (JSON)</a></li>
     </ul>
-    <p>David Ye suggested this exercise. Written with AI assistance (Claude). Comments are welcome.</p>
+    <p>David Ye suggested this exercise. Comments are welcome.</p>
   </div>
 </section>
 

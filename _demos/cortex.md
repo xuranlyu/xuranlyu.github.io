@@ -111,6 +111,6 @@ That is an open argument. A [2023 paper in _Nature_](https://www.nature.com/arti
 
 ## The surface
 
-The mesh is a population average, not one person’s brain. It is the fsLR-32k template from the [code and data of the _Nature_ paper](https://github.com/NSBLab/BrainEigenmodes). The story of 1910 is told in [_112 years of listening to Riemannian manifolds_](https://arxiv.org/abs/2406.18369). The solver, the viewer and the renders were made for this page with Claude.
+The mesh is a population average, not one person’s brain. It is the fsLR-32k template from the [code and data of the _Nature_ paper](https://github.com/NSBLab/BrainEigenmodes). The story of 1910 is told in [_112 years of listening to Riemannian manifolds_](https://arxiv.org/abs/2406.18369). The solver, the viewer and the renders were made for this page.
 
 </div>

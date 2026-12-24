@@ -168,6 +168,6 @@ Do not trust the faint arc above the ring in both pictures. The array has large 
 
 ## Sources
 
-The data are the [first M87 release of the Event Horizon Telescope](https://github.com/eventhorizontelescope/2019-D01-01), which is in the public domain. The choice of terms to minimise follows the ideas in the collaboration’s [paper on imaging](https://arxiv.org/abs/1906.11241). The story follows [_Physics Today_](https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole). The program is new and was written for this page with Claude. The measurements in the interactive figure have had their station errors removed with the help of the finished picture, so that figure explains the picture and is not independent evidence for it.
+The data are the [first M87 release of the Event Horizon Telescope](https://github.com/eventhorizontelescope/2019-D01-01), which is in the public domain. The choice of terms to minimise follows the ideas in the collaboration’s [paper on imaging](https://arxiv.org/abs/1906.11241). The story follows [_Physics Today_](https://physicstoday.aip.org/news/what-it-took-to-capture-a-black-hole). The program is new and was written for this page. The measurements in the interactive figure have had their station errors removed with the help of the finished picture, so that figure explains the picture and is not independent evidence for it.
 
 </div>

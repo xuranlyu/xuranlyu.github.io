@@ -107,6 +107,6 @@ The bright layers are the densest material, which in a tooth is enamel. The soft
 
 ## Sources
 
-The scan is a test file of the open software [TomoPy](https://github.com/tomopy/tomopy) from Argonne National Laboratory. It holds one thin slice, so there is no whole tooth to turn around. The story follows [Cormack’s Nobel lecture](https://www.nobelprize.org/uploads/2018/06/cormack-lecture.pdf), the [Nobel Prize site](https://www.nobelprize.org/prizes/medicine/1979/perspectives/) and a [history of the first scan](https://pmc.ncbi.nlm.nih.gov/articles/PMC8555965). The reconstruction and the page were made with Claude.
+The scan is a test file of the open software [TomoPy](https://github.com/tomopy/tomopy) from Argonne National Laboratory. It holds one thin slice, so there is no whole tooth to turn around. The story follows [Cormack’s Nobel lecture](https://www.nobelprize.org/uploads/2018/06/cormack-lecture.pdf), the [Nobel Prize site](https://www.nobelprize.org/prizes/medicine/1979/perspectives/) and a [history of the first scan](https://pmc.ncbi.nlm.nih.gov/articles/PMC8555965).
 
 </div>

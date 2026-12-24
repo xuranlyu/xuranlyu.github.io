@@ -95,6 +95,6 @@ It was too slow for the real toys, and the anchor is only one reason. The chain 
 
 ## Sources
 
-The table comes from the package [DriftMLP](https://github.com/MikeOMa/DriftMLP) by Michael O’Malley and his coauthors ([paper](https://arxiv.org/abs/2002.07774)), who built it from the buoys of NOAA’s [Global Drifter Program](https://www.aoml.noaa.gov/phod/gdp/). The coastline is from [Natural Earth](https://www.naturalearthdata.com/). The story follows [Scientific American](https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/) and [Wikipedia](https://en.wikipedia.org/wiki/Friendly_Floatees_spill). The analysis and the page were made with Claude.
+The table comes from the package [DriftMLP](https://github.com/MikeOMa/DriftMLP) by Michael O’Malley and his coauthors ([paper](https://arxiv.org/abs/2002.07774)), who built it from the buoys of NOAA’s [Global Drifter Program](https://www.aoml.noaa.gov/phod/gdp/). The coastline is from [Natural Earth](https://www.naturalearthdata.com/). The story follows [Scientific American](https://www.scientificamerican.com/blog/guest-blog/how-does-a-floating-plastic-duckie-end-up-where-it-does/) and [Wikipedia](https://en.wikipedia.org/wiki/Friendly_Floatees_spill).
 
 </div>

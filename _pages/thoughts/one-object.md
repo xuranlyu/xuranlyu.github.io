@@ -68,6 +68,6 @@ It is still a model. Somebody who believes that the future does not exist yet ca
 
 I prefer the complete object because it needs less. There is one function, and what somebody knows at time $$t$$ is its restriction to $$[0,t]$$. In the other picture you need a new world at every moment and something that turns one into the next. And I am [a platonist about mathematics](/thoughts/found-not-made/) anyway. I do not think that the end of the path waits for anybody to get there.
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </article>

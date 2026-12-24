@@ -155,7 +155,7 @@ The computer needs seven thousandths of a second for all 207 prices. That is why
 
 So a wave in a price is usually made by the person who looks for it. Where Fourier analysis earns its money, nobody sees a wave at all.
 
-The daily market returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), from July 1926 to October 2026, and the rule starts in May 1933 because it needs eight years of history. The hourly Bitcoin data are from [Binance](https://data.binance.vision/). Nothing here is advice. Written with AI assistance (Claude), December 2026.
+The daily market returns are from [Kenneth French’s library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), from July 1926 to October 2026, and the rule starts in May 1933 because it needs eight years of history. The hourly Bitcoin data are from [Binance](https://data.binance.vision/). Nothing here is advice. December 2026.
 
 </article>
 

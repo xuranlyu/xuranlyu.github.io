@@ -229,7 +229,7 @@ You can take the end as a trick. The word 安 asks “how”, and it can also as
 - [Platonism in the Philosophy of Mathematics](https://plato.stanford.edu/entries/platonism-mathematics/), for Benacerraf and Field
 - [莊子·秋水](https://zh.wikisource.org/zh-hant/%E8%8E%8A%E5%AD%90/%E7%A7%8B%E6%B0%B4), the whole chapter
 
-Written with AI assistance (Claude), December 2026.
+December 2026.
 
 </article>
 
