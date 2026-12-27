@@ -5,7 +5,7 @@ nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory, probability and elliptic PDE, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
+description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory, probability, elliptic PDE and analytic torsion, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -61,6 +61,17 @@ chapters:
     <a class="text-link" href="{{ '/assets/pdf/probability-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
   </div>
   <div class="art blue"><img src="{{ '/assets/profile/figures/probability/winprob-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+</section>
+
+<section class="feature ruled" id="analytic-torsion">
+  <div>
+    <p class="eyebrow">Fall 2026 · 68 pages · PDF</p>
+    <h2>Analytic torsion</h2>
+    <p>My notes from a minicourse by Professor Mark Stern at Duke (Math 790). They start with two spaces that homology cannot tell apart, and end with the theorem of Cheeger and Müller: the eigenvalues of the Laplacian can. There are 48 pictures.</p>
+    <p class="actions"><a class="primary" href="{{ '/notes/analytic-torsion/' | relative_url }}">Look inside <span>→</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/torsion-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+  </div>
+  <div class="art green"><img src="{{ '/assets/profile/figures/torsion/hyperbolic-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
 </section>
 
 <section class="feature ruled" id="time-series">
