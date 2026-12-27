@@ -15,6 +15,12 @@ description: Essays by Xuran Lyu on questions from econometrics, economics, hist
 <section class="ruled">
   <div class="entries">
     <article>
+      <p class="meta">December 2026 · Probability · Interactive</p>
+      <h3><a href="{{ '/thoughts/one-number/' | relative_url }}">One number from a whole path</a></h3>
+      <p>How large is a random walk? Donsker’s theorem answers for the whole path. If you want one number, waves and coins are enough.</p>
+      <a class="text-link" href="{{ '/thoughts/one-number/' | relative_url }}">Read and toss the coins <span>→</span></a>
+    </article>
+    <article>
       <p class="meta">December 2026 · Epistemology · Interactive</p>
       <h3><a href="{{ '/notes/epistemology/' | relative_url }}">Notes on epistemology</a></h3>
       <p>What do you have when you know something, and not only believe it? Eleven short notes, from Plato’s road to Larissa to Zhuangzi’s fish.</p>
