@@ -5,7 +5,7 @@ nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory and elliptic PDE, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
+description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory, probability and elliptic PDE, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -50,6 +50,17 @@ chapters:
     <a class="text-link" href="{{ '/assets/pdf/elliptic-pde-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
   </div>
   <div class="art clay"><img src="{{ '/assets/profile/figures/elliptic/sandwich-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+</section>
+
+<section class="feature ruled" id="probability">
+  <div>
+    <p class="eyebrow">Fall 2026 · 85 pages · PDF</p>
+    <h2>Probability</h2>
+    <p>My notes from Math 340/740 at Duke, with Professor James Nolen. They go from counting and coin tosses to the central limit theorem, the laws of large numbers and Markov chains, with 64 pictures along the way.</p>
+    <p class="actions"><a class="primary" href="{{ '/notes/probability/' | relative_url }}">Look inside <span>→</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/probability-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+  </div>
+  <div class="art blue"><img src="{{ '/assets/profile/figures/probability/winprob-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
 </section>
 
 <section class="feature ruled" id="time-series">
