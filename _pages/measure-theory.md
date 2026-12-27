@@ -2,7 +2,7 @@
 layout: academic
 title: Measure theory
 permalink: /notes/measure-theory/
-description: Xuran Lyu’s notes on measure theory from Math 631 at Duke, 114 pages with 103 pictures.
+description: Xuran Lyu’s notes on measure theory from Math 631 at Duke, 141 pages with 126 pictures.
 math: true
 pictures:
   - [
@@ -23,7 +23,7 @@ pictures:
     ]
   - [
       averages,
-      37,
+      38,
       1000,
       848,
       "Averages of an interval as a surface, with a curve on the back wall",
@@ -39,7 +39,7 @@ pictures:
     ]
   - [
       corner,
-      41,
+      42,
       1800,
       728,
       "A step function with its integral, and a surface that is torn at one corner",
@@ -74,7 +74,7 @@ pictures:
     ]
   - [
       conv-surface,
-      84,
+      85,
       1000,
       716,
       "A blue surface with a smooth orange curve on the wall behind it",
@@ -82,7 +82,7 @@ pictures:
     ]
   - [
       torus2d,
-      91,
+      92,
       1800,
       513,
       "Three wavy surfaces that come closer and closer to a flower shape",
@@ -105,10 +105,10 @@ pictures:
       "A blue hill over the complex plane with a rectangle drawn on it",
       "The Gaussian over the complex plane, and the contour that gives its Fourier transform.",
     ]
-  - [heat, 97, 1000, 793, "Three blocks that melt into a smooth hill", "The heat equation. The blocks become smooth at once."]
+  - [heat, 98, 1000, 793, "Three blocks that melt into a smooth hill", "The heat equation. The blocks become smooth at once."]
   - [
       unfair,
-      113,
+      114,
       1000,
       851,
       "A steep surface between two flat parts, with a black line across it",
@@ -116,45 +116,108 @@ pictures:
     ]
   - [
       condexp,
-      109,
+      110,
       1800,
       519,
       "A wavy surface and three versions of it made of blocks",
       "Conditional expectation. The less we know, the larger the blocks.",
       wide,
     ]
+  - [
+      normal-rot,
+      121,
+      1000,
+      934,
+      "A bell over a plane, with a cloud of points under it",
+      "Two independent normal variables. The cloud does not know where the axes are.",
+    ]
+  - [
+      inversion-kernel,
+      125,
+      1000,
+      854,
+      "A surface that becomes a plateau with ripples at its edges",
+      "How one gets a law back from its characteristic function. With more frequencies the surface becomes the indicator of an interval.",
+    ]
+  - [
+      sphere,
+      129,
+      1800,
+      719,
+      "Two spheres, one with a strip from pole to pole, one with a strip around the equator",
+      "Two families of thin strips. They give two different answers to the question where a random point on a great circle is.",
+      wide,
+    ]
+  - [
+      bm-density,
+      130,
+      1000,
+      791,
+      "Many irregular paths on a floor, with four bell curves standing over them",
+      "Brownian paths, and the densities of $$B_t$$ over them.",
+    ]
+  - [
+      levy-levels,
+      133,
+      1000,
+      822,
+      "Ten graphs, one behind the other, that become rougher and rougher",
+      "One Brownian path as it is built, from a straight line to level 9.",
+    ]
+  - [
+      hitting,
+      139,
+      1000,
+      823,
+      "A surface with a very high peak in one corner",
+      "When does a Brownian path reach the level $$a$$ for the first time? Almost surely it does, but the expected time is infinite.",
+    ]
+  - [
+      killed,
+      140,
+      1000,
+      776,
+      "A hill of heat next to a transparent wall",
+      "The Brownian paths that have not touched the wall. The density is $$0$$ there, and mass gets lost.",
+    ]
 sections:
-  - [1, Why a new integral]
-  - [3, Outer measure]
-  - [6, A set that cannot be measured]
-  - [8, σ-algebras]
-  - [10, Measurable functions]
-  - [16, Measures]
-  - [18, Lebesgue measure]
-  - [21, The Cantor set]
-  - [26, The integral]
-  - [30, Limits and integrals]
-  - [34, Approximation in L¹]
-  - [36, The maximal function]
-  - [39, Differentiation of integrals]
-  - [42, Product measures]
-  - [47, Double integrals]
-  - [51, Lᵖ spaces]
-  - [55, Completeness]
-  - [57, Convergence in measure]
-  - [59, Dual spaces]
-  - [60, Inner products and Hilbert spaces]
-  - [68, Real and complex measures]
-  - [75, The Radon–Nikodym theorem]
-  - [79, Measures on the line]
-  - [84, Convolution and smooth approximation]
-  - [88, Fourier series]
-  - [92, The Fourier transform]
-  - [97, Probability]
-  - [101, Laws of large numbers]
-  - [104, The zero–one law]
-  - [107, Conditional expectation]
-  - [110, Martingales]
+  - [2, "Why a new integral", "Aug 25"]
+  - [4, "Outer measure", "Aug 25"]
+  - [7, "A set that cannot be measured", "Aug 27"]
+  - [8, "σ-algebras", "Aug 27"]
+  - [10, "Measurable functions", "Aug 27, Sep 1 and 3"]
+  - [17, "Measures", "Sep 3"]
+  - [18, "Lebesgue measure", "Sep 3 and 8"]
+  - [21, "The Cantor set", "Sep 8"]
+  - [26, "The integral", "Sep 15"]
+  - [31, "Limits and integrals", "Sep 15 and 17"]
+  - [35, "Approximation in L¹", "Sep 17 and 22"]
+  - [37, "The maximal function", "Sep 22"]
+  - [40, "Differentiation of integrals", "Sep 22 and 24"]
+  - [43, "Product measures", "Sep 24 and 29"]
+  - [47, "Double integrals", "Oct 1 and 6"]
+  - [51, "Lᵖ spaces", "Oct 15"]
+  - [56, "Completeness", "Oct 20"]
+  - [57, "Convergence in measure", "Oct 20 and 22"]
+  - [59, "Dual spaces", "Oct 22"]
+  - [60, "Inner products and Hilbert spaces", "Oct 22, 27 and 29"]
+  - [68, "Real and complex measures", "Nov 3 and 5"]
+  - [76, "The Radon–Nikodym theorem", "Nov 10"]
+  - [80, "Measures on the line", "Nov 12"]
+  - [84, "Convolution and smooth approximation", "Nov 12 and 17"]
+  - [88, "Fourier series", "Nov 17 and 19"]
+  - [93, "The Fourier transform", "Nov 19"]
+  - [98, "Probability", "Nov 24"]
+  - [102, "Laws of large numbers", "Dec 1"]
+  - [105, "The zero–one law", "Dec 1"]
+  - [108, "Conditional expectation", "Dec 3"]
+  - [111, "Martingales", "Dec 3"]
+  - [115, "Famous laws", ""]
+  - [121, "Characteristic functions", ""]
+  - [127, "Conditional densities", ""]
+  - [129, "Brownian motion", ""]
+  - [133, "What Brownian paths look like", ""]
+  - [136, "Reflection, barriers and heat", ""]
 ---
 
 {% assign book = '/assets/pdf/measure-theory-long.pdf' | relative_url %}
@@ -171,17 +234,18 @@ sections:
   .plates figcaption { margin-top: 0.9rem; max-width: 40rem; }
   [data-theme="dark"] .plates figure > a { background: #f4f4f1; padding: 1rem; }
   .toc-cols { columns: 2; column-gap: clamp(1.5rem, 4vw, 3.4rem); padding: 0; margin: 1.4rem 0 0; list-style: none; }
-  .toc-cols li { display: grid; grid-template-columns: 2.2rem 1fr; padding-block: 0.32rem; break-inside: avoid; }
-  .toc-cols .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .toc-cols li { display: grid; grid-template-columns: 2.2rem 1fr auto; column-gap: 0.6rem; align-items: baseline; padding-block: 0.32rem; break-inside: avoid; }
+  .toc-cols .n, .toc-cols .d { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .toc-cols .d { font-size: 0.82em; }
   .inside { padding-bottom: var(--section); }
   @media (max-width: 640px) { .plates, .toc-cols { grid-template-columns: 1fr; columns: 1; } }
 </style>
 
 <header class="page-head">
   <h1>Measure theory</h1>
-  <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They start with the length of a set and end with martingales.</p>
+  <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They start with the length of a set and end with Brownian motion.</p>
   <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a> <a class="text-link" href="{{ short }}">Short version <span>↗</span></a></p>
-  <p class="meta">Fall 2026 · 114 pages, 103 pictures · short version 39 pages</p>
+  <p class="meta">Fall 2026 · 141 pages, 126 pictures · short version 40 pages</p>
 </header>
 
 <div class="plates ruled">
@@ -195,9 +259,10 @@ sections:
 
 <section class="inside ruled">
   <h2>Sections</h2>
+  <p>The dates are the days of the lectures. The last six sections were not part of the course.</p>
   <ol class="toc-cols">
     {% for s in page.sections %}
-      <li><span class="n">{{ forloop.index }}</span><a href="{{ book }}#page={{ s[0] }}">{{ s[1] }}</a></li>
+      <li><span class="n">{{ forloop.index }}</span><a href="{{ book }}#page={{ s[0] }}">{{ s[1] }}</a><span class="d">{{ s[2] }}</span></li>
     {% endfor %}
   </ol>
 </section>
