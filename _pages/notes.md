@@ -31,9 +31,9 @@ chapters:
 
 <section class="feature ruled" id="measure-theory">
   <div>
-    <p class="eyebrow">Fall 2026 · 111 pages · PDF</p>
+    <p class="eyebrow">Fall 2026 · 114 pages · PDF</p>
     <h2>Measure theory</h2>
-    <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They go from outer measure to the Radon–Nikodym theorem, Fourier analysis, and martingales, with 101 pictures along the way.</p>
+    <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They go from outer measure to the Radon–Nikodym theorem, Fourier analysis, and martingales, with 103 pictures along the way.</p>
     <p class="actions"><a class="primary" href="{{ '/notes/measure-theory/' | relative_url }}">Look inside <span>→</span></a>
     <a class="text-link" href="{{ '/assets/pdf/measure-theory-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a>
     <a class="text-link" href="{{ '/assets/pdf/measure-theory.pdf' | relative_url }}">Short version, 39 pages <span>↗</span></a></p>

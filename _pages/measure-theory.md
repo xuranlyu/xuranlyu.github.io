@@ -2,7 +2,7 @@
 layout: academic
 title: Measure theory
 permalink: /notes/measure-theory/
-description: Xuran Lyu’s notes on measure theory from Math 631 at Duke, 111 pages with 101 pictures.
+description: Xuran Lyu’s notes on measure theory from Math 631 at Duke, 114 pages with 103 pictures.
 math: true
 pictures:
   - [
@@ -15,7 +15,7 @@ pictures:
     ]
   - [
       devil,
-      22,
+      24,
       1000,
       938,
       "A stepped surface that climbs to one corner of a square",
@@ -23,7 +23,7 @@ pictures:
     ]
   - [
       averages,
-      36,
+      37,
       1000,
       848,
       "Averages of an interval as a surface, with a curve on the back wall",
@@ -31,15 +31,24 @@ pictures:
     ]
   - [
       xy,
-      46,
+      49,
       1000,
       701,
       "A surface with a high mountain and a deep valley at one corner",
       "$$(x-y)/(x+y)^3$$. Integrate in one order and you get $$\\tfrac12$$, in the other order $$-\\tfrac12$$.",
     ]
   - [
+      corner,
+      41,
+      1800,
+      728,
+      "A step function with its integral, and a surface that is torn at one corner",
+      "Left: a function and its integral, which has a corner. Right: the averages over $$(-s,t)$$. Along the diagonal they are all 0, but the derivative at the corner does not exist.",
+      wide,
+    ]
+  - [
       layercake,
-      48,
+      51,
       1800,
       771,
       "Two hills, and next to them the same hills as a stack of flat layers",
@@ -48,7 +57,7 @@ pictures:
     ]
   - [
       balls,
-      49,
+      52,
       1800,
       492,
       "A star, an octahedron, a sphere, a rounded cube and a cube",
@@ -57,7 +66,7 @@ pictures:
     ]
   - [
       hahn,
-      72,
+      75,
       1000,
       990,
       "A wavy surface over a plane that is cut into blue and orange parts",
@@ -65,7 +74,7 @@ pictures:
     ]
   - [
       conv-surface,
-      82,
+      84,
       1000,
       716,
       "A blue surface with a smooth orange curve on the wall behind it",
@@ -73,7 +82,7 @@ pictures:
     ]
   - [
       torus2d,
-      89,
+      91,
       1800,
       513,
       "Three wavy surfaces that come closer and closer to a flower shape",
@@ -82,7 +91,7 @@ pictures:
     ]
   - [
       partials,
-      89,
+      92,
       1000,
       771,
       "Many wavy curves, one behind the other, that approach a square wave",
@@ -90,16 +99,16 @@ pictures:
     ]
   - [
       gauss-contour,
-      92,
+      95,
       1000,
       779,
       "A blue hill over the complex plane with a rectangle drawn on it",
       "The Gaussian over the complex plane, and the contour that gives its Fourier transform.",
     ]
-  - [heat, 95, 1000, 793, "Three blocks that melt into a smooth hill", "The heat equation. The blocks become smooth at once."]
+  - [heat, 97, 1000, 793, "Three blocks that melt into a smooth hill", "The heat equation. The blocks become smooth at once."]
   - [
       unfair,
-      111,
+      113,
       1000,
       851,
       "A steep surface between two flat parts, with a black line across it",
@@ -107,7 +116,7 @@ pictures:
     ]
   - [
       condexp,
-      106,
+      109,
       1800,
       519,
       "A wavy surface and three versions of it made of blocks",
@@ -120,32 +129,32 @@ sections:
   - [6, A set that cannot be measured]
   - [8, σ-algebras]
   - [10, Measurable functions]
-  - [15, Measures]
-  - [16, Lebesgue measure]
-  - [19, The Cantor set]
-  - [24, The integral]
-  - [29, Limits and integrals]
-  - [33, Approximation in L¹]
-  - [35, The maximal function]
-  - [38, Differentiation of integrals]
-  - [40, Product measures]
-  - [44, Double integrals]
-  - [48, Lᵖ spaces]
-  - [53, Completeness]
-  - [54, Convergence in measure]
-  - [56, Dual spaces]
-  - [57, Inner products and Hilbert spaces]
-  - [65, Real and complex measures]
-  - [73, The Radon–Nikodym theorem]
-  - [77, Measures on the line]
-  - [81, Convolution and smooth approximation]
-  - [85, Fourier series]
-  - [90, The Fourier transform]
-  - [95, Probability]
-  - [99, Laws of large numbers]
-  - [102, The zero–one law]
-  - [105, Conditional expectation]
-  - [107, Martingales]
+  - [16, Measures]
+  - [18, Lebesgue measure]
+  - [21, The Cantor set]
+  - [26, The integral]
+  - [30, Limits and integrals]
+  - [34, Approximation in L¹]
+  - [36, The maximal function]
+  - [39, Differentiation of integrals]
+  - [42, Product measures]
+  - [47, Double integrals]
+  - [51, Lᵖ spaces]
+  - [55, Completeness]
+  - [57, Convergence in measure]
+  - [59, Dual spaces]
+  - [60, Inner products and Hilbert spaces]
+  - [68, Real and complex measures]
+  - [75, The Radon–Nikodym theorem]
+  - [79, Measures on the line]
+  - [84, Convolution and smooth approximation]
+  - [88, Fourier series]
+  - [92, The Fourier transform]
+  - [97, Probability]
+  - [101, Laws of large numbers]
+  - [104, The zero–one law]
+  - [107, Conditional expectation]
+  - [110, Martingales]
 ---
 
 {% assign book = '/assets/pdf/measure-theory-long.pdf' | relative_url %}
@@ -172,7 +181,7 @@ sections:
   <h1>Measure theory</h1>
   <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They start with the length of a set and end with martingales.</p>
   <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a> <a class="text-link" href="{{ short }}">Short version <span>↗</span></a></p>
-  <p class="meta">Fall 2026 · 111 pages, 101 pictures · short version 39 pages</p>
+  <p class="meta">Fall 2026 · 114 pages, 103 pictures · short version 39 pages</p>
 </header>
 
 <div class="plates ruled">
