@@ -220,7 +220,7 @@ sections:
   - [136, "Reflection, barriers and heat", ""]
 ---
 
-{% assign book = '/assets/pdf/measure-theory-long.pdf' | relative_url %}
+{% assign book = '/assets/pdf/measure-theory-long.pdf?v=2' | relative_url %}
 {% assign short = '/assets/pdf/measure-theory.pdf' | relative_url %}
 
 <style>

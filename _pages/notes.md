@@ -5,7 +5,7 @@ nav_label: Notes
 permalink: /notes/
 nav: true
 nav_order: 3
-description: Open-access mathematics notes by Xuran Lyu. Notes from a course on measure theory, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
+description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory and elliptic PDE, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 chapters:
   - [9, Topology and Hausdorff spaces]
   - [29, Measure theory and measurable functions]
@@ -35,10 +35,21 @@ chapters:
     <h2>Measure theory</h2>
     <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They go from outer measure to the Radon–Nikodym theorem, Fourier analysis, martingales and Brownian motion, with 126 pictures along the way.</p>
     <p class="actions"><a class="primary" href="{{ '/notes/measure-theory/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/measure-theory-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/measure-theory-long.pdf?v=2' | relative_url }}">Open the PDF <span>↗</span></a>
     <a class="text-link" href="{{ '/assets/pdf/measure-theory.pdf' | relative_url }}">Short version, 40 pages <span>↗</span></a></p>
   </div>
   <div class="art green"><img src="{{ '/assets/profile/figures/measure/xy.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+</section>
+
+<section class="feature ruled" id="elliptic-pde">
+  <div>
+    <p class="eyebrow">Fall 2026 · 98 pages · PDF</p>
+    <h2>Elliptic PDE</h2>
+    <p>My notes from Math 653 at Duke, with Professor Mark Stern. They go from the Fourier transform and distributions to pseudodifferential operators, Moser iteration, the Yamabe equation and fixed points, with 73 pictures along the way.</p>
+    <p class="actions"><a class="primary" href="{{ '/notes/elliptic-pde/' | relative_url }}">Look inside <span>→</span></a>
+    <a class="text-link" href="{{ '/assets/pdf/elliptic-pde-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+  </div>
+  <div class="art clay"><img src="{{ '/assets/profile/figures/elliptic/sandwich-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
 </section>
 
 <section class="feature ruled" id="time-series">
