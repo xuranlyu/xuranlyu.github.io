@@ -6,20 +6,6 @@ permalink: /notes/
 nav: true
 nav_order: 3
 description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory, probability, elliptic PDE and analytic torsion, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
-chapters:
-  - [9, Topology and Hausdorff spaces]
-  - [29, Measure theory and measurable functions]
-  - [43, Functional analysis and operator spaces]
-  - [82, Integral operators and Green’s functions]
-  - [84, Hilbert spaces and Riesz representation]
-  - [86, Probability spaces and random variables]
-  - [98, Stochastic processes and filtrations]
-  - [110, Brownian motion]
-  - [115, Itô integration]
-  - [120, Itô’s formula and stochastic differential equations]
-  - [137, Kolmogorov equations and Feynman–Kac]
-  - [139, Heston and rough Heston]
-  - [169, Measure theory lecture notes]
 ---
 
 {% assign book = '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url %}
@@ -105,18 +91,6 @@ chapters:
     <p class="meta">Open access under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></p>
   </div>
   <div class="art green"><img src="{{ '/assets/profile/figures/kernel.svg' | relative_url }}" alt=""></div>
-</section>
-
-<section class="aside-row ruled">
-  <div>
-    <h2>Selected sections</h2>
-    <p class="meta">From the summer notes. Each link opens the PDF at the indicated page in a compatible viewer.</p>
-  </div>
-  <ul class="contents">
-    {% for entry in page.chapters %}
-      <li><a href="{{ book }}#page={{ entry[0] }}"><span>{{ entry[1] }}</span><span>p. {{ entry[0] }} ↗</span></a></li>
-    {% endfor %}
-  </ul>
 </section>
 
 <section id="lectures" class="aside-row ruled">
