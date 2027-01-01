@@ -26,7 +26,7 @@ math: true
 
 <p>Chili came to China by sea, but the provinces best known for eating it, like Sichuan, Hunan and Guizhou, are inland. One possible reason is salt. Under the Qing salt monopoly every county was assigned to a salt district and could legally buy only from that district’s merchants, so some inland counties got their salt from very far away. I want to know whether people there turned to chili because salt was expensive or hard to get.</p>
 
-<p>The project started from a question I discussed with Professor <a href="https://people.miami.edu/profile/0e200e11fe01f4c48fe8c6f5370c5e23">Luis Locay</a> at the University of Miami. I don’t have an answer yet. This page is what I have found so far.</p>
+<p>The project started from a question I discussed with Professor <a href="https://people.miami.edu/profile/0e200e11fe01f4c48fe8c6f5370c5e23">Luis Locay</a> at the University of Miami. I don’t have an answer yet. This page is what I have found so far. There is also a longer working paper with the proofs; please <a href="mailto:{{ site.data.socials.email }}?subject=Salt%20and%20chili%20working%20paper">email me</a> if you would like a copy.</p>
 
 <h2>Chili in place of salt</h2>
 
