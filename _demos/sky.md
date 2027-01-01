@@ -2,6 +2,7 @@
 layout: academic
 title: The oldest light, one harmonic at a time
 description: The hiss that would not go away, and what was in it. A real map of the oldest light in the universe, built up from spherical harmonics.
+short: "A real map of the oldest light in the universe, built up from spherical harmonics."
 lead: It began as a hiss in an antenna, and two men blamed the pigeons.
 topic: Spherical harmonics · Real NASA data
 demo: sky

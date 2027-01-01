@@ -8,89 +8,64 @@ nav_order: 3
 description: Open-access mathematics notes by Xuran Lyu. Notes from courses on measure theory, probability, elliptic PDE and analytic torsion, a course on time series, and summer notes on topology, measure theory, functional analysis, and stochastic calculus. Also notes on epistemology.
 ---
 
-{% assign book = '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url %}
-
 <header class="page-head">
   <h1>Notes</h1>
-  <p>I keep these notes to work through definitions, test them against examples, and record the steps I tend to forget in a proof.</p>
 </header>
 
 <section class="feature ruled" id="measure-theory">
   <div>
-    <p class="eyebrow">Fall 2026 · 141 pages · PDF</p>
-    <h2>Measure theory</h2>
-    <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They go from outer measure to the Radon–Nikodym theorem, Fourier analysis, martingales and Brownian motion, with 126 pictures along the way.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/measure-theory/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/measure-theory-long.pdf?v=2' | relative_url }}">Open the PDF <span>↗</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/measure-theory.pdf' | relative_url }}">Short version, 40 pages <span>↗</span></a></p>
+    <h2><a href="{{ '/notes/measure-theory/' | relative_url }}">Measure theory</a></h2>
+    <p>Math 631 at Duke, with Alexander Kiselev. From outer measure to the Radon–Nikodym theorem, Fourier analysis, martingales and Brownian motion.</p>
   </div>
-  <div class="art green"><img src="{{ '/assets/profile/figures/measure/xy.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+  <a class="art green" href="{{ '/notes/measure-theory/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/measure/xy.webp' | relative_url }}" alt="" style="padding: 2.5%"></a>
 </section>
 
 <section class="feature ruled" id="elliptic-pde">
   <div>
-    <p class="eyebrow">Fall 2026 · 98 pages · PDF</p>
-    <h2>Elliptic PDE</h2>
-    <p>My notes from Math 653 at Duke, with Professor Mark Stern. They go from the Fourier transform and distributions to pseudodifferential operators, Moser iteration, the Yamabe equation and fixed points, with 73 pictures along the way.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/elliptic-pde/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/elliptic-pde-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+    <h2><a href="{{ '/notes/elliptic-pde/' | relative_url }}">Elliptic PDE</a></h2>
+    <p>Math 653 at Duke, with Mark Stern. From distributions to pseudodifferential operators, Moser iteration and the Yamabe equation.</p>
   </div>
-  <div class="art clay"><img src="{{ '/assets/profile/figures/elliptic/sandwich-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+  <a class="art clay" href="{{ '/notes/elliptic-pde/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/elliptic/sandwich-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></a>
 </section>
 
 <section class="feature ruled" id="probability">
   <div>
-    <p class="eyebrow">Fall 2026 · 85 pages · PDF</p>
-    <h2>Probability</h2>
-    <p>My notes from Math 340/740 at Duke, with Professor James Nolen. They go from counting and coin tosses to the central limit theorem, the laws of large numbers and Markov chains, with 64 pictures along the way.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/probability/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/probability-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+    <h2><a href="{{ '/notes/probability/' | relative_url }}">Probability</a></h2>
+    <p>Math 340/740 at Duke, with James Nolen. From counting and coin tosses to the central limit theorem and Markov chains.</p>
   </div>
-  <div class="art blue"><img src="{{ '/assets/profile/figures/probability/winprob-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+  <a class="art blue" href="{{ '/notes/probability/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/probability/winprob-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></a>
 </section>
 
 <section class="feature ruled" id="analytic-torsion">
   <div>
-    <p class="eyebrow">Fall 2026 · 68 pages · PDF</p>
-    <h2>Analytic torsion</h2>
-    <p>My notes from a minicourse by Professor Mark Stern at Duke (Math 790). They start with two spaces that homology cannot tell apart, and end with the theorem of Cheeger and Müller: the eigenvalues of the Laplacian can. There are 48 pictures.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/analytic-torsion/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/torsion-long.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+    <h2><a href="{{ '/notes/analytic-torsion/' | relative_url }}">Analytic torsion</a></h2>
+    <p>A minicourse at Duke, with Mark Stern. Homology cannot tell two lens spaces apart. The eigenvalues of the Laplacian can.</p>
   </div>
-  <div class="art green"><img src="{{ '/assets/profile/figures/torsion/hyperbolic-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></div>
+  <a class="art green" href="{{ '/notes/analytic-torsion/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/torsion/hyperbolic-art.webp' | relative_url }}" alt="" style="padding: 2.5%"></a>
 </section>
 
 <section class="feature ruled" id="time-series">
   <div>
-    <p class="eyebrow">December 2026 · 146 pages · PDF</p>
-    <h2>Time Series: an analysis-first course</h2>
-    <p>For readers who know Hilbert spaces and Fourier analysis but not yet statistics. A random variable is a vector, covariance is an inner product, and a forecast is a projection.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/time-series/' | relative_url }}">Look inside <span>→</span></a>
-    <a class="text-link" href="{{ '/assets/pdf/time-series-analysis-first.pdf' | relative_url }}">Open the PDF <span>↗</span></a></p>
+    <h2><a href="{{ '/notes/time-series/' | relative_url }}">Time series</a></h2>
+    <p>For readers who know Hilbert spaces and Fourier analysis but not yet statistics. A forecast is a projection.</p>
   </div>
-  <div class="art blue"><img src="{{ '/assets/profile/figures/time-series.svg' | relative_url }}" alt=""></div>
+  <a class="art blue" href="{{ '/notes/time-series/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/time-series.svg' | relative_url }}" alt=""></a>
 </section>
 
 <section class="feature ruled" id="epistemology">
   <div>
-    <p class="eyebrow">December 2026 · Philosophy · Interactive</p>
-    <h2>Notes on epistemology</h2>
-    <p>What do you have when you know something, and not only believe it? Eleven short notes, with a clock that stands still, three children with mud on their faces, and a truth that nobody can know.</p>
-    <p class="actions"><a class="primary" href="{{ '/notes/epistemology/' | relative_url }}">Read the notes <span>→</span></a></p>
+    <h2><a href="{{ '/notes/epistemology/' | relative_url }}">Epistemology</a></h2>
+    <p>What do you have when you know something, and not only believe it?</p>
   </div>
-  <div class="art clay"><img src="{{ '/assets/profile/figures/knowing.svg' | relative_url }}" alt=""></div>
+  <a class="art clay" href="{{ '/notes/epistemology/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/knowing.svg' | relative_url }}" alt=""></a>
 </section>
 
 <section class="feature ruled" id="notes">
   <div>
-    <p class="eyebrow">Summer 2026 · 176 pages · PDF</p>
-    <h2>Summer Mathematics Learning Notes</h2>
-    <p>Some sections contain detailed derivations. Others are short reading outlines. The longest chapters cover functional analysis and probability.</p>
-    <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a>
-    <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
-    <p class="meta">Open access under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></p>
+    <h2><a href="{{ '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url }}">Summer notes</a></h2>
+    <p>Topology, measure theory, functional analysis and stochastic calculus.</p>
   </div>
-  <div class="art green"><img src="{{ '/assets/profile/figures/kernel.svg' | relative_url }}" alt=""></div>
+  <a class="art green" href="{{ '/assets/pdf/summer-mathematics-learning-notes.pdf' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/profile/figures/kernel.svg' | relative_url }}" alt=""></a>
 </section>
 
 <section id="lectures" class="aside-row ruled">
@@ -101,9 +76,8 @@ description: Open-access mathematics notes by Xuran Lyu. Notes from courses on m
 </section>
 
 <section id="teaching" class="aside-row ruled">
-  <h2>Teaching materials</h2>
+  <h2><a href="https://github.com/xuranlyu/math585-qc-companion">MATH 585 companion</a></h2>
   <div>
-    <p>For Duke’s MATH 585, I build Python and QuantConnect examples that let students change an assumption and rerun the calculation. One notebook explores how a choice of benchmark and information set affects alpha.</p>
-    <a class="text-link" href="https://github.com/xuranlyu/math585-qc-companion">MATH 585 companion on GitHub <span>↗</span></a>
+    <p>Python and QuantConnect examples for Duke’s algorithmic trading course. Change an assumption and rerun the calculation.</p>
   </div>
 </section>

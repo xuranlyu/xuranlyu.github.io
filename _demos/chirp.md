@@ -2,6 +2,7 @@
 layout: academic
 title: Two black holes, in 0.2 seconds of real data
 description: The signal that everyone took for a test. Start from the raw LIGO recording of 14 September 2015, find the wave, and weigh the black holes that made it.
+short: "Find the wave in the raw LIGO recording of 14 September 2015."
 lead: The first gravitational wave came while the detectors were still being tested, and almost everyone thought that it was a fake.
 topic: Hilbert spaces · Real LIGO data
 demo: chirp

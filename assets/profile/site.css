@@ -1,42 +1,58 @@
 @font-face {
-  font-family: Newsreader;
-  src: url("fonts/newsreader.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: "Latin Modern Roman";
+  src: url("fonts/lmroman10-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: Inter;
-  src: url("fonts/inter.woff2") format("woff2");
-  font-weight: 100 900;
+  font-family: "Latin Modern Roman";
+  src: url("fonts/lmroman10-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern Roman";
+  src: url("fonts/lmroman10-bold.woff2") format("woff2");
+  font-weight: 501 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Latin Modern Roman";
+  src: url("fonts/lmroman10-bolditalic.woff2") format("woff2");
+  font-weight: 501 900;
+  font-style: italic;
   font-display: swap;
 }
 
 :root {
-  --page: #fcfcfa;
+  --page: #fff;
   --panel: #fff;
-  --ink: #17263a;
-  --text: #364458;
-  --muted: #586879;
-  --accent: #28578f;
-  --line: #d4dbe0;
-  --wash: #edf3fa;
+  --ink: #111;
+  --text: #111;
+  --muted: #555;
+  --accent: #0b4fa0;
+  --line: #ddd;
+  --wash: #f4f5f7;
   --clay: #ac5734;
   --gold: #8a6a1c;
-  --serif: Newsreader, Georgia, serif;
-  --sans: Inter, system-ui, sans-serif;
+  --serif: "Latin Modern Roman", "CMU Serif", Georgia, serif;
+  --sans: "Latin Modern Roman", "CMU Serif", Georgia, serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
   --section: clamp(2.2rem, 4.2vw, 3.45rem);
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --page: #1b1a19;
-  --panel: #242321;
-  --ink: #f1eee8;
-  --text: #d6d2ca;
-  --muted: #a7a299;
-  --accent: #9fc3d3;
-  --line: #3a3835;
-  --wash: #2f2d2a;
+  --page: #141414;
+  --panel: #1e1e1e;
+  --ink: #f2f2f2;
+  --text: #d4d4d4;
+  --muted: #a0a0a0;
+  --accent: #8ab8f0;
+  --line: #363636;
+  --wash: #262626;
   --clay: #eda888;
   --gold: #dcc078;
   color-scheme: dark;
@@ -56,10 +72,9 @@ ul {
   margin: 0;
 }
 body {
-  font: 400 1rem/1.7 var(--sans);
+  font: 400 1.13rem/1.55 var(--sans);
   background: var(--page);
   color: var(--text);
-  -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 a {
@@ -107,30 +122,31 @@ h2,
 h3,
 .brand {
   font-family: var(--serif);
-  font-weight: 490;
-  line-height: 1.1;
+  font-weight: 600;
+  line-height: 1.2;
   color: var(--ink);
   text-wrap: balance;
 }
 h1 {
-  font-size: clamp(2.85rem, 6vw, 4.3rem);
-  letter-spacing: -0.044em;
+  font-size: clamp(2rem, 4vw, 2.4rem);
 }
 h2 {
-  font-size: clamp(1.8rem, 3.1vw, 2.38rem);
-  letter-spacing: -0.03em;
+  font-size: 1.55rem;
 }
 h3 {
-  font-size: clamp(1.45rem, 2.25vw, 1.72rem);
-  letter-spacing: -0.022em;
+  font-size: 1.28rem;
 }
+h2 a,
 h3 a {
-  text-decoration: none;
   color: inherit;
-}
-h3 a:hover {
-  color: var(--accent);
   text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+:is(h2, h3) a:hover {
+  color: var(--accent);
+  text-decoration-color: currentcolor;
 }
 p + p,
 h2 + p,
@@ -186,20 +202,18 @@ nav,
 .brand {
   margin-right: auto;
   gap: 0.68rem;
-  font-size: 1.58rem;
-  letter-spacing: -0.04em;
+  font-size: 1.35rem;
   line-height: 1;
-  padding-top: 4px;
-  font-weight: 560;
+  font-weight: 600;
 }
 nav {
   gap: clamp(1.3rem, 3vw, 2.45rem);
 }
 nav a {
   padding: 0.45rem 0;
-  font-size: 0.94rem;
+  font-size: 1.05rem;
   color: var(--text);
-  font-weight: 480;
+  font-weight: 600;
   line-height: 1.5;
   border-bottom: 2px solid transparent;
 }
@@ -239,7 +253,6 @@ nav a:hover {
 }
 .profile h1 {
   font-size: clamp(2.5rem, 4.4vw, 3.3rem);
-  letter-spacing: -0.03em;
   line-height: 1;
   margin-bottom: 1.6rem;
 }
@@ -306,7 +319,6 @@ nav a:hover {
 .work h2,
 .work ~ .aside-row h2 {
   font-size: 1.6rem;
-  letter-spacing: -0.02em;
 }
 .work h2 {
   margin-bottom: 1.2rem;
@@ -366,14 +378,8 @@ nav a:hover {
   height: 100%;
   object-fit: contain;
 }
-.art.blue {
-  background: #e7f0fb;
-}
-.art.green {
-  background: #e6f2ec;
-}
-.art.clay {
-  background: #faeee5;
+.art:is(.blue, .green, .clay) {
+  background: #f6f6f6;
 }
 [data-theme="dark"] .art {
   filter: brightness(0.88);
@@ -384,8 +390,10 @@ nav a:hover {
   justify-content: space-between;
   gap: 0.5rem;
   align-items: baseline;
-  font-size: clamp(1.4rem, 2.14vw, 1.7rem);
-  letter-spacing: -0.025em;
+  font-size: 1.28rem;
+}
+.demo-list h2 {
+  margin-top: 1rem;
 }
 .gallery a:hover :is(h2, h3) {
   color: var(--accent);
@@ -430,14 +438,13 @@ nav a:hover {
   width: 16px;
 }
 .page-head {
-  padding-block: clamp(3.2rem, 6vw, 5.6rem) var(--section);
+  padding-block: clamp(2rem, 4vw, 3rem) clamp(1.6rem, 3vw, 2.2rem);
 }
 .page-head p,
 .intro {
   margin-top: 1rem;
   font-size: clamp(1.04rem, 1.65vw, 1.22rem);
   max-width: 64ch;
-  letter-spacing: -0.012em;
 }
 .feature,
 .aside-row {
@@ -456,7 +463,7 @@ nav a:hover {
   margin-top: 0;
 }
 .aside-row h2 {
-  font-size: clamp(1.85rem, 2.75vw, 2.15rem);
+  font-size: 1.55rem;
 }
 .aside-row p,
 .feature p,
@@ -490,7 +497,7 @@ figcaption {
   stroke-linejoin: round;
 }
 .fig text {
-  font-family: var(--sans);
+  font-family: var(--sans) !important;
 }
 .fig .fig-n,
 .fig .n {
@@ -816,6 +823,7 @@ dd + dt {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 3rem 2rem;
+  padding-bottom: var(--section);
 }
 .shelf article:not([hidden]) {
   display: flex;
@@ -832,9 +840,6 @@ dd + dt {
   border: 0;
   margin-bottom: 1.3rem;
   border-radius: 0.45rem;
-}
-.shelf article:nth-child(even) .shelf-art {
-  background: color-mix(in srgb, #669d87 17%, var(--page));
 }
 .shelf-art img {
   grid-area: 1/1;
@@ -854,7 +859,7 @@ dd + dt {
   transform: translateX(-43%) rotate(-9deg);
 }
 .shelf h2 {
-  font-size: clamp(1.7rem, 3vw, 2.1rem);
+  font-size: 1.4rem;
   margin-top: 0.55rem;
 }
 .shelf .meta {

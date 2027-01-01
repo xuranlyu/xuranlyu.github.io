@@ -2,6 +2,7 @@
 layout: academic
 title: Every map is a martingale
 description: A small Counter-Strike map that looks for its own walls until neither side has an advantage, and what a map can and cannot decide about the rounds that are played on it.
+short: "A small Counter-Strike map that looks for its own walls until neither side has an advantage."
 lead: I wanted to design a Counter-Strike map that is a martingale. But every map already is one, even the most unfair. So what is left for the designer? Two walls, as it turns out, and the places where it hurts.
 topic: Probability · Counter-Strike
 demo: fair-map

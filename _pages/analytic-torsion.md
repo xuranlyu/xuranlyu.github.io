@@ -229,8 +229,7 @@ sections:
 <header class="page-head">
   <h1>Analytic torsion</h1>
   <p>My notes from the minicourse that Professor Mark Stern gave at Duke (Math 790). Two spaces have the same homology. How can one see that they are different?</p>
-  <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
-  <p class="meta">Fall 2026 · 68 pages, 48 pictures</p>
+  <p class="actions"><a class="primary" href="{{ book }}">PDF</a></p>
 </header>
 
 <div class="plates ruled">

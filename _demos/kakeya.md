@@ -2,6 +2,7 @@
 layout: academic
 title: Room for a needle
 description: Cut a triangle, slide the pieces together, and the area goes to zero while a needle still fits in every direction. How large is that zero?
+short: "Cut a triangle, slide the pieces together, and a needle still fits in every direction."
 lead: How little room does a needle need to point in every direction? As little as you like. In 2026 a Fields Medal went to the question of how large that nothing is.
 topic: Geometric measure theory · Kakeya sets
 demo: kakeya

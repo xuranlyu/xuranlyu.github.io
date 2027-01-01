@@ -10,7 +10,7 @@ description: Interactive mathematics by Xuran Lyu. Real data from a wood in Mass
 
 <header class="page-head">
   <h1>Interactive demos</h1>
-  <p>My experiments in probability and analysis. The first fifteen start from real data, and each of them tells a story, from a wood at night and a black hole and the centre of the Earth to a tooth and a box of bath toys. Change the parameters and compare what happens on the graph with what the mathematics predicts.</p>
+  <p>Experiments in probability and analysis. The first fifteen start from real data.</p>
 </header>
 
 <div class="gallery demo-list ruled">
@@ -18,9 +18,8 @@ description: Interactive mathematics by Xuran Lyu. Real data from a wood in Mass
   {% for demo in demos %}
     <a href="{{ demo.url | relative_url }}">
       <div class="art {{ demo.color }}"><img src="{{ '/assets/profile/figures/' | append: demo.figure | append: '.svg' | relative_url }}" alt=""></div>
-      <div class="eyebrow">{{ demo.topic }}</div>
       <h2>{{ demo.title }}</h2>
-      <p>{{ demo.description }}</p>
+      <p>{{ demo.short }}</p>
     </a>
   {% endfor %}
 </div>

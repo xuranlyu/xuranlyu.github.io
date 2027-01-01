@@ -221,8 +221,7 @@ sections:
 <header class="page-head">
   <h1>Elliptic PDE</h1>
   <p>My notes from Math 653 at Duke, with Professor Mark Stern. When does an equation like \(-\Delta u+Vu=f\) have a solution, and what does the solution look like?</p>
-  <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
-  <p class="meta">Fall 2026 · 98 pages, 73 pictures</p>
+  <p class="actions"><a class="primary" href="{{ book }}">PDF</a></p>
 </header>
 
 <div class="plates ruled">

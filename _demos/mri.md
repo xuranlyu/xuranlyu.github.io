@@ -2,6 +2,7 @@
 layout: academic
 title: A brain scan with 96% of the data missing
 description: How do you scan someone who cannot lie still? Real MRI data, most of it thrown away, and the norm that brings the picture back.
+short: "Real MRI data, most of it thrown away, and the norm that brings the picture back."
 lead: A child in a scanner cannot hold its breath for minutes. This is how a change of norm helped.
 topic: L¹ and L² · Real scanner data
 demo: mri

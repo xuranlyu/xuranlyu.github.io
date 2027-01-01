@@ -2,6 +2,7 @@
 layout: academic
 title: One of them never dies
 description: A crowd walks at random in a room with deadly walls. Whoever dies is replaced by a copy of somebody else. The crowd takes the shape of a drum tone, its deaths measure chances like one in a billion, and in the end everybody has the same ancestor.
+short: "A crowd walks at random in a room with deadly walls. Whoever dies is replaced by a copy of somebody else."
 lead: A crowd of walkers in a room. Whoever touches a wall is dead, and is replaced by a copy of somebody else. What does the crowd look like after a long time? Ilie Grigorescu and Min Kang have proved a good part of the answer.
 topic: Probability · Brownian particles
 demo: immortal

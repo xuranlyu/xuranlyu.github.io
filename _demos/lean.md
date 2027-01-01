@@ -2,6 +2,7 @@
 layout: academic
 title: What a theorem stands on
 description: Take a proof that a computer has checked and follow it down to its last assumption. Cantor’s theorem rests on 29 things, the fundamental theorem of algebra on 48,169.
+short: "Take a proof that a computer has checked and follow it down to its last assumption."
 lead: A computer can check a proof only if nothing is left out. So you can ask it what lies under a theorem, all the way down.
 topic: Logic · Real proofs in Lean
 demo: lean

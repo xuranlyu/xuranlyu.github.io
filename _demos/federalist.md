@@ -2,6 +2,7 @@
 layout: academic
 title: The word that gave him away
 description: Hamilton and Madison both claimed twelve of the Federalist papers. Count small words in the real text, turn them into odds, and settle it.
+short: "Count small words in the disputed Federalist papers and turn them into odds."
 lead: Hamilton and Madison both claimed the same twelve essays. The answer was in the smallest words.
 topic: Likelihood ratios · Real text of 77 essays
 demo: federalist

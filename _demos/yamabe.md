@@ -2,6 +2,7 @@
 layout: academic
 title: Even it out
 description: A ring of spheres with a bumpy surface. Change its size from place to place until the curvature is the same everywhere. Yamabe said in 1960 that this always works, and the proof had a hole.
+short: "Change the size of a bumpy surface from place to place until its curvature is the same everywhere."
 lead: Take a space with bumps. You may make it larger here and smaller there, but you must keep all angles. Can you make its curvature the same everywhere? Hidehiko Yamabe said yes in 1960. It took 24 years until this was a theorem.
 topic: Elliptic equations · the Yamabe problem
 demo: yamabe

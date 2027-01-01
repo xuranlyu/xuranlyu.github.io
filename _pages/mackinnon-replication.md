@@ -23,13 +23,10 @@ math: true
 </style>
 
 <header class="page-head">
-  <p class="eyebrow">Replication note · December 2026</p>
   <h1>Reproducing MacKinnon's critical values for the Engle–Granger test</h1>
   <p>The Engle–Granger test asks whether two price series move together in the long run. Its null distribution has no closed form, so everyone reads its critical values off MacKinnon's (2010) simulated tables; statsmodels' <code>coint</code> does too. Before using my own simulation code to study the test anywhere else, I checked that it reproduces his numbers for a pair of series. It does, to within 0.0024 for every sample size from 20 to 1,000.</p>
   <p class="actions">
-    <a class="primary" href="{{ '/assets/mackinnon/notebook.html' | relative_url }}">Read the notebook <span>↗</span></a>
-    <a class="text-link" href="#result">The result <span>↓</span></a>
-    <a class="text-link" href="#references">References <span>↓</span></a>
+    <a class="primary" href="{{ '/assets/mackinnon/notebook.html' | relative_url }}">Notebook</a>
   </p>
 </header>
 

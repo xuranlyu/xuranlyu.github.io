@@ -2,6 +2,7 @@
 layout: academic
 title: The bird that nobody can beat
 description: Two kinds of birds share one island and the same food. They differ only in how they move. The lazy beat the restless, the greedy starve on the hilltops, and one rule beats all the others. Draw the island yourself and try to win.
+short: "Two kinds of birds share one island and the same food. They differ only in how they move."
 lead: Two kinds of birds live on one island. They eat the same food and have the same number of chicks. They differ only in how they move. Which of them will be left after a thousand years? Chris Cosner has worked on this question for a long time, together with Robert Stephen Cantrell and Yuan Lou.
 topic: Partial differential equations · Ecology
 demo: birds

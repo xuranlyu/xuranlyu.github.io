@@ -2,6 +2,7 @@
 layout: academic
 title: Your browser against Bitcoin
 description: Mining is guessing. Let your browser guess on the real first block of Bitcoin, and follow the real difficulty from 2009 to today.
+short: "Let your browser guess on the real first block of Bitcoin."
 lead: Bitcoin mining is guessing a number. Here your browser really does it, on the very first block, and then finds out what it is up against.
 topic: Poisson processes · Real block headers
 demo: mining

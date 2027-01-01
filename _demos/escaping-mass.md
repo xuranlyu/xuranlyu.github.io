@@ -2,6 +2,7 @@
 layout: academic
 title: Three ways to lose mass
 description: Follow a moving rectangle, a widening plateau, and a narrowing spike. Each keeps its area as the function tends to zero.
+short: "Three shapes that keep their area while the function tends to zero."
 lead: Choose a sequence and increase n. Each rectangle has area one. At any fixed point, though, the height eventually approaches zero.
 topic: Real analysis
 demo: escaping-mass

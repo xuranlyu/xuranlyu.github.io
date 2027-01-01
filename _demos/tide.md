@@ -2,6 +2,7 @@
 layout: academic
 title: The tide of 6 June 1944
 description: The date of D-Day depended on the sea. Two brass machines worked out the tide by adding cosines. Here is the sum, from real tidal constants.
+short: "The tide on D-Day, from real tidal constants."
 lead: The date of D-Day depended on the sea, and the sea was worked out in secret by two brass machines that add cosines.
 topic: Fourier analysis · Real tidal constants
 demo: tide

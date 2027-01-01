@@ -2,6 +2,7 @@
 layout: academic
 title: Once around is not enough
 description: Riemann surfaces that you can walk on, from the square root to a pendulum in Paris whose surface is a ring.
+short: "Riemann surfaces that you can walk on."
 lead: I got to know Riemann surfaces when I took complex analysis. Here you can walk on some of them, and the last one belongs to a pendulum in Paris.
 topic: Riemann surfaces · Complex analysis
 demo: riemann

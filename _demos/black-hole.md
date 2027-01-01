@@ -2,6 +2,7 @@
 layout: academic
 title: A picture of a black hole, from the raw data
 description: How do you take a picture without fooling yourself? Rebuild the black hole in M87 from the public telescope data, with a program written from scratch.
+short: "Rebuild the black hole in M87 from the public telescope data."
 lead: Everybody knew what a black hole should look like. That was the problem.
 topic: Fourier analysis · Real telescope data
 demo: black-hole

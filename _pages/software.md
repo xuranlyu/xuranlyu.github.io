@@ -10,21 +10,18 @@ description: Try Math Notes Studio, a local LaTeX editor for writing proofs, rev
 ---
 
 <header class="page-head studio-head">
-  <div class="studio-label"><img src="/assets/studio/mark.svg" width="28" height="28" alt=""> Software · v0.1.0</div>
   <h1>Math Notes Studio</h1>
   <p>I built this LaTeX editor to keep questions next to the proof steps that prompted them. I can write a note, check the compiled PDF and collect questions for office hours without leaving the editor.</p>
   <div class="actions">
-    <a class="primary" href="https://github.com/xuranlyu/math-notes-studio/releases/download/v0.1.0/math-notes-studio-0.1.0.zip">Download v0.1.0 ↓</a>
-    <a href="https://github.com/xuranlyu/math-notes-studio">View on GitHub ↗</a>
-    <a href="#walkthrough">Watch 60 seconds</a>
+    <a class="primary" href="https://github.com/xuranlyu/math-notes-studio/releases/download/v0.1.0/math-notes-studio-0.1.0.zip">Download</a>
+    <a href="https://github.com/xuranlyu/math-notes-studio">GitHub</a>
   </div>
   <small>Requires Python 3.10+ and TeX with latexmk. Includes a macOS launcher.</small>
 </header>
 
 <section class="studio-more" aria-labelledby="more-title">
-  <h2 id="more-title">What does a theorem stand on?</h2>
-  <p>My other tool. Type the name of a theorem that Lean has checked, and see how much lies under it, on how many levels, and which axioms it uses. The central limit theorem rests on 55,220 other things.</p>
-  <p><a class="text-link" href="{{ '/software/stands-on/' | relative_url }}">Look up a theorem <span>→</span></a></p>
+  <h2 id="more-title"><a href="{{ '/software/stands-on/' | relative_url }}">What does a theorem stand on?</a></h2>
+  <p>Type the name of a theorem that Lean has checked and see what it rests on. For the central limit theorem, that is 55,220 other things.</p>
 </section>
 
 <section class="studio-try" aria-labelledby="try-title">

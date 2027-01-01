@@ -8,11 +8,11 @@
   padding-block: 2.6rem var(--section);
 }
 .demo-page h1 {
-  font-size: clamp(2.6rem, 5vw, 3.9rem);
+  font-size: clamp(2rem, 4vw, 2.5rem);
   margin-top: 1.55rem;
 }
 .demo-page h2 {
-  font-size: clamp(1.65rem, 2.6vw, 2.05rem);
+  font-size: 1.5rem;
   margin-bottom: 0.85rem;
 }
 .demo-page .intro {

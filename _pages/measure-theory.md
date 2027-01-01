@@ -221,7 +221,6 @@ sections:
 ---
 
 {% assign book = '/assets/pdf/measure-theory-long.pdf?v=2' | relative_url %}
-{% assign short = '/assets/pdf/measure-theory.pdf' | relative_url %}
 
 <style>
   .page-head .actions { margin-top: 1.4rem; }
@@ -244,8 +243,7 @@ sections:
 <header class="page-head">
   <h1>Measure theory</h1>
   <p>My notes from Math 631 at Duke, with Professor Alexander Kiselev. They start with the length of a set and end with Brownian motion.</p>
-  <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a> <a class="text-link" href="{{ short }}">Short version <span>↗</span></a></p>
-  <p class="meta">Fall 2026 · 141 pages, 126 pictures · short version 40 pages</p>
+  <p class="actions"><a class="primary" href="{{ book }}">PDF</a></p>
 </header>
 
 <div class="plates ruled">

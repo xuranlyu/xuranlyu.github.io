@@ -2,6 +2,7 @@
 layout: academic
 title: The vibrations of a human brain
 description: Can you hear the size of a brain? A riddle from 1910, tried out on the folded surface of the human cortex in 3D.
+short: "Can you hear the size of a brain?"
 lead: In 1910 a physicist asked what a drum tells you about its size. Here the drum is a human brain.
 topic: Spectral geometry · Brain
 demo: cortex

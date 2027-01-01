@@ -2,6 +2,7 @@
 layout: academic
 title: A ball inside the ball
 description: Real readings of a 1929 earthquake, and the woman in Copenhagen who found the inner core of the Earth in them. Set the size of the core and see if the times fit.
+short: "Find the inner core of the Earth in real readings of a 1929 earthquake."
 lead: In 1929 eight stations recorded an earthquake that should have passed them by. One woman in Copenhagen wanted to know why.
 topic: Inverse problems · Real 1929 readings
 demo: quake

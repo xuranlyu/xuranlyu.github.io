@@ -2,6 +2,7 @@
 layout: academic
 title: What the oil market was afraid of
 description: Real option prices from one day in 2012 show what oil traders were afraid of. Differentiate twice and read off the odds.
+short: "Real option prices from one day in 2012. Differentiate twice and read off the odds."
 lead: Somebody paid three cents a barrel in case oil lost a third of its price. Was that silly?
 topic: Distributions · Real option prices
 demo: oil

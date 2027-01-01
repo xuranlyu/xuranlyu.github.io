@@ -8,8 +8,8 @@ math: true
 
 <style>
   .paper { max-width: 44rem; padding-block: clamp(1.8rem, 4vw, 3rem) var(--section); }
-  .paper h1 { font-size: clamp(2rem, 4vw, 2.6rem); letter-spacing: -0.025em; }
-  .paper h2 { font-size: 1.45rem; letter-spacing: -0.015em; margin-top: 2.6rem; }
+  .paper h1 { font-size: clamp(1.9rem, 4vw, 2.3rem); }
+  .paper h2 { font-size: 1.4rem; margin-top: 2.6rem; }
   .paper h2 + p { margin-top: 0.7rem; }
   .paper figure { margin: 1.7rem 0 1.9rem; }
   .paper figure img, .paper figure video { display: block; width: 100%; height: auto; background: #fff; }

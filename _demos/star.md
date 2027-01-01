@@ -2,6 +2,7 @@
 layout: academic
 title: Four planets in the wobble of a star
 description: Nineteen years of real telescope data on the star HD 164922. Follow the astronomers who found its planets one by one, and decide for yourself when to stop.
+short: "Find the planets of HD 164922 in nineteen years of telescope data."
 lead: Four planets were hiding in the same list of numbers. It took fifteen years to see them all, and the last one still leaves a question.
 topic: Fourier analysis · Real telescope data
 demo: star

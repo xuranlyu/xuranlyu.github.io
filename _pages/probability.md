@@ -232,8 +232,7 @@ sections:
 <header class="page-head">
   <h1>Probability</h1>
   <p>My notes from Math 340/740 at Duke, with Professor James Nolen. If we toss a coin many times, what can we be almost sure of?</p>
-  <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
-  <p class="meta">Fall 2026 · 85 pages, 64 pictures</p>
+  <p class="actions"><a class="primary" href="{{ book }}">PDF</a></p>
 </header>
 
 <div class="plates ruled">

@@ -2,6 +2,7 @@
 layout: academic
 title: 28,800 bath toys
 description: In 1992 a container of bath toys fell into the Pacific. Let them go again on a map made from thousands of real drifting buoys and see where the sea takes them.
+short: "In 1992 a container of bath toys fell into the Pacific. See where the sea takes them."
 lead: In 1992 a container of plastic ducks fell into the Pacific. The paths of real buoys can tell us where they went, almost.
 topic: Markov chains · Real ocean buoys
 demo: ducks

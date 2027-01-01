@@ -2,6 +2,7 @@
 layout: academic
 title: Twenty-seven straight lines
 description: A curved surface with exactly 27 straight lines in it, sixteen polygons on squared paper and the number twelve. This is the geometry of Gino Fano.
+short: "A curved surface with exactly 27 straight lines in it."
 lead: Some curved surfaces have straight lines in them. This one has exactly 27. It belongs to a kind of space that is named after Gino Fano, and one theorem about these spaces is by David Ye, whose teaching assistant I am.
 topic: Algebraic geometry · Fano varieties
 demo: fano

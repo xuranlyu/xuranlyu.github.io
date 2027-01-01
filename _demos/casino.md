@@ -2,6 +2,7 @@
 layout: academic
 title: A casino where most people win
 description: Four hundred guests around a roulette wheel. The house keeps one chip in 37, and still most of them go home with a profit. How far can a casino take this, and who pays for it?
+short: "The house keeps one chip in 37, and still most of the guests go home with a profit."
 lead: My casino keeps one chip out of 37 and never cheats. Can it still send most of its guests home with a profit? It can. After 35 spins 62% of them are ahead, and every one of them has played a losing game.
 topic: Probability · Roulette
 demo: casino

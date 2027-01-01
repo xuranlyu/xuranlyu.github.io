@@ -39,8 +39,7 @@ chapters:
 <header class="page-head">
   <h1>Time Series: an analysis-first course</h1>
   <p>For readers who know measure theory, Hilbert spaces and Fourier analysis, but not yet probability and statistics.</p>
-  <p class="actions"><a class="primary" href="{{ book }}">Open the PDF <span>↗</span></a> <a class="text-link" href="{{ book }}" download>Download <span>↓</span></a></p>
-  <p class="meta">December 2026 · 146 pages</p>
+  <p class="actions"><a class="primary" href="{{ book }}">PDF</a></p>
 </header>
 
 <article class="essay ruled" markdown="1">

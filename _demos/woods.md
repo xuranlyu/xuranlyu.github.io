@@ -2,6 +2,7 @@
 layout: academic
 title: How far can you see in a forest?
 description: Stand in a real wood at night, with every trunk where it was measured. Somebody else is there too.
+short: "Stand in a real wood at night, with every trunk where it was measured."
 lead: Stand in a real wood at night. Every trunk is where it was measured, and somebody else is there too.
 topic: Geometric probability · 45,803 real trees
 demo: woods

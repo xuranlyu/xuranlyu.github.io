@@ -2,6 +2,7 @@
 layout: academic
 title: The Cantor staircase
 description: Remove the middle thirds of an interval and see how a function can rise while its derivative is zero almost everywhere.
+short: "A function that rises while its derivative is zero almost everywhere."
 lead: Choose a point, then move the stage slider. Watch what happens to the total length of the surviving intervals as their number doubles.
 topic: Measure theory
 demo: cantor-set

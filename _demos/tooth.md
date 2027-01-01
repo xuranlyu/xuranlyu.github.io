@@ -2,6 +2,7 @@
 layout: academic
 title: See inside a tooth without cutting it
 description: The mathematics behind CT scans lay unread for half a century. Follow the people who found it again, and use it on real X-rays of a tooth.
+short: "Real X-rays of a tooth, and the mathematics behind CT scans."
 lead: The idea behind this picture was found three times, each time by someone who did not know about the others.
 topic: Fubini and Fourier · Real X-ray data
 demo: tooth

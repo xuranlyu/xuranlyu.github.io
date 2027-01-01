@@ -2,6 +2,7 @@
 layout: academic
 title: The distributions lab
 description: Sixteen famous curves, each with real data that belongs to it, and the roads between them. Walk from a game of dice to the zeros of the zeta function, or bring your own numbers.
+short: "Sixteen famous curves, each with real data that belongs to it."
 lead: Sixteen famous curves, each with real data that belongs to it, and the roads between them. Walk from a game of dice to the zeros of the zeta function, or bring your own numbers.
 topic: Probability · Sixteen real data sets
 demo: distributions
