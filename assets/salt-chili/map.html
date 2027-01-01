@@ -7,6 +7,16 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
     <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
     <style>
+      @font-face {
+        font-family: "Latin Modern Roman";
+        src: url("../profile/fonts/lmroman10-regular.woff2") format("woff2");
+        font-weight: 400;
+      }
+      @font-face {
+        font-family: "Latin Modern Roman";
+        src: url("../profile/fonts/lmroman10-bold.woff2") format("woff2");
+        font-weight: 501 900;
+      }
       :root {
         --ink: #17263a;
         --text: #364458;
@@ -25,11 +35,9 @@
         background: var(--paper);
         color: var(--text);
         font:
-          14px/1.45 Inter,
-          system-ui,
-          -apple-system,
-          "Segoe UI",
-          sans-serif;
+          15.5px/1.4 "Latin Modern Roman",
+          Georgia,
+          serif;
       }
       #map {
         position: absolute;
@@ -51,7 +59,7 @@
       }
       h1 {
         font:
-          600 18px/1.25 Newsreader,
+          600 18px/1.25 "Latin Modern Roman",
           Georgia,
           serif;
         color: var(--ink);
@@ -92,7 +100,7 @@
       }
       .year {
         font:
-          600 24px/1 Newsreader,
+          600 24px/1 "Latin Modern Roman",
           Georgia,
           serif;
         color: var(--ink);
@@ -104,9 +112,9 @@
       }
       .maplibregl-popup-content {
         font:
-          13px/1.4 Inter,
-          system-ui,
-          sans-serif;
+          14.5px/1.4 "Latin Modern Roman",
+          Georgia,
+          serif;
         color: var(--text);
         border-radius: 8px;
       }
